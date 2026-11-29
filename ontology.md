@@ -180,8 +180,8 @@
 | **Тамагочи** | Четвёртая природа IWE: выращиваемая среда — не выдаётся из коробки, растёт от вложений пилота и деградирует без ухода. ≠ Железный человек (усиление), ≠ Букварь из романа «Алмазного века» (траектория развития) | U.Kind | DP.IWE.007 §3.4 | formalized |
 | **Букварь из романа «Алмазного века»** | Пятая природа IWE: среда ведёт пилота по траектории развития, адаптируясь под его темп, цели и контекст. В первоначальной схеме из четырёх природ (пост club-126) называлась «Наставник». ≠ Тамагочи (ежедневный уход), ≠ учебник | U.Kind | DP.IWE.007 §3.5 | formalized |
 | **Pack** | Семантическая рамка домена: граница понятийного пространства. ≠ папка, ≠ проект | U.BoundedContext | SPF.SPEC.002, DP.D.* | formalized |
-| **DS (Derivative System)** | Производное окружение, созданное на основе Pack. ≠ копия, ≠ форк | U.System | SPF.SPEC.002 | formalized |
-| **ZP / SPF / FPF (как уровни)** | Уровни мета-онтологии: Замысел → Структура → Форма. ≠ таксономия, ≠ стандарт | U.Episteme | SPF.SPEC.002 | formalized |
+| **DS (Downstream System)** | Нижестоящая система, которая работает по понятиям Pack и не вводит своих: конкретный проект, бот, курс, руководство. Уровень третьих принципов. ≠ копия, ≠ форк | U.System | SPF.SPEC.002, ZP hierarchy.md | formalized |
+| **ZP / FPF / SPF (как уровни)** | Уровни принципов: нулевые — ZP (Zero Principles); первые — FPF (First Principles Framework); вторые — принципы домена в Pack, оформленные по SPF (Second Principles Framework); третьи — DS (Downstream System). Цепочка опоры: DS → Pack → SPF → FPF → ZP. ≠ таксономия, ≠ стандарт | U.Episteme | ZP hierarchy.md, SPF.SPEC.002 | formalized |
 | **Иерархия знаний** | ZP→SPF→FPF→Pack→DS. ≠ пирамида знаний, ≠ уровни доступа | U.Episteme | SPF.SPEC.002 § 1.1 | formalized |
 | **Манифест Pack** | Корневой документ Pack: граница, сущности, связи. ≠ README, ≠ charter | U.Episteme | PACK-template | formalized |
 | **Сущность Pack** | Виды сущностей Pack: M, WP, FAIL, D, R, CHR, SOTA, MAP, SC, FORM, STATE, QUAL. ≠ теги, ≠ типы данных | U.Kind | SPF.SPEC.002 § 3 | formalized |
