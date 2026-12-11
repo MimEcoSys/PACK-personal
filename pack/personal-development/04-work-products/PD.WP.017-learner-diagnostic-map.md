@@ -1,97 +1,217 @@
 ---
 id: PD.WP.017
-name: Learner Diagnostic Map
+name: Карта диагностики ученика
+name_ru: Карта диагностики ученика
+name_en: Learner Diagnostic Map
 status: active
-summary: "Карта диагностики ученика: структурированная оценка текущей позиции агента по множеству измерений (состояния, убеждения, привычки, окружение, характеристики) с выявлением бутылочного горлышка"
+summary: "Карта диагностики ученика: оценка текущего положения человека по измерениям (состояния, убеждения, привычки, окружение, характеристики) с точками трения и одним названным главным ограничением; производится методом PD.METHOD.074, версия с датой обновляется раз в месяц и по событию"
 created: 2026-03-11
-last_updated: 2026-03-11
+last_updated: 2026-12-11
 related:
-  produced_by: [PD.METHOD.002, PD.METHOD.010, PD.METHOD.074]
+  produced_by: [PD.METHOD.074]
+  consumed_by: [PD.METHOD.008, PD.METHOD.074]
+  see_also: [PD.METHOD.010, PD.METHOD.002, PD.WP.002]
 ---
 
-# [PD.WP.017] Learner Diagnostic Map
-
----
-
-## Definition
-
-**Learner Diagnostic Map** is a structured assessment of where the agent currently stands across multiple dimensions of development: states, beliefs, habits, environment, and personality characteristics. It identifies the current "bottleneck" (by Goldratt's Theory of Constraints) that most strongly limits the agent's progress toward becoming a professional learner.
-
-The Learner Diagnostic Map is NOT:
-- A test score or grade (which measures knowledge; the map assesses developmental position)
-- A learning plan (which prescribes what to do; the map diagnoses where you are)
-- A progress tracker (which measures completion; the map identifies bottlenecks)
-- A personality profile (which describes traits statically; the map locates dynamic constraints)
+# [PD.WP.017] Карта диагностики ученика
 
 ---
 
-## Purpose
+## Определение
 
-| Function | Description |
-|----------|-------------|
-| **Bottleneck identification** | Locates the single factor most strongly limiting development at this moment |
-| **Prioritization** | Focuses effort on the constraint with highest leverage, not on everything at once |
-| **Trajectory design** | Provides basis for individual development trajectory based on current position and gaps |
-| **Self-awareness** | Makes invisible constraints (beliefs, memes, states) visible and nameable |
-| **Longitudinal tracking** | When updated periodically, reveals how bottlenecks shift as agent develops |
+**Карта диагностики ученика** — записанная оценка того, где человек сейчас находится по нескольким измерениям развития: состояния, убеждения, привычки, окружение, характеристики. Карта называет текущее главное ограничение (понятие из теории ограничений Голдратта), которое сильнее всего сдерживает продвижение человека к тому, чтобы стать профессиональным учеником.
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Карту производит метод самодиагностики по карте ([PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md)). Ежедневный рефлексивный разбор ролей и рабочих продуктов ([PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md)) и работы ученика ([PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)) поставляют для неё наблюдения, но карту не обновляют <!-- решение пилота № 10, пачка 2 Ф33, 11.12.2026 -->. Карта существует версиями с датой; сравнение соседних версий показывает, сместилось ли главное ограничение.
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Понятия карты** (определены в PD.METHOD.074):
+- **Измерение** — одна из пяти сторон положения человека: состояния, убеждения, привычки, окружение, характеристики. Полная карта оценивает все пять.
+- **Минимальная карта** — хотя бы одно измерение с оценкой и одно названное главное ограничение, с датой. Для входа в цикл коррекции достаточно минимальной карты; подробная карта растёт внутри цикла по мере практики.
+- **Точка трения** — повторяющееся место, где дело или развитие застревает, видное по записям за период. У каждой точки трения отмечена причина: внутренний пробел в умении, внешнее ограничение (метод, инструмент, доступ, нагрузка) или «не различено — нужно наблюдение».
+- **Главное ограничение** — одна точка трения, выбранная как сильнее всего сдерживающая развитие сейчас; относится к одному из измерений; записано условие, при котором вывод пересматривается.
+
+Карта диагностики ученика НЕ является:
+- Оценкой за тест (тест измеряет знание; карта оценивает положение в развитии)
+- Планом обучения (план предписывает, что делать; карта диагностирует, где человек находится)
+- Трекером прогресса (трекер измеряет завершённость; карта находит главное ограничение)
+- Профилем личности (профиль описывает черты статично; карта находит подвижные ограничения)
+- <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> Профилем мастерства от диагноста (внешняя оценка ступени — другой продукт; самооценка ступени не определяет, [D.156](../01-domain-contract/01B-distinctions.md#d156-stage-as-behavior-mode))
 
 ---
 
-## Produced By
+## Назначение
 
-| Method | Notes |
-|--------|-------|
-| [PD.METHOD.002 Learner Method](../03-methods/PD.METHOD.002-learner-method.md) | Created as part of systematic learning practice; self-diagnosis |
-| [PD.METHOD.010 Daily Reflective Review](../03-methods/PD.METHOD.010-daily-reflective-review.md) | Updated through daily reflection on what constrained progress |
-| [PD.METHOD.074 Самодиагностика по карте](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Ежемесячное обновление карты |
+| Функция | Описание |
+|---------|----------|
+| **Выявление главного ограничения** | Находит один фактор, который сильнее всего ограничивает развитие в данный момент |
+| **Приоритизация** | Сосредотачивает усилия на ограничении с наибольшим рычагом, а не на всём сразу |
+| **Проектирование траектории** | Даёт основу для индивидуальной траектории развития по текущему положению и пробелам |
+| **Осознание себя** | Делает невидимые ограничения (убеждения, мемы, состояния) видимыми и названными |
+| **Наблюдение во времени** | При периодическом обновлении показывает, как главное ограничение смещается по мере развития |
 
 ---
 
-## Consumed By
+## Производится
 
-| Consumer | How Used |
+| Метод | Примечание |
+|-------|------------|
+| [PD.METHOD.074 Самодиагностика по карте](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Заводит минимальную карту и обновляет её раз в месяц, а также по событию (работа идёт, а положение не меняется) <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору; месячный ритм — текст агентов, подтверждает автор (решение пилота № 10, пачка 2) --> |
+
+### Поставщики наблюдений
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Эти методы карту не создают и не обновляют; их записи — вход для действия «Собрать записи и выписать точки трения» метода PD.METHOD.074.
+
+| Метод или продукт | Что поставляет |
+|-------------------|----------------|
+| [PD.METHOD.010 Ежедневный рефлексивный разбор ролей и рабочих продуктов](../03-methods/PD.METHOD.010-daily-reflective-review.md) | Записи о том, что сдерживало продвижение за день |
+| [PD.METHOD.002 Обучение ученика](../03-methods/PD.METHOD.002-learner-method.md), [PD.WP.002 Работы ученика](./PD.WP.002-learner-works.md) | Работы ученика, среди них строки самонаблюдения в моменте ([PD.METHOD.016](../03-methods/PD.METHOD.016-self-diagnostics.md)) |
+| [PD.METHOD.012 Открытие и закрытие дня и сессии](../03-methods/PD.METHOD.012-day-rhythm.md) | Закрытия дня и недели |
+
+---
+
+## Используется
+
+| Потребитель | Как используется |
+|-------------|------------------|
+| [PD.METHOD.008 Стратегирование](../03-methods/PD.METHOD.008-strategizing.md) | Читает главное ограничение, чтобы выбрать действия по развитию на неделю |
+| [PD.METHOD.074 Самодиагностика по карте](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Предыдущая версия карты — вход следующего обновления; сравнение версий показывает смещение ограничения <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
+| Методы «после» по главному ограничению: цикл коррекции (LMS.M.045), [PD.METHOD.069 Изменение стиля](../03-methods/PD.METHOD.069-style-change.md), [PD.METHOD.022 Работа с состоянием](../03-methods/PD.METHOD.022-state-management.md) | Берут названное ограничение и следующий шаг: пробел в умении развивают, внешнее ограничение меняют в среде, ограничение в состоянии — работа с состоянием <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
+| Наставник / мастер | Использует карту, чтобы дать ученику адресную обратную связь |
+| Цифровой двойник (в перспективе) | Структурированные данные для персонализации с помощью ИИ |
+
+---
+
+## Критерии существования
+
+| Критерий | Проверка |
 |----------|----------|
-| [PD.METHOD.008 Strategizing](../03-methods/PD.METHOD.008-strategizing.md) | Reads bottleneck to prioritize development actions for the week |
-| Mentor / Master | Uses map to provide targeted feedback to the learner |
-| Digital twin (future) | Structured data for AI-adaptive personalization |
+| **Записанный документ** | Карта существует как файл, а не «в голове» |
+| **Дата версии** <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | У версии карты есть дата |
+| **Хотя бы одно измерение оценено** <!-- изменено при проработке Ф33 11.12 (было «оценены все пять измерений», перенесено в критерии качества), текст агента: проверить автору --> | Минимальная карта: хотя бы одно измерение имеет оценку |
+| **Главное ограничение названо** <!-- изменено при проработке Ф33 11.12; было: «One dimension is explicitly identified as current primary constraint» --> | Явно названо одно текущее главное ограничение |
+| **Субъективная оценка** <!-- изменено при проработке Ф33 11.12; было: «Each dimension rated as satisfactory or unsatisfactory» --> | Каждое оценённое измерение отмечено как удовлетворительное или неудовлетворительное |
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Критерии существования повторяют минимальную карту метода PD.METHOD.074: дата, хотя бы одно измерение с оценкой, одно названное главное ограничение. Пример из записи, точки трения с отметкой причины и следующий шаг — критерии качества версии после первого цикла.
+
+**Проверка существования**: может ли наставник, прочитав карту, понять (1) где ученик сейчас и (2) что его сильнее всего ограничивает? <!-- изменено при проработке Ф33 11.12; было: «Can a mentor read this map and understand (1) where the learner is now, (2) what constrains them most, and (3) what the proposed next action is?»; пункт (3) перенесён в критерий качества «Есть следующий шаг» -->
 
 ---
 
-## Existence Criteria
+## Критерии качества
 
-| Criterion | Test |
-|-----------|------|
-| **Written document** | Map exists as a file, not "in the head" |
-| **Five dimensions assessed** | States, beliefs, habits, environment, characteristics -- each has at least one assessment |
-| **Bottleneck named** | One dimension is explicitly identified as current primary constraint |
-| **Subjective rating** | Each dimension rated as satisfactory or unsatisfactory |
-| **Actionable** | For the named bottleneck, at least one method or action is specified |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Критерии качества относятся к версии после первого цикла; минимальной карте для существования они не нужны.
 
-**Existence check**: Can a mentor read this map and understand (1) where the learner is now, (2) what constrains them most, and (3) what the proposed next action is?
-
----
-
-## Quality Criteria
-
-| Criterion | Description | How to Verify |
-|-----------|-------------|---------------|
-| **Hierarchical** | Lower-level constraints checked before higher-level ones | States assessed before characteristics |
-| **Evidence-based** | Assessments reference observable data (behavior, artifacts), not abstract self-image | Each rating has concrete example |
-| **Single bottleneck** | One primary constraint, not a scattered list of "everything needs work" | Bottleneck section names exactly one dimension |
-| **Updated periodically** | Reviewed at least at strategizing sessions | Timestamp of last update present |
-| **Honest** | Includes uncomfortable truths (unproductive memes, harmful habits) | Presence of items rated "unsatisfactory" |
+| Критерий | Описание | Как проверить |
+|----------|----------|---------------|
+| **Иерархичность** | Ограничения нижнего уровня проверяются раньше верхнего | Состояния оценены раньше характеристик |
+| **Опора на наблюдения** | Оценки ссылаются на наблюдаемые данные (поведение, артефакты), а не на абстрактный образ себя | У каждой оценки есть конкретный пример из записи (строка самонаблюдения, закрытие дня или недели) <!-- изменено при проработке Ф33 11.12; было: «Each rating has concrete example»; уточнение в скобках — текст агента: проверить автору --> |
+| **Одно главное ограничение** | Одно главное ограничение, а не разбросанный список «всё требует работы» | В разделе «Главное ограничение» названо ровно одно <!-- изменено при проработке Ф33 11.12; было: «Bottleneck section names exactly one dimension» (ограничение — точка трения, отнесённая к измерению, а не целое измерение; см. «Снято…») --> |
+| **Ограничение из точек трения** <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Главное ограничение выбрано из выписанных точек трения | Главное ограничение есть среди точек трения и отнесено к измерению |
+| **Отметка причины** <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | У каждой точки трения отмечена причина | Причина: пробел в умении, внешнее ограничение или «не различено» |
+| **Есть следующий шаг** <!-- перенесено при проработке Ф33 11.12 из критериев существования; было: «**Actionable** — For the named bottleneck, at least one method or action is specified» --> | Для названного главного ограничения указан хотя бы один метод или действие | Наставник по карте понимает, какое следующее действие предложено |
+| **Условие пересмотра** <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Записано, что переоткроет вывод о главном ограничении | У главного ограничения есть условие пересмотра |
+| **Полнота** <!-- перенесено при проработке Ф33 11.12 из критериев существования, текст агента: проверить автору --> | Оценены все пять измерений: состояния, убеждения, привычки, окружение, характеристики | У каждого из пяти измерений есть хотя бы одна оценка; полнота не требуется для входа в цикл |
+| **Регулярное обновление** <!-- изменено при проработке Ф33 11.12 (было «как минимум на стратегических сессиях»), месячный ритм — текст агентов, подтверждает автор --> | Версия обновляется раз в месяц, а также по событию | Есть версия не старше месяца |
+| **Честность** | Включает неудобные правды (непродуктивные мемы, вредные привычки) | Есть пункты с оценкой «неудовлетворительно» |
 
 ---
 
-## Typical Form
+## Типичная форма
 
-| Form | Description |
-|------|-------------|
-| **Hierarchical table** | 5 rows (states, beliefs, habits, environment, characteristics) with status and bottleneck flag |
-| **Structured markdown** | Sections per dimension with assessment, evidence, and recommended action |
-| **Exocortex note** | Part of personal strategy repository with periodic updates |
+| Форма | Описание |
+|-------|----------|
+| **Иерархическая таблица** | 5 строк (состояния, убеждения, привычки, окружение, характеристики) с оценкой и отметкой главного ограничения |
+| **Структурированный markdown** | Разделы по измерениям с оценкой, примером из записи и рекомендованным действием |
+| **Заметка экзокортекса** | Часть личного стратегического репозитория с периодическими обновлениями |
 
-### Minimal Structure
+### Минимальная структура
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору. Структура приведена к составу PD.METHOD.074; прежняя структура — в разделе «Снято при проработке…» -->
+
+```
+Дата версии: ...
+
+## Измерения
+### [Измерение: состояния / убеждения / привычки / окружение / характеристики]
+Оценка: [удовлетворительно / неудовлетворительно]
+Пример из записи: ...
+(минимальная карта — хотя бы одно измерение; полная — все пять)
+
+## Точки трения
+- [Точка трения] — записи: ... — причина: [пробел в умении / внешнее ограничение / не различено]
+
+## Главное ограничение
+Ограничение: [точка трения] (измерение: ...)
+Почему: ...
+Условие пересмотра: ...
+Следующий шаг: ...
+```
+
+---
+
+## Антипаттерны
+
+| Антипаттерн | Почему проблема |
+|-------------|-----------------|
+| Всё неудовлетворительно | Нет приоритизации; человек распыляется по всем измерениям |
+| Главное ограничение не названо | Карта становится пассивным описанием без фокуса для действия |
+| Только положительные оценки | Самообман мешает найти реальные ограничения |
+| Обновлена один раз и больше не пересматривалась | Главное ограничение смещается со временем; устаревшая карта вводит в заблуждение |
+| Скопирована с шаблона без личного наполнения | Общие оценки не находят индивидуальных ограничений |
+| Пропуск нижних уровней | Работа над характеристиками при неустойчивых состояниях тратит усилия впустую |
+| Ограничение без следующего шага <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Ограничение названо, но действия по нему нет; карта не ведёт к изменению |
+
+---
+
+## Связанные рабочие продукты
+
+| Рабочий продукт | Отношение |
+|-----------------|-----------|
+| [PD.WP.005 Список неудовлетворённостей](./PD.WP.005-dissatisfaction-list.md) | Неудовлетворённости могут показать, в каком измерении главное ограничение |
+| [PD.WP.006 Стратегия](./PD.WP.006-strategy.md) | Стратегия включает главное ограничение как основной фокус развития |
+| [PD.WP.008 Прогресс мастерства](./PD.WP.008-mastery-progress.md) | Данные о прогрессе мастерства питают оценку на уровне характеристик |
+| [PD.WP.002 Работы ученика](./PD.WP.002-learner-works.md) | Записи за период, в том числе строки самонаблюдения в моменте, — вход обновления карты <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
+
+---
+
+## Режимы сбоя
+
+| Режим сбоя | Ссылка |
+|------------|--------|
+| Смешение артефакта с описанием | [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) |
+| Оптимизация того, что не является ограничением | PD.FAIL.023 |
+
+---
+
+## Снято при проработке, место не решено (автору)
+
+<!-- снято при проработке Ф33 11.12: решение пилота № 10 (пачка 2) — карту производит PD.METHOD.074, PD.METHOD.010 и PD.METHOD.002 только поставляют наблюдения -->
+- Строки таблицы «Produced By» в прежней формулировке:
+  - «[PD.METHOD.002 Learner Method] — Created as part of systematic learning practice; self-diagnosis»
+  - «[PD.METHOD.010 Daily Reflective Review] — Updated through daily reflection on what constrained progress»
+  - «[PD.METHOD.074 Самодиагностика по карте] — Ежемесячное обновление карты» (заменено строкой с ритмом «раз в месяц и по событию»)
+- Строка раздела «References»: «Produced by: PD.METHOD.002, PD.METHOD.010».
+
+<!-- снято при проработке Ф33 11.12: PD.METHOD.074 допускает минимальную карту с одним измерением; требование пяти измерений перенесено в критерии качества как «Полнота» -->
+- Критерий существования «**Five dimensions assessed** — States, beliefs, habits, environment, characteristics -- each has at least one assessment».
+
+<!-- изменено при проработке Ф33 11.12: прежние формулировки строк, которые остались в карте с другим смыслом; критерии существования сведены к минимальной карте PD.METHOD.074 -->
+- Критерий существования «**Bottleneck named** — One dimension is explicitly identified as current primary constraint» (теперь: «Главное ограничение названо» — одно ограничение, не обязательно целое измерение).
+- Критерий существования «**Subjective rating** — Each dimension rated as satisfactory or unsatisfactory» (теперь: каждое оценённое измерение; минимальной карте достаточно одного).
+- Критерий существования «**Actionable** — For the named bottleneck, at least one method or action is specified» (теперь — критерий качества «Есть следующий шаг»).
+- Проверка существования «Can a mentor read this map and understand (1) where the learner is now, (2) what constrains them most, and (3) what the proposed next action is?» (пункт (3) — в критерии качества «Есть следующий шаг»).
+- Критерий качества «**Evidence-based** … — Each rating has concrete example» (теперь с уточнением, какие записи считаются примером).
+- Критерий качества «**Single bottleneck** … — Bottleneck section names exactly one dimension» (теперь: названо ровно одно ограничение).
+
+<!-- снято при проработке Ф33 11.12: ритм обновления в PD.METHOD.074 — раз в месяц и по событию; месячный ритм — текст агентов, подтверждает автор -->
+- Критерий качества «**Updated periodically** — Reviewed at least at strategizing sessions — Timestamp of last update present».
+
+<!-- снято при проработке Ф33 11.12: прежняя минимальная структура требовала все пять измерений и не имела точек трения, причины и условия пересмотра -->
+- Прежняя минимальная структура:
 
 ```
 ## 1. States (Состояния)
@@ -125,42 +245,14 @@ Why: ...
 Next action: ...
 ```
 
----
-
-## Anti-Patterns
-
-| Anti-Pattern | Why Problematic |
-|--------------|-----------------|
-| Everything unsatisfactory | No prioritization; agent spreads thin across all dimensions |
-| No bottleneck named | Map becomes passive description without actionable focus |
-| Only positive assessments | Self-deception prevents identifying real constraints |
-| Updated once, never revisited | Bottleneck shifts over time; stale map misleads |
-| Copied from template without personalization | Generic assessments do not identify individual constraints |
-| Skipping lower levels | Working on characteristics when states are unstable wastes effort |
+Расхождение: в прежней структуре главное ограничение — целое измерение («Primary constraint: [dimension name]»), в PD.METHOD.074 — точка трения, отнесённая к измерению. Какая формулировка верна — решает автор.
 
 ---
 
-## Related Work Products
+## Ссылки
 
-| Work Product | Relationship |
-|--------------|--------------|
-| [PD.WP.005 Dissatisfaction List](./PD.WP.005-dissatisfaction-list.md) | Dissatisfactions may reveal which dimension is the bottleneck |
-| [PD.WP.006 Strategy](./PD.WP.006-strategy.md) | Strategy incorporates bottleneck as primary development focus |
-| [PD.WP.008 Mastery Progress](./PD.WP.008-mastery-progress.md) | Mastery progress data informs characteristic-level assessment |
+- Производится: [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md); поставщики наблюдений: [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md), [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)
+- Источник: [Карта диагностики ученика](https://systemsworld.club/t/karta-diagnostiki-uchenika/26015)
+- Карта пака: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
----
-
-## Failure Modes
-
-| Failure Mode | Link |
-|--------------|------|
-| Confusing artifact with description | [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) |
-| Optimizing non-constraint | PD.FAIL.023 |
-
----
-
-## References
-
-- Produced by: [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md), [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md)
-- Source: [Карта диагностики ученика](https://systemsworld.club/t/karta-diagnostiki-uchenika/26015)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+> 2026-12-11 — приведено к методу PD.METHOD.074 <!-- Ф33, пачка 2, решение пилота № 10 -->: текст переведён на русский; производитель — только PD.METHOD.074, PD.METHOD.010 и PD.METHOD.002 перенесены в поставщики наблюдений; введены понятия измерение, минимальная карта, точка трения, главное ограничение; критерии существования сведены к минимальной карте PD.METHOD.074 (дата, одно измерение с оценкой, одно главное ограничение), пример из записи, отметка причины, следующий шаг и условие пересмотра — в критериях качества; минимальная структура переписана под состав метода. Прежние формулировки, которые не подошли, — в разделе «Снято при проработке, место не решено (автору)».
