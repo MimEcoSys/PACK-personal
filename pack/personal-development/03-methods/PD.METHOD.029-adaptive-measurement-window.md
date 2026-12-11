@@ -1,12 +1,14 @@
 ---
 id: PD.METHOD.029
+name_ru: Адаптивное учётное окно по ступени мастерства
+name_en: Adaptive Measurement Window
 type: method
 status: active
 summary: "Адаптивное учётное окно расчёта активности по ступени: ст.1=7д, ст.2=28д, ст.3=56д, ст.4=84д, ст.5=168д"
 created: 2026-05-13
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
-  context: [PD.FORM.089, PD.METHOD.016]
+  context: [PD.FORM.089]
   use_in: [Аттестатор, stage_evaluator]
 source: WP-310 v2
 ---

@@ -1,147 +1,185 @@
 ---
 id: PD.METHOD.007
-name: Environment Formation
+name: Осознанное формирование окружения
+name_ru: Осознанное формирование окружения
+name_en: Environment Formation (conscious shaping of one's social surroundings)
 status: active
-summary: "Метод осознанного развития физической и социальной среды: типология агентов влияния (усилители/тормоза/зеркала), постановка в роль, системные уровни"
-catalog_code: [LMS.M.007, LMS.M.032]
-sota: current
+summary: "Осознанный выбор состава своего окружения — людей и сообществ — и своей позиции среди них: аудит по контекстам, карта окружения с типом каждого человека (усилитель, тормоз, зеркало), решение по каждому, поиск зеркала и выбор позиции «ученик / равный / учитель»; ИИ-среда в окружение не входит"
+catalog_code: LMS.M.032
+sota: hypothesis
 created: 2026-02-11
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
-  produces: []
-  uses: [PD.FORM.087]
-  fails_with: []
+  produces: [PD.WP.024]
+  uses: [PD.FORM.087, PD.FORM.003]
+  see_also: [PD.METHOD.085, PD.METHOD.084, PD.METHOD.008, PD.FAIL.028]
+  fails_with: [PD.FAIL.028]
   requires_role: [PD.ROLE.001]
-  precedes: [PD.METHOD.003, PD.METHOD.006]
-  follows: [PD.METHOD.008]
-tags: [environment, physical, social, workplace, community, agents, role-positioning]
+  precedes: []
+  follows: []
+tags: [окружение, люди, сообщество, усилитель, тормоз, зеркало, ролевая позиция]
 ---
 
-# [PD.METHOD.007] Environment Formation
+# PD.METHOD.007 — Осознанное формирование окружения
 
-> Методы каталога методов стиля жизни и работы эпохи ИИ, которые выполняет эта карточка: **LMS.M.007** «Настройка минималистичного рабочего места» (включение, основная карточка); **LMS.M.032** «Осознанное формирование окружения» (включение, основная карточка). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.032** «Осознанное формирование окружения» (включение, основная карточка). До 11.12.2026 эта карточка выполняла и LMS.M.007 «Настройка минималистичного рабочего места»; по решению пилота 11.12.2026 рабочее место описано отдельно — [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге, не в этой карточке.
 
----
+## Определение
 
-## Definition
+Осознанное формирование окружения — метод, по которому человек выясняет, кто из людей и сообществ влияет на его решения, мышление и поведение, и осознанно меняет состав этого окружения и свою позицию в нём, начиная с того, что есть сейчас.
 
-**Environment Formation** is a method of deliberate long-term development of the physical and social environment with which a person interacts. The environment includes physical objects (workspace, housing, clothing, urban space) and social connections (family, colleagues, communities, mentors, content creators). The method treats environment not as a given constraint but as a system that can be consciously developed from its current state.
+**Окружение** — люди и сообщества, с которыми человек взаимодействует и которые на него влияют, часто без умысла с обеих сторон. **Среда** — не окружение: рабочее место ([PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md)), цифровые источники ([PD.METHOD.084](PD.METHOD.084-digital-environment-cleanup.md)) и ИИ-среда настраиваются другими методами. ИИ-среда не считается частью окружения и не заносится в карту окружения, в том числе зеркалом: она задаёт вопросы и хранит карту, а живую обратную связь дают люди.
 
-Environment formation is NOT:
-- Creating environment from scratch (impossible — one always starts from current state)
-- Interior design alone (that is an applied skill within the broader method)
-- Social networking for its own sake (the goal is developmental environment, not contact accumulation)
-- Complete isolation from negative influences (impossible; the goal is gradual improvement)
+Осознанное формирование окружения — это НЕ:
+- создание окружения с нуля (невозможно — всегда начинают с текущего состава);
+- набор знакомств ради количества (цель — развивающее окружение, а не число контактов);
+- полная изоляция от нежелательных влияний (невозможна; цель — постепенное улучшение).
 
----
+## Назначение
 
-## Purpose
+Окружение, по наблюдению автора, — основной источник понятий, культурных шаблонов мышления и образцов поведения, и оно помогает или мешает войти в нужную роль. Если состав окружения не выбирается осознанно, по умолчанию, по наблюдению автора, преобладают тормоза, а зеркал не хватает. Метод делает состав окружения предметом решений: кого видеть чаще, кого реже, где искать честную обратную связь и в какой позиции быть в каждом контексте.
 
-| Function | Description |
-|----------|-------------|
-| **Enabling conditions** | Provides continuous, low-cost support from environment for achieving goals |
-| **Worldview formation** | Environment is the primary source of concepts, cultural memes, and mental models |
-| **Role activation** | Physical attributes and social setting help agent enter the required role |
-| **Attention economy** | Well-formed environment frees attention and time for investment in self-development |
-| **Positive impressions** | Continuous interaction with developed environment produces wellbeing |
+## Состав метода
 
----
+| Часть | Что происходит | Признак, что часть пройдена |
+|---|---|---|
+| Аудит по контекстам | Человек перечисляет, кто присутствует в каждом контексте его жизни: работа, учёба, досуг, семья, сообщества. | Список людей и сообществ по контекстам |
+| Карта окружения | Каждому человеку в каждом контексте присваивается тип влияния — усилитель, тормоз или зеркало (см. типологию ниже). Один и тот же человек в разных контекстах может играть разные роли. | Карта окружения: человек × контекст × тип |
+| Решение по каждому агенту | Для каждого записывается решение: видеться чаще; реже; переквалифицировать связь — сместить темы, ограничить время или сменить формат; выйти из связи. | У каждого человека в карте — решение |
+| Поиск зеркала | Если в карте нет ни одного зеркала, человек ищет отношения с честной обратной связью — например, в сообществе практиков или с равным партнёром. | Названо хотя бы одно зеркало или записано, где оно ищется |
+| Выбор позиции | Для каждого контекста выбирается своя позиция: ученик, равный или учитель (см. ниже). | У каждого контекста записана позиция |
 
-## Forces
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+О выходе из связи: прежний текст карточки предписывал не разрывать связь, а постепенно смещать частоту общения, а каталог называет результатом метода и «решения о выходе». Здесь оба сведены так: по умолчанию сдвиг постепенный (чаще / реже / переквалификация); выход из связи — допустимое крайнее решение, которое записывается с причиной.
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+### Типология агентов окружения
 
-| Force | Tension |
-|-------|---------|
-| Autonomy ↔ Openness | Key Distinction "Autonomy vs. Openness" already states the agent must simultaneously resist being captured by environment and remain open to its influence — Environment Formation exists precisely to hold this pair together, not resolve it |
-| Amplifier proximity ↔ anchor loyalty | Agent Typology frames amplifiers as pulling upward and anchors as holding in place (often loyal old friends or family); Frequency tuning calls for increasing amplifier exposure and reducing anchor exposure "not eliminate — gradual shift," which keeps loyalty and growth in permanent tension |
-| Learner position (growth) ↔ Teacher position (identity lock-in) | Role Positioning's own table names Learner's risk as ego resistance and Teacher's risk as locking into "expert" identity; the Optimal pattern of occupying all three positions at once is the method's answer to holding growth and stable identity together |
+Агент окружения — человек или сообщество в функциональной роли влияния; это не то же, что друг или коллега. Эта таблица — единственное определение типов в карточке.
 
----
+| Тип | Как влияет | Пример |
+|---|---|---|
+| **Усилитель** | Тянет вверх: показывает, что возможно больше, задаёт более высокую планку, поддерживает регулярность и глубину практики вопросами и обратной связью | Наставник, более опытный коллега, сообщество практиков более высокого уровня |
+| **Тормоз** | Удерживает на месте: подкрепляет прежние шаблоны и сопротивляется изменениям — обычно не со зла, а из предпочтения стабильности | Старые друзья, которые отговаривают от новых занятий; коллеги, для которых посредственность — норма |
+| **Зеркало** | Честно возвращает человеку его фактическое поведение и результаты — такими, какие они есть, а не какими их хотелось бы видеть | Доверенный равный, который скажет «ты откладываешь», партнёр по взаимной отчётности, коуч |
 
-## Inputs
+**Переквалификация** — изменение контекста взаимодействия с тормозом без конфликта: смещение тем, ограничение времени, смена формата.
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Current environment state | Assessment of physical and social environment | Yes |
-| Dissatisfaction analysis | Which elements of environment need improvement | Yes |
-| Understanding of environment characteristics | Functionality, aesthetics, developmental potential, motivational capacity | Yes |
-| Time and financial resources | Investment budget for environment development | Yes |
+### Ролевые позиции
 
----
+Формирование окружения — это выбор не только людей, но и своей позиции в каждом отношении: одно и то же отношение развивает или застаивается в зависимости от позиции. Позиция выбирается на деле, а не изображается.
 
-## Outputs (Work Products)
+| Позиция | Что даёт | Риск |
+|---|---|---|
+| **Ученик** (рядом с более умелым) | Наибольший рост, доступ к эффекту усилителя | Сопротивление самолюбия («я уже должен это знать») |
+| **Равный** (обмен на равных) | Взаимная сверка, эффект зеркала | Зона комфорта: без внешнего вызова застаивается |
+| **Учитель** (объясняет менее умелому) | По наблюдению автора, углубляет собственное понимание («эффект Фейнмана»: объясняя, сам лучше понимаешь); становится усилителем для других | Застревание в образе «эксперта» и остановка в обучении |
 
-| Output | Description |
-|--------|-------------|
-| Functional environment | Physical space optimized for task execution without obstacles |
-| Aesthetic environment | Space that produces positive impressions and beauty |
-| Developmental environment | Environment that promotes learning and talent development |
-| Motivational environment | Social setting that pushes agent forward |
-| Environment development projects | Documented plans for improving specific environment elements |
+Рисунок, который автор считает лучшим: в разных контекстах человек одновременно занимает все три позиции — где-то ученик, где-то равный, где-то учитель.
 
----
+Ролевая позиция — механизм, через который идёт ролевая траектория созидателя ([PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md)): в роли ученика человек в большинстве контекстов ученик; в роли интеллектуала — встаёт в позицию равного рядом с мыслителями; в роли профессионала — учитель в своей области и ученик в смежных; в роли просветителя — осознанно строит окружение, в котором растут другие.
 
-## Roles Involved
+### Связь со ступенями ученика (PD.FORM.003)
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Assesses, plans, and executes environment improvements |
+| Ступень | Типичный состав окружения | Что меняется |
+|---|---|---|
+| Случайный (1) | Не осознаётся; по умолчанию преобладают тормоза | Влияние окружения не замечается |
+| Практикующий (2) | Первый усилитель (учитель, наставник, сообщество курса) | Человек начинает замечать: «эти люди тянут меня вперёд» |
+| Систематический (3) | Осознанный выбор сообщества; меньше контакта с тормозами | Окружение становится осознанно используемым средством |
+| Дисциплинированный (4) | Сбалансированный состав; зеркала ищутся намеренно | Первый поворот вовне: «кто я рядом с этими людьми?» |
+| Проактивный (5) | Сам — агент влияния для других; строит окружения-усилители | Становится усилителем для других |
 
----
+### Человек и ИИ-среда
 
-## Related Methods
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Оценки людей и решения о связях принимает только человек. ИИ-среда задаёт вопросы аудита и хранит карту окружения; в окружение она не входит и в карте не числится.
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Determines priorities — environment projects may emerge from strategizing |
-| [PD.METHOD.003 Systematic Slow Reading](./PD.METHOD.003-systematic-slow-reading.md) | Depends on — requires comfortable workspace with large screen |
-| [PD.METHOD.006 Leisure Organization](./PD.METHOD.006-leisure-organization.md) | Depends on — leisure happens within formed environment |
+## Когда применять
 
----
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+- Круг общения тянет назад: новые занятия отговаривают, посредственность считается нормой.
+- Рядом нет никого, кто честно скажет, что человек делает на самом деле (нет зеркала).
+- Человек во всех контекстах занимает одну позицию — всегда ученик или всегда эксперт.
 
-## Key Distinctions
+## Когда не применять
 
-| Distinction | Why It Matters |
-|-------------|----------------|
-| Physical environment vs. Social environment | Different objects of influence, both equally important; division is conventional as they intertwine |
-| Forming vs. Creating from scratch | Personal environment is developed from current state, not built anew |
-| Fundamental knowledge vs. Applied practice | Method includes both understanding (what, for whom, why) and applied skills (design, curation) |
-| Autonomy vs. Openness | Agent must be simultaneously autonomous (not letting environment capture attention) and open (receiving its influence) |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+- Мешают цифровые источники (уведомления, ленты, подписки), а не люди — это очистка цифровой среды ([PD.METHOD.084](PD.METHOD.084-digital-environment-cleanup.md)).
+- Нужно собрать условия для работы в любом месте — это настройка минималистичного рабочего места ([PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md)).
+- Нужно настроить свою ИИ-среду — это не метод окружения.
 
----
+## Входы
 
-## Ключевые понятия
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Текущий состав окружения | Кто есть в каждом контексте сейчас | Да |
+| Неудовлетворённости | Что в окружении мешает | Да |
+| Время | На новые связи и поддержание нужных | Да |
 
-| Понятие | Определение | Что это НЕ |
-|---------|-------------|------------|
-| **Окружение** | Совокупность агентов, условий и инструментов, влияющих на созидателя через паттерны взаимодействия | ≠ социальный круг, ≠ среда |
-| **Агент окружения** | Функциональная роль в системе влияний: усилитель, тормоз или зеркало | ≠ друг, ≠ коллега |
-| **Формирование окружения** | Проектирование среды влияний: выбор агентов, условий, инструментов | ≠ адаптация, ≠ случайное окружение |
-| **Аудит окружения** | Инвентаризация влияний среды на созидателя по типам агентов | ≠ самоанализ, ≠ оценка коллег |
-| **Карта окружения** | Артефакт аудита окружения: таблица агентов × типов влияний | ≠ список друзей, ≠ сетевая диаграмма |
-| **Агент-усилитель** | Агент, который поддерживает регулярность и глубину практики через вопросы и обратную связь | ≠ наставник, ≠ контролёр |
-| **Агент-тормоз** | Агент, который снижает интенсивность или частоту контакта, требующий управления границами | ≠ враг, ≠ токсичный человек |
-| **Агент-зеркало** | Агент, который отражает состояние пилота без оценки, помогая замечать дрейф | ≠ критик, ≠ ментор |
-| **Переквалификация** | Изменение контекста взаимодействия с агентом-тормозом через смещение тем, ограничение времени или смену формата | ≠ конфликт, ≠ адаптация |
-| **Ролевое позиционирование** | Осознанный выбор роли (ученик, равный, учитель) в конкретном социальном контексте | ≠ притворство, ≠ манипуляция |
+## Результат и как проверить
 
----
+| Выход | Описание |
+|---|---|
+| Карта окружения ([PD.WP.024](../04-work-products/PD.WP.024-environment-map.md)) | Человек × контекст × тип влияния, с решением по каждому человеку |
+| Список поддерживающих связей | Усилители и зеркала, которые человек решил поддерживать |
+| Позиции по контекстам | Ученик / равный / учитель в каждом контексте |
 
-## Bias-Annotation
+**Проверка результата:** в карте у каждого человека есть тип и решение; названо хотя бы одно зеркало или записано, где оно ищется; у каждого контекста записана позиция.
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.032).** Заполнена карта окружения хотя бы для одного контекста: люди, тип каждого и решение по каждому.
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Aspiration substituted for audit | Inputs call for an honest "Current environment state" assessment before any change, but attention drifts toward the desired end-state (aesthetic, motivational) and skips documenting what is actually there now |
-| Quick impression over compounding project | Purpose names "Positive impressions" as a function, but attention drifts toward one-off purchases or changes that produce an immediate pleasant feeling, at the expense of the longer "Environment development projects" (Outputs) that would compound |
+## Связанные методы
 
----
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.084](PD.METHOD.084-digital-environment-cleanup.md) Очистка цифровой среды | Вместо: когда мешают цифровые источники, а не люди |
+| [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) Настройка минималистичного рабочего места | Соседний: физические условия работы; до 11.12.2026 описывался в этой карточке |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Стратегирование | См. также: задачи по окружению могут появляться из стратегирования |
 
-## System Levels
+## Ключевые различения
 
-Environment formation operates at multiple system levels:
+- Окружение ≠ среда: окружение — люди и сообщества; рабочее место, цифровые источники и ИИ-среда — среда, их настраивают другие методы.
+- Агент окружения ≠ друг, коллега: тип — функция влияния в контексте, а не степень близости.
+- Формирование ≠ создание с нуля: окружение развивается из текущего состава.
+- Самостоятельность ≠ открытость: человек одновременно не даёт окружению захватить внимание и остаётся открыт его влиянию.
+
+## Силы
+
+| Сила | Напряжение |
+|---|---|
+| Самостоятельность ↔ открытость | Человек должен и не поддаваться окружению, и принимать его влияние; метод держит эту пару, а не разрешает её. |
+| Близость к усилителям ↔ верность тормозам | Тормоза — часто старые друзья или семья; чаще видеть усилителей и реже тормозов — постоянное напряжение между верностью и ростом. Поэтому по умолчанию сдвиг постепенный. |
+| Позиция ученика (рост) ↔ позиция учителя (застревание в образе) | Ответ метода — занимать все три позиции в разных контекстах. |
+
+## Искажения
+
+| Искажение | Направление |
+|---|---|
+| Желаемое вместо аудита | Внимание уходит к желаемому окружению, а честное описание текущего состава пропускается. |
+| Слепота к тормозам | Тормоза не распознаются, потому что это близкие друзья или семья; верность путается с развитием. |
+
+## Типичные сбои
+
+- [PD.FAIL.028](../05-failure-modes/PD.FAIL.028-social-environment-dependency.md) Зависимость от социального окружения.
+- Окружение как данность: состав людей считается неизменным.
+- Застывший круг: мысли и сведения берутся из устаревших источников, мышление идёт старыми шаблонами.
+- Нет поддержания: связи требуют регулярного общения, иначе окружение меняется само.
+- Избегание зеркал: рядом только те, кто соглашается.
+- Вечный ученик: человек никогда не встаёт в позицию учителя, и понимание не углубляется.
+- Жёсткость позиции: одна позиция во всех контекстах (всегда эксперт или всегда новичок).
+
+## Снято при проработке, место не решено (автору)
+
+<!-- оставлено при проработке Ф33 11.12: содержание прежнего описания (c98bd22) о физической среде шире рабочего места и о модели среды. После разделения (решение № 5) в PD.METHOD.007 осталось окружение-люди, в PD.METHOD.085 — минимальный набор условий рабочего слота; это содержание ни туда, ни туда не вошло. Автору решить: вернуть в 007, перенести в 085, в отдельное описание или снять. Текст — прежний (английский оригинал), без изменений -->
+Прежнее описание охватывало физическую и социальную среду целиком. После разделения ни это описание (люди), ни [PD.METHOD.085](PD.METHOD.085-minimal-workplace-setup.md) (минимальный набор условий рабочего слота) не описывают следующее. Текст — прежний, c98bd22.
+
+**Физическая среда шире рабочего места (Definition):** «The environment includes physical objects (workspace, housing, clothing, urban space) and social connections (family, colleagues, communities, mentors, content creators). The method treats environment not as a given constraint but as a system that can be consciously developed from its current state.» Не является: «Interior design alone (that is an applied skill within the broader method)».
+
+**Функции (Purpose):** Enabling conditions — continuous, low-cost support from environment for achieving goals; **Role activation — physical attributes and social setting help agent enter the required role** (вход в роль через атрибуты); Attention economy — well-formed environment frees attention and time for investment in self-development; Positive impressions — continuous interaction with developed environment produces wellbeing.
+
+**Модель четырёх характеристик среды** (Inputs, Outputs, SoTA): functionality, aesthetics, developmental potential, motivational capacity. Выходы: functional environment (physical space optimized for task execution without obstacles); aesthetic environment (space that produces positive impressions and beauty); developmental environment (promotes learning and talent development); motivational environment (social setting that pushes agent forward); environment development projects (documented plans for improving specific environment elements). Вход: time and financial resources — investment budget for environment development.
+
+**Системные уровни (System Levels):**
 
 | Level | Examples |
 |-------|----------|
@@ -151,99 +189,28 @@ Environment formation operates at multiple system levels:
 | Community | Professional communities, learning groups |
 | City/Society | Urban environment, public spaces |
 
----
+**Различения:** Physical environment vs. Social environment — different objects of influence, both equally important; division is conventional as they intertwine. Fundamental knowledge vs. Applied practice — method includes both understanding (what, for whom, why) and applied skills (design, curation).
 
-## Agents of Influence (Social Environment)
+**Сбои:** Neglecting one component — working only on physical or only on social environment; Perfectionism about current state — exhausting attention on non-ideal aspects instead of accepting and improving gradually; Missing applied skills — not learning specific skills needed (design, content curation, community building); No investment — not allocating time and resources for environment development.
 
-People in the environment act as **agents of influence** — they shape decisions, thinking, and behavior of the person, often without conscious intent from either side.
+**Искажение:** Quick impression over compounding project — attention drifts toward one-off purchases or changes that produce an immediate pleasant feeling, at the expense of the longer «Environment development projects» that would compound (близкое искажение для рабочего места — в PD.METHOD.085).
 
-### Agent Typology
+**Связи:** PD.METHOD.003 — depends on comfortable workspace with large screen (теперь — вход «Рабочее место» в 003); PD.METHOD.006 — leisure happens within formed environment.
 
-| Type | Effect | Example |
-|------|--------|---------|
-| **Amplifiers** | Pull upward: demonstrate that more is possible, set higher standards | Mentor, advanced colleague, community of practitioners at a higher level |
-| **Anchors** | Hold in place: reinforce existing patterns, resist change (usually not malicious — they prefer stability) | Old friends who discourage new pursuits, colleagues who normalize mediocrity |
-| **Mirrors** | Provide honest feedback: reflect actual behavior and results back | Trusted peer who says «you are procrastinating», coach, accountability partner |
+**Критерий пересмотра (вторая половина):** «or if virtual environments fully substitute physical ones».
 
-**Key insight:** the same person can play different agent roles in different contexts. A colleague may be an amplifier in professional domain and an anchor in personal development.
+## Опора на свод принципов
 
-### Conscious Formation of Agent Composition
+По сверке каталога: паттерны CB.1 и CB.3 (управление сообществом) опирают метод частично — это язык организатора сообщества, а не личного круга. Перенос из психологии среды и управления сообществами на личный круг — гипотеза. Утверждение «сообщество практиков нужного уровня — самый действенный способ сменить состав окружения» — мнение автора, на применениях не проверено.
 
-- **Audit**: identify which agents are currently present in each life context (work, learning, leisure, family)
-- **Frequency tuning**: increase interaction with amplifiers, reduce with anchors (not eliminate — gradual shift)
-- **Mirror deficit**: most people lack mirrors. Actively seek honest-feedback relationships.
-- **Community as amplifier**: joining a community of practitioners at the desired level is the most efficient way to shift the agent composition
+## Статус
 
-### Connection to Learner Stages (PD.FORM.003)
+**Статус:** `hypothesis`.
 
-| Stage | Typical agent composition | What changes |
-|-------|--------------------------|-------------|
-| Random (0) | Unexamined; anchors dominate by default | No awareness of agent influence |
-| Practicing (1) | First amplifier (teacher, mentor, course community) | Begins to notice: «these people pull me forward» |
-| Systematic (2) | Deliberate community choice; reducing anchor exposure | Environment becomes a conscious tool |
-| Disciplined (3) | Balanced composition; mirrors actively sought | First outward turn: «who am I around these people?» |
-| Proactive (4) | Agent of influence for others; builds amplifying environments | Becomes an amplifier for others |
+**Основание:** методология Aisystant и опыт автора; модель влияния окружения на мышление — со ссылкой на исследования ситуативного познания и психологии среды, без конкретных источников в описании.
 
----
+**Критерий пересмотра:** появятся данные, что состав окружения не влияет измеримо на развитие человека, <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> или что осознанный выбор окружения не даёт отличий от стихийного.
 
-## Role Positioning
+Карта пака: [PD.MAP.001](../07-map/PD.MAP.001.md).
 
-Environment formation includes not only **choosing people** but also **choosing which role you occupy** in each relationship. The same relationship can develop or stagnate depending on your role position.
-
-### Principle
-
-**Role positioning** = conscious choice of which role you take in a given social context. Not pretending — genuinely placing yourself in a position that enables growth.
-
-| Position | Effect | Risk |
-|----------|--------|------|
-| **Learner** (next to someone more skilled) | Maximum growth; access to amplifier effect | Ego resistance («I should already know this») |
-| **Peer** (equal exchange) | Mutual calibration, mirror effect | Comfort zone — can stagnate without external challenge |
-| **Teacher** (explaining to someone less skilled) | Deepens own understanding (Feynman effect); becomes amplifier for others | Can lock into «expert» identity and stop learning |
-
-**Optimal pattern:** simultaneously occupy all three positions in different contexts. Always be a learner somewhere, a peer somewhere, and a teacher somewhere.
-
-### Connection to Creator Role Trajectory (PD.FORM.087)
-
-Role positioning is the **micro-mechanism** through which the creator role trajectory operates:
-- As **Learner** (role in trajectory) — you position yourself as learner in most contexts
-- As **Intellectual** — you begin positioning as peer with thinkers
-- As **Professional** — you are a teacher in your domain, learner in adjacent ones
-- As **Enlightener** — you consciously build environments where others can grow
-
----
-
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Environment as given | Treating environment as unchangeable constraint instead of developable system |
-| Neglecting one component | Working only on physical or only on social environment |
-| Stagnant environment | Drawing information from outdated sources, thinking in old memes |
-| Perfectionism about current state | Exhausting attention on non-ideal aspects instead of accepting and improving gradually |
-| No systematic maintenance | Environment changes on its own if not maintained; relationships require scheduled communication |
-| Missing applied skills | Not learning specific skills needed (design, content curation, community building) |
-| No investment | Not allocating time and resources for environment development |
-| Anchor blindness | Not recognizing anchors because they are close friends or family; confusing loyalty with development |
-| Mirror avoidance | Avoiding honest feedback; surrounding only with people who agree |
-| Permanent learner position | Always positioning as learner, never as teacher — blocks deepening of understanding and contribution |
-| Role rigidity | Locked into one role position in all contexts (always expert, always novice) |
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: The four-characteristic model of environment (functionality, aesthetics, developmental potential, motivation) and system-level approach draw from Aisystant methodology. Environmental influence on cognition is supported by research on situated cognition and environmental psychology.
-
-**Revision criterion**: Status would change if evidence shows environment has no measurable effect on agent productivity and development, or if virtual environments fully substitute physical ones.
-
----
-
-## References to Related Items
-
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-23 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `pack/_template/03-methods/_method-card-template.md`.
+> 2026-12-11 — переработка по критической проработке пачки 1: рабочее место выделено в PD.METHOD.085 (решение пилота № 5); ИИ-среда не считается частью окружения и не заносится в карту, в том числе зеркалом (решение пилота № 6); содержание о физической среде шире рабочего места — в разделе «Снято при проработке, место не решено (автору)».

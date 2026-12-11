@@ -1,186 +1,165 @@
 ---
 id: PD.METHOD.012
-name: Day Rhythm (OWC Fractal)
+name: Открытие и закрытие дня и сессии
+name_ru: «Открытие и закрытие дня и сессии»
+name_en: Day Rhythm (Open-Work-Close at Day and Session scale)
 type: method-card
 status: active
-summary: "Fractal Open-Work-Close pattern at Day and Session scales — structuring entry, work rules, and reflective closure for each day"
+summary: "Один порядок «открытие — работа — закрытие» на двух масштабах: в начале дня или рабочего слота человек смотрит итоги вчера и выбирает дела с результатом, в конце — сверяет сделанное с планом, называет удавшееся и что первым завтра; тот же порядок короче — для отдельной рабочей сессии"
 catalog_code: LMS.M.008
 created: 2026-03-14
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
   uses: [D.076, D.077]
   produces: [PD.WP.014]
   prevents: []
+  see_also: [PD.METHOD.008, PD.METHOD.010, PD.METHOD.072, PD.METHOD.073, PD.METHOD.076, PD.METHOD.022, PD.METHOD.048]
 ---
 
-# [PD.METHOD.012] Day Rhythm (OWC Fractal)
+# [PD.METHOD.012] Открытие и закрытие дня и сессии
 
-> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.008** («Открытие и закрытие дня и сессии», тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.008** «Открытие и закрытие дня и сессии» (тождество: описание и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей, привязка к программе) хранится в каталоге, не в этом описании.
 
----
+## Определение
 
-## Definition
+**Открытие и закрытие дня и сессии** — метод, в котором рабочий день (или рабочий слот) проходит три стадии: открытие (вход в работу), работа, закрытие (итог). Тот же порядок применяется к отдельной рабочей сессии внутри дня. Это единственное описание действий открытия и закрытия дня: каскад стратегирования ([PD.METHOD.008](PD.METHOD.008-strategizing.md), стадии 3 и 5) ссылается сюда.
 
-**Day Rhythm** is the application of the Open-Work-Close (OWC) fractal pattern at the Day scale. It structures each working day into three stages: entry into context (Open), execution with meta-rules (Work), and reflective closure (Close). The same OWC pattern applies at Session scale within the day, creating a fractal structure.
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Кто применяет:** ученик со ступени 1; повод — начало и конец рабочего дня или рабочего слота.
 
-Day Rhythm is NOT:
-- A rigid schedule (which prescribes fixed hours — Day Rhythm prescribes stages and transitions)
-- Time accounting (which records how time was spent — Day Rhythm structures how time is entered and exited)
-- A to-do list (which tracks tasks — Day Rhythm tracks stages and state transitions)
+Метод — это НЕ:
+- жёсткое расписание (оно задаёт часы; метод задаёт стадии и переходы между ними);
+- учёт времени (он записывает, как прошло время; метод задаёт, как в работу входят и как из неё выходят);
+- список дел (он следит за задачами; метод — за переходами между стадиями).
 
----
+## Назначение
 
-## Purpose
+| Функция | Что даёт |
+|---|---|
+| **Осознанный вход в работу** | Переход «не работаю → работаю» делается сознательно, а не начинается с первой попавшейся задачи |
+| **Итог дня** | Сделанное сверено с планом, удавшееся названо, первое дело завтра выбрано |
+| **Один порядок на двух масштабах** | День и сессия открываются и закрываются одинаково — одна привычка вместо двух |
 
-| Function | Description |
-|----------|-------------|
-| **Context entry** | Structured transition from "off" to "working" — prevents cold starts |
-| **Self-development priority** | Ensures self-development slot is always first, never displaced by urgency |
-| **Rhythm maintenance** | Pomodoro cycles + break reminders prevent overwork and attention decay |
-| **Reflective closure** | Daily review of what was learned, praise ritual, prep for tomorrow |
-| **Fractal consistency** | Same OWC pattern at Day and Session scales — one mental model |
+Утверждения «предотвращает холодный старт» и «предотвращает переутомление и падение внимания» — **по опыту автора**, данных применения другими людьми нет. Метод перенесён с порядка работы ИИ-агента в IWE на день человека; верность переноса — **гипотеза**.
 
----
+## Состав метода
 
-## Forces
+### Масштаб дня (или рабочего слота)
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+| Стадия | Повод | Что делает человек | Что делает ИИ-среда (если есть) | Признак, что стадия пройдена |
+|---|---|---|---|---|
+| **Открытие** | Начало рабочего дня или слота | 1. Открыть запись дня.<br>2. Посмотреть итоги вчера: что сделано, что первым на сегодня (из закрытой записи вчерашнего дня).<br>3. Выбрать 1–3 дела на день, у каждого назвать результат ([PD.METHOD.072](PD.METHOD.072-work-product-per-task.md)); если есть план недели — брать из него, если нет — одно своё дело и его результат.<br>4. Поставить слот саморазвития первым ([PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md)).<br>5. Проверить, не день ли сегодня недельной сессии стратегирования ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Показывает итоги вчера и план недели, список черновиков, события календаря; держит запись дня | В записи дня названы дела дня, у каждого — результат |
+| **Работа** | Между открытием и закрытием | Работать по делам дня помидорами; после 50 минут непрерывной работы — перерыв; каждую рабочую сессию открывать и закрывать (ниже); между сессиями сверяться с планом дня | Напоминает о перерыве (после 50 минут непрерывной работы) и о плане между сессиями | — |
+| **Закрытие** | Конец рабочего дня или слота | 1. Сверить сделанное с планом дня: что сделано, что нет; по каждому несделанному делу выбрать один из трёх вариантов — закрыть, перенести, переформулировать.<br>2. Назвать, что узнал за день, и записать.<br>3. Назвать одно, что удалось, и записать ([PD.METHOD.076](PD.METHOD.076-daily-self-praise.md)).<br>4. Проверить, не забыто ли обещанное на сегодня.<br>5. Назвать, что первым завтра, и записать | Собирает сделанное за день; задаёт вопросы закрытия по одному; записывает ответы словами человека; предлагает, что похвалить, — решает человек | В записи дня есть итог: что сделано и что первым завтра |
 
-| Force | Tension |
-|-------|---------|
-| Ritual lightweight ↔ ritual completeness | Constraints cap Open/Close at "5-10 min each", yet Purpose loads that same window with context entry, self-development priority, and reflective closure at once |
-| Self-development priority ↔ daily urgency | Purpose ensures "self-development slot is always first, never displaced by urgency", but the Work stage runs alongside whatever urgent items the day brings, and both compete for the identical morning position |
-| Fractal consistency ↔ rhythm maintenance | Running Day-scale OWC nested with Session-scale OWC at once ("one mental model") competes with keeping the pomodoro/break cadence of Rhythm maintenance simple — more structural layers can itself become the overhead Day Rhythm exists to remove |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору. Действия открытия и закрытия взяты из прежней таблицы «Key Actions» и раскрыты по правкам проработки; «проверка обещанного» — прежнее «not forgotten check»; ночные логи и обзор мира из открытия убраны как служебная работа IWE. -->
 
----
+Рефлексия по ролям и продуктам дня ([PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md)) в закрытие не входит: она идёт **после** закрытия, когда на неё есть время. Закрытие должно оставаться коротким.
 
-## Inputs
+Правила стадии «Работа» по прежнему тексту автора (шесть правил): саморазвитие первым, каждая сессия открывается и закрывается, помидоры, перерыв после 50 минут непрерывной работы, сверка с планом между сессиями, день стратегирования. Защита слота саморазвития подробно описана в [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md).
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Weekly plan | Current WeekPlan with priority work packages | Yes |
-| Yesterday's results | Commits and outcomes from previous day | Yes |
-| Day rhythm config | Personalization: strategy day, topics, pomodoro settings | No (defaults exist) |
-| Self-development context | Current guide, progress, draft list | No |
+<!-- перенесено при проработке Ф33 11.12 из PD.METHOD.008 (c98bd22, «Каскад по артефактам», фаза Ф7 «Закрытие дня»): три варианта для несделанного дела «закрыть / перенести / переформулировать» — текст автора; решение № 12 исключило только «три варианта плана на завтра», не эти -->
 
----
+### Масштаб сессии (внутри дня)
 
-## Outputs (Work Products)
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+| Стадия | Повод | Что делает человек | Что делает ИИ-среда (если есть) | Признак, что стадия пройдена |
+|---|---|---|---|---|
+| **Открытие** | Начало работы над задачей | Назвать результат сессии и роль, в которой входит в работу | Подгружает записи по делу | Результат сессии и роль названы |
+| **Работа** | После открытия | Работать над задачей; на рубежах записывать то, что узнал | Сохраняет записи | — |
+| **Закрытие** | Задача сделана или время сессии вышло | Записать результат сессии и что узнал; отметить статус дела | Сохраняет запись и статус | Результат сессии и статус дела записаны |
 
-| Output | Link | Description |
-|--------|------|-------------|
-| DayPlan | [PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md) | Daily plan with yesterday's results, today's priorities, and end-of-day reflection |
+Сессия саморазвития устроена так же; что в ней делается (медленное чтение, мышление письмом, работа с черновиками), задают соответствующие методы ([PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)), защиту слота — [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md).
 
----
+## Когда применять
 
-## Procedure
+- Каждый рабочий день, в начале и в конце работы.
+- Каждый рабочий слот (если день состоит из отдельных слотов).
+- Масштаб сессии — при каждом обращении к задаче внутри дня.
 
-### Day Scale
+## Когда не применять
 
-| Stage | Trigger | Key Actions |
-|-------|---------|-------------|
-| **Open** | "open day" / morning start | Yesterday's results, today's plan (self-dev first), drafts list, strategy day check, overnight logs, world digest |
-| **Work** | Between Open and Close | 6 meta-rules: self-dev first, sessions=OWC, pomodoros, break reminders (>50 min), plan check between sessions, strategy day |
-| **Close** | "close day" / end of work | Review (commits vs plan), what learned, praise, not forgotten check, prep for tomorrow |
+- День отдыха без запланированной работы.
+- День с одной короткой задачей (меньше 15 минут) — вместо открытия и закрытия дня достаточно открытия и закрытия сессии.
 
-### Session Scale (within Day)
+## Входы
 
-| Stage | Trigger | Key Actions |
-|-------|---------|-------------|
-| **Open** | Any task assignment | WP Gate check, role ritual, context loading |
-| **Work** | After Open | Capture-to-Pack on milestones, pre-action gates |
-| **Close** | "closing" / task done | Knowledge extraction, status update, commit+push |
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Закрытая запись вчерашнего дня | Что сделано и что первым на сегодня | Нет (при первом применении её нет) |
+| План недели | Дела недели с приоритетами ([PD.METHOD.008](PD.METHOD.008-strategizing.md)) | Нет: без него — одно своё дело и его результат |
+| Записи о сделанном за вчера | Что сделано, по записям или по памяти | Нет |
+| Настройки дня | День стратегирования, слот саморазвития | Нет |
 
-### Self-Development Session (special type)
+## Результат и как проверить
 
-A conscious OWC session for self-development:
-- **Open**: Show current guide, progress, draft list
-- **Work**: Slow reading, thinking in writing, draft work
-- **Close**: Standard close + captures to Pack
+| Выход | Ссылка | Описание |
+|---|---|---|
+| Запись дня | [PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md) | Итоги вчера, дела дня с результатами, итог дня: что сделано, что удалось, что первым завтра |
 
----
+**Проверка результата:** в записи дня есть утренняя часть (дела с результатами) и вечерняя (сделанное против плана, что первым завтра).
 
-## Roles Involved
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.008).** Есть запись дня с итогом: что сделано и что первым завтра.
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| Strategist | Owns Day-scale OWC: opens day, sets priorities, closes day with reflection |
-| Executor | Owns Session-scale OWC: opens/closes individual work sessions within the day |
+Метод работает без наставника и без ИИ-среды: открытие и закрытие можно делать в бумажной записи. ИИ-среда лишь помогает (показывает, спрашивает, записывает); решения и формулировки — за человеком.
 
----
+## Связанные методы
 
-## Related Methods
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Стратегирование | Этот метод — стадии 3 и 5 его каскада; после закрытия недели идёт недельная сессия |
+| [PD.METHOD.072](PD.METHOD.072-work-product-per-task.md) Рабочий продукт на каждую задачу | Опора: у каждого дела дня назван результат |
+| [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md) Защита ежедневных слотов саморазвития | Соседний: ставит слот саморазвития первым в день |
+| [PD.METHOD.076](PD.METHOD.076-daily-self-praise.md) Ежедневная самопохвала | Используется в закрытии дня |
+| [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Рефлексия по ролям и продуктам дня | После: идёт следом за закрытием дня |
+| [PD.METHOD.009](PD.METHOD.009-planning.md) Планирование | Соседний: размещает дела во времени, открытие дня выбирает дела на день |
+| [PD.METHOD.022](PD.METHOD.022-state-management.md) Работа с состоянием | До: после открытия дня идёт утренняя оценка состояния по 022; в само открытие дня она не входит <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
+| [PD.METHOD.048](PD.METHOD.048-energy-self-assessment-daily.md) Ежедневная самооценка энергии | Рядом: отметка энергии делается в конце дня рядом с закрытием; в описание закрытия дня она не входит <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Учёт времени | Дополняющий: учёт записывает длительность, метод задаёт переходы |
+| [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) | Используются в сессии саморазвития |
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Upstream — strategizing produces the weekly plan that Day Rhythm executes |
-| [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md) | Component — planning determines daily task selection within Day Open |
-| [PD.METHOD.010 Daily Reflective Review](./PD.METHOD.010-daily-reflective-review.md) | Subsumed — Day Close includes reflective review as part of closure |
-| [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Complementary — time accounting records duration, Day Rhythm structures transitions |
-| [PD.METHOD.003 Systematic Slow Reading](./PD.METHOD.003-systematic-slow-reading.md) | Used within — self-development sessions use slow reading |
-| [PD.METHOD.004 Thinking in Writing](./PD.METHOD.004-thinking-in-writing.md) | Used within — self-development sessions produce drafts |
+## Ключевые различения
 
----
+| Различение | Ссылка | Почему важно |
+|---|---|---|
+| Сознательное исполнение роли ≠ автоматическое поведение | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | Открытие делает переход «не работаю → работаю» сознательным |
+| Аналитическая работа ≠ инженерная работа | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | Закрытие показывает баланс двух видов работы |
+| Закрытие дня ≠ рефлексия дня | [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) | Закрытие — короткий итог; рефлексия по ролям и продуктам — отдельный метод после него |
 
-## Key Distinctions
+## Силы
 
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Conscious Role Execution vs. Automatic Behavior | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | Day Open makes the transition from "off" to "working" conscious, not automatic |
-| Analytical Work vs. Engineering Work | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | Day Close reveals the balance between the two types of work |
+| Сила | Напряжение |
+|---|---|
+| Лёгкость ↔ полнота | Открытие и закрытие должны занимать минуты (5–10 каждое), а на них ложатся вход в работу, приоритет саморазвития и итог дня |
+| Приоритет саморазвития ↔ срочное дня | Слот саморазвития стоит первым, но срочные дела дня претендуют на то же утреннее место |
+| Один порядок ↔ два масштаба | Порядок дня и сессии вложены друг в друга; лишние уровни сами становятся накладными расходами |
 
----
+## Искажения
 
-## Bias-Annotation
+| Искажение | Направление |
+|---|---|
+| Стадии растворяются в списке дел | Внимание уходит от перехода «открытие → работа → закрытие» к содержанию списка: понимание «в какой я стадии» теряется раньше, чем стадия пропускается |
+| Закрытие сессии принимается за закрытие дня | Короткая привычка закрывать сессию кажется достаточной, и итог дня (сверка, удавшееся, первое завтра) не делается |
+| Два масштаба расходятся в две привычки | День и сессия начинают вестись как несвязанные привычки |
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+## Типичные сбои
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Stage tracking fades into task tracking | Attention drifts from the Open→Work→Close transition itself toward the content of the work list — awareness of "which stage am I in" erodes before any stage is literally skipped |
-| Session Close read as Day Close | Attention overestimates the light Session-scale "closing" habit as satisfying Day-scale reflective closure, understating what Day Close's review/praise/prep-for-tomorrow actually requires |
-| Fractal claim drifts into two separate habits | The "one mental model" claim (Fractal consistency) is treated only as a design description — Day-scale and Session-scale OWC drift toward being maintained as unrelated habits, even while neither is technically skipped |
+| Сбой | Описание |
+|---|---|
+| Пропуск открытия | Работа начинается без выбора дел — не те приоритеты |
+| Пропуск закрытия | День кончается без итога — узнанное теряется, завтра не подготовлено |
+| Вытеснение саморазвития | Срочное переносит слот «на потом», а потом не наступает |
+| Тяжёлый ритуал | Открытие и закрытие разрастаются, и человек перестаёт их делать |
 
----
+## SoTA
 
-## Failure Modes
+**Статус:** `current`.
 
-| Failure Mode | Description |
-|--------------|-------------|
-| Skipping Open | Starting work without context entry — cold start, wrong priorities |
-| Skipping Close | Ending day without reflection — lost learnings, no prep for tomorrow |
-| Self-dev displacement | Urgency pushes self-development slot to "later" which becomes "never" |
-| No break enforcement | Ignoring pomodoro breaks — attention decay, reduced quality |
-| Ritual fatigue | Making Open/Close too heavy — user skips them entirely |
+**Основание:** порядок «открытие — работа — закрытие», применённый к личной работе на масштабах дня и сессии; взят из устройства платформы IWE, перенос на день человека — гипотеза (см. «Назначение»). Паттерна свода принципов для метода не найдено (каталог).
 
----
+**Критерий пересмотра:** появится способ структурировать день, который лучше поддерживает один порядок на нескольких масштабах при столь же лёгком открытии и закрытии.
 
-## Constraints and Applicability
+## Статус
 
-| Constraint | Description |
-|------------|-------------|
-| **Daily practice** | Must be performed every working day |
-| **Fractal consistency** | Session-scale OWC must not be skipped even within a well-structured day |
-| **Lightweight** | Open and Close must remain brief (5-10 min each) to prevent ritual fatigue |
-| **Agent as exoskeleton** | Agent assists reflection (highlights learnings, proposes praise) — user decides |
-
-### When Applicable
-- Every working day with planned sessions
-
-### When Not Applicable
-- Rest days with no work planned
-- Days with only a single short task (<15 min)
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: Derived from OWC (Open-Work-Close) fractal pattern applied to personal productivity. Combines pomodoro technique for rhythm, structured reflection for closure, and self-development prioritization. Source: IWE platform architecture (DP.ARCH.001 §3.1.1a).
-
-**Revision criterion**: Status would change if a superior daily structuring method is established that better supports fractal OWC at multiple scales while maintaining lightweight ritual.
-
----
-
-> 2026-07-23 — миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `pack/_template/03-methods/_method-card-template.md`.
+> 2026-12-11 — переработка по критической проработке: перевод на русский; действия человека и ИИ-среды разделены; порядок работы агента IWE убран; рефлексия (PD.METHOD.010) вынесена «после»; разбор входящих и «три варианта плана на завтра» из PD.METHOD.008 не перенесены (решение № 12); из 008 перенесены три варианта для несделанного дела при закрытии (закрыть / перенести / переформулировать); правило перерыва после 50 минут возвращено в стадию «Работа»; назван применяющий — ученик со ступени 1.

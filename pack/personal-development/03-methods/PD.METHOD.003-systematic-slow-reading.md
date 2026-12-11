@@ -1,178 +1,156 @@
 ---
 id: PD.METHOD.003
-name: Systematic Slow Reading
+name: Систематическое медленное чтение
+name_ru: Систематическое медленное чтение
+name_en: Systematic Slow Reading
 status: active
-summary: "Метод ежедневного планового потребления качественной информации с остановками для составления образовательных заметок"
+summary: "Ежедневное чтение заранее выбранного материала с остановками там, где новое расходится с прежним пониманием или достраивает его; на каждой остановке — короткая заметка своими словами со ссылкой на место в тексте"
 catalog_code: LMS.M.023
 sota: current
 created: 2026-02-11
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
   produces: [PD.WP.003]
-  uses: [PD.D.016, PD.D.017]
+  uses: [PD.D.016, PD.D.023, PD.D.030]
   fails_with: [PD.FAIL.008]
   requires_role: [PD.ROLE.001]
-  precedes: [PD.METHOD.004]
+  precedes: [PD.METHOD.004, PD.METHOD.005, PD.METHOD.019]
   follows: [PD.METHOD.008]
-tags: [reading, information, exocortex, creative-pipeline]
+  see_also: [DP.METHOD.053]
+tags: [чтение, заметки, экзокортекс, творческий конвейер]
 ---
 
-# [PD.METHOD.003] Systematic Slow Reading
+# PD.METHOD.003 — Систематическое медленное чтение
 
-> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.023** («Систематическое медленное чтение», тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.023** «Систематическое медленное чтение» (тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге, не в этой карточке.
 
----
+## Определение
 
-## Definition
+Систематическое медленное чтение — метод ежедневного планового чтения заранее выбранного качественного материала с остановками для коротких заметок. «Медленное» относится не к скорости чтения, а к остановкам: человек останавливается там, где новое расходится с тем, как он понимал это раньше, или достраивает это понимание, и записывает заметку своими словами.
 
-**Systematic Slow Reading** is a method of daily planned consumption of pre-selected quality information with deliberate pauses for creating educational notes. "Slow" refers not to reading speed but to the practice of stopping to record thoughts that arise when new information encounters existing mental models (cognitive resonance).
+Систематическое медленное чтение — это НЕ:
+- скорочтение (другая практика для других целей, D.030);
+- беглый просмотр ленты или чтение ради развлечения (D.023);
+- чтение без заметок (это просто чтение);
+- додумывание мысли письмом: если мысль на остановке не складывается в короткую заметку, её развивают отдельным сеансом мышления письмом ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) после чтения.
 
-Systematic slow reading is NOT:
-- Speed reading (a different practice for different purposes)
-- Casual browsing or entertainment consumption
-- Reading without note-taking (that is just reading)
-- A standalone practice (operates in tandem with Thinking in Writing)
+## Назначение
 
----
+| Функция | Что даёт |
+|---|---|
+| Плановый приток знания | Ежедневно поступает качественное знание, выбранное заранее, а не подсунутое средой |
+| Столкновение нового с прежним | Остановки фиксируют места, где новое знание расходится с прежним пониманием или достраивает его |
+| Сырьё для творческого конвейера | Заметки чтения идут в разбор творческого конвейера ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)) |
+| Обновление мировоззрения | На длинном горизонте прежние представления заменяются более современными |
 
-## Purpose
+## Состав метода
 
-| Function | Description |
-|----------|-------------|
-| **Planned information intake** | Guarantees daily receipt of quality information selected in advance, not dictated by environment |
-| **Cognitive resonance** | Creates collisions between new knowledge and existing mental models, producing insights |
-| **Creative pipeline initiation** | Feeds the first stage of the creative pipeline (notes → drafts → publications) |
-| **Worldview updating** | Enables continuous updating of mental models with SoTA knowledge over long time horizons |
+Метод состоит из пяти частей одного слота чтения; заметка на остановке — часть чтения, а не отдельный метод.
 
----
+| Часть | Что происходит | Признак, что часть выполнена |
+|---|---|---|
+| Открыть слот | Человек открывает запланированный слот и берёт материал из заранее составленного списка. | Слот начат, материал взят из списка, а не из ленты. |
+| Читать до остановки | Чтение идёт до места, где новое расходится с тем, как человек понимал это раньше, или достраивает это понимание. | Найдено место остановки. |
+| Записать заметку | Короткая заметка: ссылка на место в тексте, что расходится или достраивается, своя формулировка в одну-две строки. | Заметка записана своими словами, по ссылке находится место в тексте. |
+| Продолжить чтение | Чтение возобновляется до следующей остановки или до конца слота. Если мысль на остановке не складывается в короткую заметку, в заметке отмечается «додумать», и она уходит в мышление письмом после чтения. | Чтение продолжено; недодуманное помечено, а не додумывается внутри слота. |
+| Закрыть слот | Отмечается место, где чтение остановилось, и какие заметки уходят дальше: в мышление письмом ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) или в разбор творческого конвейера ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)). | Записаны место остановки и судьба заметок. |
 
-## Forces
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Человек и ИИ-среда.** Читает и пишет заметку человек. ИИ-среда может помочь составить список материала при стратегировании, хранить заметки и напомнить о слоте; ответить на вопрос по непонятному месту — после того как заметка записана. Пересказ или конспект от ИИ вместо своего чтения — не этот метод.
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+## Когда применять
 
-| Force | Tension |
-|-------|---------|
-| Depth of pausing ↔ reading throughput | Definition frames "slow" as pausing for cognitive resonance rather than speed, while the Minimum duration constraint (25 minutes) still pushes toward covering material — pausing too often starves the session of content left to react to |
-| Pre-selected material ↔ environment pull | Purpose names "planned information intake ... not dictated by environment" as a function, yet Failure Mode "Environment-driven selection" shows the same environment constantly competes for the reading slot |
-| Reading as standalone act ↔ tandem requirement with writing | The method explicitly denies being "a standalone practice" and requires pairing with Thinking in Writing, but reading itself can proceed with the parallel note channel closed, silently dropping the tandem |
+- Изучается новая теория или предметная область.
+- Нужно обновить представления о предмете более современным знанием.
+- Неудовлетворённости указывают на нехватку знания.
 
----
+## Когда не применять
 
-## Inputs
+- Чтение ради удовольствия (художественная литература для отдыха).
+- Материал уже хорошо знаком: остановок не будет.
+- Знание уже есть, и нужно проверить понимание, а не набрать новое, — это мышление проговариванием ([PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md)).
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Pre-selected study materials | Books, textbooks, courses, articles chosen during strategizing | Yes |
-| Dissatisfaction list | Awareness of knowledge gaps that guide material selection | Yes |
-| Dedicated time slot | Planned daily slot (minimum 25 minutes) | Yes |
-| Workspace | Comfortable desk with large screen, not bed or smartphone | Yes |
-| Prior knowledge base | Accumulated knowledge that enables cognitive resonance | No |
+## Входы
 
----
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Заранее выбранный материал | Книги, учебники, курсы, статьи, выбранные при стратегировании | Да |
+| Список неудовлетворённостей | Осознанные пробелы в знании, по которым выбран материал | Да |
+| Слот времени | Запланированный ежедневный слот, не менее 25 минут | Да |
+| Место для заметок | Заметки ведутся параллельно с чтением, в одном месте | Да |
+| Рабочее место | Совет источника: стол и большой экран (или два экрана — текст и заметки), а не кровать и смартфон. Влияние на качество заметок — опыт автора, не проверено | Нет |
+| Накопленные знания | Прежнее понимание, с которым сталкивается новое | Нет |
 
-## Outputs (Work Products)
+## Результат и как проверить
 
-| Output | Link | Description |
-|--------|------|-------------|
-| Educational notes | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Notes created during reading when cognitive resonance occurs |
+| Выход | Ссылка | Описание |
+|---|---|---|
+| Образовательные заметки | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Короткие заметки, сделанные на остановках: место в тексте, что расходится или достраивается, своя формулировка |
 
----
+**Проверка результата:** у каждой заметки есть ссылка на место в тексте и своя формулировка, а не выписка из текста; в конце слота записано место остановки.
 
-## Roles Involved
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.023).** В слоте прочитан заранее выбранный текст и записана хотя бы одна заметка со ссылкой на место в тексте.
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Performs daily reading and note-taking |
+## Связанные методы
 
----
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Стратегирование | До: определяет, что читать |
+| LMS.M.026 Разбор неудовлетворённостей ([DP.METHOD.053](../../../../PACK-digital-platform/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md)) | Опора: даёт список неудовлетворённостей, по которому выбирается материал |
+| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Мышление письмом | После: заметку, мысль в которой не сложилась, додумывают отдельным сеансом письма после чтения |
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Творческий конвейер | После: заметки чтения идут в разбор конвейера |
+| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Мышление проговариванием | После: заметки чтения — материал для проговаривания; вместо — когда знание уже есть и нужно проверить понимание |
 
-## Related Methods
+## Ключевые различения
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.004 Thinking in Writing](./PD.METHOD.004-thinking-in-writing.md) | Simultaneous — operates in tandem during reading |
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Precedes — determines what materials to read |
+- [D.016](../01-domain-contract/01B-distinctions.md#d016-invested-time-vs-spent-time) Инвестированное время ≠ потраченное: чтение заранее выбранного материала — инвестиция, листание ленты — трата.
+- [D.023](../01-domain-contract/01B-distinctions.md#d023-information-consumption-vs-systematic-slow-reading) Потребление информации ≠ систематическое медленное чтение.
+- [D.030](../01-domain-contract/01B-distinctions.md#d030-slow-reading-vs-speed-reading) Медленное чтение ≠ скорочтение: медленное чтение требует остановок для заметок.
 
----
+## Силы
 
-## Key Distinctions
+| Сила | Напряжение |
+|---|---|
+| Глубина остановок ↔ объём прочитанного | «Медленное» — это остановки, а не скорость, но норма слота (25 минут) тянет к покрытию материала: слишком частые остановки оставляют слот без текста, на который можно отреагировать |
+| Заранее выбранный материал ↔ притяжение среды | Плановый приток знания — функция метода, но та же среда постоянно конкурирует за слот чтения (сбой «выбор по ленте») |
+| Короткая заметка ↔ желание додумать сразу <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Остановка требует записи, но мысль, которую тянет додумать на месте, съедает слот; додумывание вынесено в мышление письмом после чтения |
 
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Invested time vs. Spent time | [D.016](../01-domain-contract/01B-distinctions.md#d016-invested-time-vs-spent-time) | Reading pre-selected materials is investment; browsing social media is spending |
-| Slow reading vs. Speed reading | D.017 | Slow reading requires pauses for notes; speed reading optimizes throughput without processing |
+## Искажения
 
----
+| Искажение | Направление |
+|---|---|
+| Объём как признак прогресса | Устойчивость важнее объёма, но внимание съезжает на число прочитанных страниц и глав, и «прочитал больше» становится признаком хорошего дня |
+| Заметка ради отметки | К концу слота внимание съезжает на то, чтобы записать хоть что-то и закрыть слот, а не на проверку, было ли настоящее расхождение с прежним пониманием |
 
-## Bias-Annotation
+## Типичные сбои
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+| Сбой | Описание |
+|---|---|
+| Чтение без заметок | Превращается в пассивное потребление; сырья для конвейера нет |
+| Нерегулярность | Теряется накопительный эффект |
+| Скорочтение новой теории | Не годится для материала, требующего глубокой проработки |
+| Пропуск остановки | Место, где новое расходится с прежним пониманием, пройдено без заметки |
+| Выбор по ленте | Читается то, что появилось в ленте, а не заранее выбранное |
+| Пересказ вместо чтения <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | ИИ пересказывает или конспектирует текст, человек читает пересказ — заметок своими словами нет |
+| Додумывание внутри слота <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Заметка на остановке разрастается в сеанс письма, слот чтения кончается без чтения |
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Volume overestimated as signal of progress | Constraint states consistency matters more than volume, but attention drifts toward counting pages/chapters covered per session, treating "more read" as the marker of a good day |
-| Note-taking as proof-of-completion | Purpose ties output quality to genuine cognitive resonance, but as the slot's time boundary approaches, attention drifts toward writing something — anything — to close the loop, rather than checking whether resonance actually occurred |
+Связанный сбой роли: [PD.FAIL.008](../05-failure-modes/PD.FAIL.008-learner-client-role-confusion.md).
 
----
+## Опора и статус
 
-## Constraints and Applicability
+**Статус:** `current`.
 
-| Constraint | Description |
-|------------|-------------|
-| **Minimum duration** | 25 minutes daily; consistency matters more than volume |
-| **Tandem requirement** | Must be performed together with Thinking in Writing; reading without notes is a different activity |
-| **Material pre-selection** | Materials must be chosen in advance during strategizing, not selected spontaneously |
-| **Workspace requirement** | Dual-screen setup recommended: one for reading, one for notes |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Основание:** практика автора программы (методология Aisystant). Чтение с заметками широко распространено, но конкретный литературный источник в описании не назван. Перенос на участника программы — гипотеза, проверяется по заметкам: есть ли у них ссылка на место и своя формулировка. Опора на свод принципов: по каталогу не найдено.
 
-### When Applicable
-- When studying new theory or domain knowledge
-- When updating worldview with SoTA knowledge
-- When dissatisfactions point to knowledge gaps
+**Критерий пересмотра:** появятся данные, что чтение без заметок даёт такое же усвоение, или что чтение с ИИ устраняет нужность своих заметок.
 
-### When Not Applicable
-- For entertainment reading (fiction for pleasure)
-- When material is already well-known (no cognitive resonance expected)
+## Ссылки
 
----
-
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Reading without notes | Degrades into passive consumption; no creative pipeline input |
-| Irregular practice | Loses cumulative effect; consistency matters more than volume |
-| Reading in uncomfortable place | Bed, smartphone reduce cognitive capacity for note-taking |
-| Speed reading new theory | Inappropriate for material requiring deep processing |
-| Ignoring cognitive resonance | Missing the moment when new information clashes with existing models |
-| Environment-driven selection | Reading what appears in feed rather than pre-selected materials |
-
----
-
-## Tools Commonly Used
-
-| Tool | How Used |
-|------|----------|
-| Computer with large screen | Primary reading device with space for parallel note-taking |
-| Note-taking application | For capturing educational notes alongside reading |
-| Dual-screen setup | One screen for text, one for notes — reduces attention switching cost |
+- Рабочий продукт: [PD.WP.003 Образовательные заметки](../04-work-products/PD.WP.003-educational-notes.md)
+- Карта: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---
 
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: The practice of deliberate, note-accompanied reading is established in knowledge management literature. The specific formulation as daily planned practice with cognitive resonance emphasis draws from Aisystant methodology.
-
-**Revision criterion**: Status would change if evidence shows that passive reading produces equivalent knowledge integration, or if AI-mediated reading eliminates the need for manual note-taking.
-
----
-
-## References to Related Items
-
-- Work Product: [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-23 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `pack/_template/03-methods/_method-card-template.md`.
+> 2026-07-23 — обогащённый формат карточки (силы и искажения). 2026-12-11 — переведено на русский и доработано по критической проработке пачки 1 (состав метода, граница с мышлением письмом, человек и ИИ-среда, признак первого применения).

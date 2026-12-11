@@ -1,5 +1,7 @@
 ---
 id: PD.WP.002
+name_ru: "Работы ученика"
+name_en: Learner Works
 type: work-product
 status: active
 summary: "Артефакты ученика: контракты, заметки экзокортекса, рефлексии и записи мировоззренческих поворотов"
@@ -21,7 +23,7 @@ aliases:
   - артефакты ученика
   - результаты работы ученика
 related:
-  produced_by: [PD.METHOD.002, PD.METHOD.069]
+  produced_by: [PD.METHOD.002, PD.METHOD.069, PD.METHOD.016]
 ---
 
 # Work Products: Работы ученика (Learner Works)
@@ -34,6 +36,9 @@ related:
 - **Роль** → [PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)
 - **Метод** → [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)
 - **Работа** (этот документ) — что Ученик производит
+
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Записи самонаблюдения в моменте ([PD.METHOD.016](../03-methods/PD.METHOD.016-self-diagnostics.md)) хранятся среди работ ученика как заметки.
 
 ---
 

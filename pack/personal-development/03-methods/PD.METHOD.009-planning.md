@@ -1,17 +1,20 @@
 ---
 id: PD.METHOD.009
+name_ru: Планирование
+name_en: Planning
 name: Planning
 status: active
 summary: "Метод преобразования задач в формулировки работ и размещения их в физическом времени с учётом ресурсов и дедлайнов"
 sota: current
 created: 2026-02-19
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
   produces: [PD.WP.001, PD.WP.013, PD.WP.014, PD.WP.015]
   uses: [PD.D.041, PD.D.042, PD.D.043, PD.D.044]
   fails_with: [PD.FAIL.017, PD.FAIL.018, PD.FAIL.019]
   requires_role: [PD.ROLE.001]
   follows: [PD.METHOD.008]
+  see_also: [PD.METHOD.025]
 tags: [planning, time, tasks, work-formulation]
 ---
 
@@ -90,6 +93,7 @@ _(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
 | [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Precedes — strategizing determines WHAT; planning determines WHEN and HOW |
 | [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Provides data — actual time usage informs realistic planning |
 | [PD.METHOD.006 Leisure Organization](./PD.METHOD.006-leisure-organization.md) | Coordinates — leisure must be planned alongside work |
+| [PD.METHOD.025 Каскадное планирование](./PD.METHOD.025-planning-cascade.md) | Соседний: каскад задаёт, что на каждом горизонте плана (программа → квартал → месяц → неделя → день) берётся сверху; планирование размещает работы во времени |
 
 ---
 
@@ -110,7 +114,7 @@ _(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
 | Понятие | Определение | Что это НЕ |
 |---------|-------------|------------|
 | **Планирование** | Детализация стратегии до конкретных шагов во времени | ≠ прогноз, ≠ мечта |
-| **Каскад планирования** | Иерархия планов от года к дню | ≠ Gantt, ≠ todo-list |
+| **Каскад планирования** | Иерархия планов от года к дню (горизонты плана ученика — [PD.METHOD.025](./PD.METHOD.025-planning-cascade.md)) | ≠ Gantt, ≠ todo-list |
 | **Прогноз** | Предположение о будущем на основе текущих данных | ≠ план, ≠ цель |
 | **Отклонение** | Разница между планом и фактом, используемая для корректировки | ≠ провал, ≠ отступление |
 | **Правило 3 приоритетов** | Лимит активных фокусов (≤3) для предотвращения перегрузки | ≠ Eisenhower, ≠ ABC-анализ |

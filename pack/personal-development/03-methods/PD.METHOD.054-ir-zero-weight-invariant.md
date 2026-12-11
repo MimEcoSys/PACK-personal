@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 id: PD.METHOD.054
 type: method
 name_ru: "Детерминированная маршрутизация заданий по ступеням (IR=0 до specialist)"
@@ -10,7 +10,7 @@ trust: observed
 valid_from: 2026-06-19
 summary: "Маршрутизация заданий персонального руководства через таблицы весов LR/RR/IR по 12 ступеням. Инвариант: вес ИР-заданий = 0 на ступенях 1–11 (до specialist/rung 12). Один вход (cp.stage + msh_qual) → один rung → sorted список → первое подходящее задание без LLM."
 related:
-  context: [PD.METHOD.018, PD.METHOD.025, PD.METHOD.016]
+  context: [PD.METHOD.018, PD.METHOD.025, PD.FORM.089]
   work_product: [PD.WP.003]
 source: "WP-149 Ф1-Ф2, commit 1fb393f (DS-autonomous-agents: assignment_selector.py + program_weights.py)"
 ---
@@ -63,7 +63,7 @@ _(Optional, WP-448 Ф12) Куда систематически съезжает 
 ## Связи
 
 - PD.METHOD.018 — lifework-pack-composition (контекст трёх программ ЛР/РР/ИР)
-- PD.METHOD.016 — self-diagnostics (определение cp.stage)
+- PD.FORM.089 §6.1 — диагностика ступени (определение cp.stage)
 - Реализация: `DS-autonomous-agents/assignment_selector.py` + `program_weights.py` (WP-149)
 
 ---

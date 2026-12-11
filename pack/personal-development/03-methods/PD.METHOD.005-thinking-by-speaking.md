@@ -1,181 +1,168 @@
 ---
 id: PD.METHOD.005
-name: Thinking by Speaking
+name: Мышление проговариванием
+name_ru: Мышление проговариванием
+name_en: Thinking by Speaking
 status: active
-summary: "Метод создания и тестирования понимания через вербальное выражение: проговаривание понятий и их связей для усвоения нового знания"
+summary: "Проверка и уточнение своего понимания через проговаривание вслух: объяснить понятие или связь своими словами, остановиться на разрыве, сказать исправленную версию и записать исходную формулировку, разрыв и исправленную; подметод — распаковка контейнерного слова"
 catalog_code: LMS.M.025
 sota: current
 created: 2026-02-11
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
   produces: [PD.WP.003]
-  uses: [PD.D.019]
+  uses: [PD.D.028, PD.D.029]
   fails_with: []
   requires_role: [PD.ROLE.001]
   precedes: [PD.METHOD.004]
   follows: [PD.METHOD.003]
-tags: [speaking, thinking, communication, learning]
+  see_also: [PD.METHOD.019, MIM.M.005, PD.METHOD.024]
+tags: [проговаривание, мышление, понимание, контейнерное слово]
 ---
 
-# [PD.METHOD.005] Thinking by Speaking
+# PD.METHOD.005 — Мышление проговариванием
 
-> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.025** («Мышление проговариванием», тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.025** «Мышление проговариванием» (тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге, не в этой карточке.
 
----
+## Определение
 
-## Definition
+Мышление проговариванием — метод проверки и уточнения своего понимания через высказывание вслух. Человек объясняет понятия и связи между ними своими словами; там, где объяснение запинается или понятие «плывёт», виден разрыв в понимании, и человек формулирует исправленную версию. Цель — своё понимание, а не убеждение слушателя.
 
-**Thinking by Speaking** is a method of creating and testing understanding through verbal expression. The practitioner articulates concepts and their connections aloud, creating new neural pathways and simultaneously testing thoughts for logical consistency. This is not rhetoric (persuading others) or brainstorming (generating novel ideas for a team), but a practice of personal knowledge integration.
+Мышление проговариванием — это НЕ:
+- риторика или публичное выступление (цель — убедить аудиторию);
+- мозговой штурм (порождает идеи, новые для группы, а не понимание, новое для человека, D.028);
+- беседа ради общения;
+- замена мышления письмом: когда мысль ещё не сложилась, её додумывают письмом ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)).
 
-Thinking by speaking is NOT:
-- Rhetoric or public speaking (those aim to persuade an audience)
-- Brainstorming (which generates ideas new to the group, not to the individual)
-- Casual conversation (which prioritizes social connection over concept work)
-- A substitute for thinking in writing (less effective alone; complements writing)
+## Назначение
 
----
+| Функция | Что даёт |
+|---|---|
+| Проверка понимания | Показывает, понято ли знание на самом деле: «думаешь, что понял, — скажи это» |
+| Обнаружение разрывов | Логические пропуски и противоречия в понимании становятся слышны при проговаривании |
+| Усвоение знания | Прочитанное становится своим через объяснение своими словами |
 
-## Purpose
+## Состав метода
 
-| Function | Description |
-|----------|-------------|
-| **Knowledge integration** | Transforms consumed information into assimilated knowledge through articulation |
-| **Error detection** | Reveals logical gaps and contradictions in understanding when spoken aloud |
-| **Neural pathway formation** | Creates connections between concepts by linking them in different contexts |
-| **Understanding verification** | Tests whether knowledge is truly understood — "if you think you understand, try saying it" |
+Метод состоит из шести частей одного сеанса проговаривания.
 
----
+| Часть | Что происходит | Признак, что часть выполнена |
+|---|---|---|
+| Выбрать предмет | Из заметок выбирается одно понятие или одна связь между понятиями. | Назван предмет проговаривания. |
+| Включить запись | Проговаривание записывается голосом (с последующей расшифровкой) или фиксируется текстом сразу после. | Запись идёт. |
+| Объяснить вслух | Человек объясняет своими словами: что это, из чего состоит или с чем связано, чем отличается от соседнего понятия, пример. Внимание — на содержании (понятия, роли, рабочие продукты), а не на том, как звучит речь (D.029). | Объяснение произнесено целиком, исходная формулировка сохранена до правки. |
+| Назвать разрыв | Где объяснение запнулось или понятие поплыло, человек останавливается и называет, чего не хватает. | Разрыв назван словами, а не обойдён гладкой речью. |
+| Сказать исправленную версию | Человек произносит исправленную формулировку. При необходимости для широкого слова выполняется подметод «Распаковка контейнерного слова» (ниже). | Исправленная версия произнесена. |
+| Записать итог | Записываются три строки: исходная формулировка, найденный разрыв, исправленная формулировка. Если разрыв не закрылся после двух попыток — запись «не закрыто» и переход к письму ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) или чтению ([PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md)). | Есть запись из трёх строк или запись «не закрыто» с выбранным переходом. |
 
-## Forces
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Человек и ИИ-среда.** Говорит и формулирует человек. Слушателем может быть другой человек (партнёр, наставник), ИИ-слушатель или только запись. ИИ-слушатель задаёт по одному вопросу в сообщении из списка: «что это?», «из чего состоит?», «чем отличается от …?», «пример?»; не подсказывает ответ и не переписывает формулировку человека; в конце фиксирует итог из трёх строк; после двух безуспешных попыток закрыть разрыв фиксирует «не закрыто». ИИ-среда хранит запись и расшифровку. Формулировка, которую выдал ИИ вместо человека, — не этот метод.
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+### Подметод «Распаковка контейнерного слова»
 
-| Force | Tension |
-|-------|---------|
-| Habitual form-attention ↔ required content-attention | Key Distinction "Form vs. Content" notes ordinary speech gives 80% attention to how it sounds; the method demands inverting that ratio toward concepts, working against a deeply trained habit |
-| Solo accessibility ↔ social error-detection | Inputs allow a mirror or dictaphone as interlocutor, but Constraint "Social environment" states the method is most effective with peers who can catch content errors — the easy solo version forgoes the very mechanism that makes speaking a test of understanding |
-| Conversational speed ↔ slow-thinking requirement | Key Distinction "Fast vs. Slow thinking" and the Constraint both demand deliberate engagement, but everyday speech runs on fast, automatic thinking — the practice must fight the default cognitive mode it is performed in |
+Единственное описание приёма в паке; мышление письмом ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)) и обращение к ИИ ([PD.METHOD.024](PD.METHOD.024-ai-interaction-mastery.md)) ссылаются на него.
 
----
+Контейнерное слово — широкое слово речи («система», «развитие», «качество», «платформа», «результат»), за которым может скрываться разный субъект, отношение или условие. За один сеанс разбирается одно такое слово: цель — один диагностический разбор, а не остановка речи на каждом слове.
 
-## Inputs
+| Часть | Что происходит |
+|---|---|
+| Исходная фраза | Фраза произносится как есть. |
+| Субъект | Называется, кто или что действует либо обладает свойством. |
+| Отношение | Называется, что именно субъект делает, меняет или связывает. |
+| Обстоятельства | Называется, где, когда и при каких условиях утверждение верно. |
+| Вторая версия | Произносится вторая версия фразы для конкретного слушателя с указанием, какую следующую работу она открывает слушателю. |
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| New material | Theory, concepts, or discipline being studied | Yes |
-| Written notes | Notes with key concepts, principles, roles, and work products | Yes |
-| Interlocutor or recording device | Peers, mentor, mirror, or dictaphone for articulation | Yes |
-| Slow thinking mode | Deliberate engagement (not automatic fast thinking) | Yes |
+**Результат подметода:** разница между двумя версиями фразы. Если смысл не изменился, контейнерное слово было допустимой навигацией; если появился другой субъект, отношение или условие, исходная фраза скрывала разрыв.
 
----
+## Когда применять
 
-## Outputs (Work Products)
+- Изучается новая дисциплина или теория, и кажется, что понятие уже понято.
+- Нужно проверить понимание перед письмом.
+- Есть слушатель (человек или ИИ-слушатель) либо возможность записи.
 
-| Output | Link | Description |
-|--------|------|-------------|
-| Educational notes | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Written notes created after verbal articulation |
+## Когда не применять
 
----
+- Мысль ещё не сложилась и её нужно додумать — мышление письмом ([PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md)).
+- Не хватает самого знания — систематическое медленное чтение ([PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md)).
+- Цель — убедить слушателя (риторика).
 
-## Roles Involved
+## Входы
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Articulates concepts and connections for personal understanding |
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Изучаемый материал | Теория, понятия или дисциплина | Да |
+| Заметки | Заметки с ключевыми понятиями, принципами, ролями, рабочими продуктами | Да |
+| Слушатель или запись | Партнёр, наставник, ИИ-слушатель или диктофон | Да |
 
----
+## Результат и как проверить
 
-## Related Methods
+| Выход | Ссылка | Описание |
+|---|---|---|
+| Запись проговаривания | [PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md) | Голосом с расшифровкой или текстом: исходная формулировка, найденный разрыв, исправленная формулировка (или «не закрыто» с переходом) |
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.004 Thinking in Writing](./PD.METHOD.004-thinking-in-writing.md) | Complementary — speaking can precede writing; writing is more powerful for deep processing |
-| [PD.METHOD.003 Systematic Slow Reading](./PD.METHOD.003-systematic-slow-reading.md) | Follows — reading provides material for verbal articulation |
+**Проверка результата:** в записи исходная и исправленная формулировки различаются, и между ними назван разрыв; исходная формулировка сохранена, а не переписана задним числом.
 
----
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.025).** Есть запись одного проговаривания с исходной и исправленной формулировкой.
 
-## Key Distinctions
+## Связанные методы
 
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Form vs. Content | — | Ordinary attention: 80% form, 20% content. Practice requires shifting attention to content (concepts, roles, work products) |
-| Speaking for self vs. Speaking for audience | — | This method targets personal understanding, not audience persuasion |
-| Fast thinking vs. Slow thinking | — | Requires deliberate slow thinking; everyday conversation uses fast thinking |
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md) Систематическое медленное чтение | До: даёт материал для проговаривания; вместо — когда не хватает знания |
+| [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) Мышление письмом | Вместо: когда мысль ещё не сложилась; после — когда разрыв не закрылся проговариванием |
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Творческий конвейер | Включение: проговаривание — второй поток стадии разбора; итог проговаривания может уйти в черновик конвейера |
+| MIM.M.005 Интеллектуальные партнёры (пак МИМ) | Соседний: регулярная работа пары, когда партнёр есть |
+| [PD.METHOD.024](PD.METHOD.024-ai-interaction-mastery.md) Обращение к ИИ | Использует подметод «Распаковка контейнерного слова» в точном режиме запроса |
 
----
+## Ключевые различения
 
-## Bias-Annotation
+- [D.028](../01-domain-contract/01B-distinctions.md#d028-thinking-by-speaking-vs-brainstorming) Мышление проговариванием ≠ мозговой штурм.
+- [D.029](../01-domain-contract/01B-distinctions.md#d029-form-vs-content-in-communication) Форма ≠ содержание в речи: метод требует внимания к содержанию.
+- Речь для себя ≠ речь для аудитории: метод нацелен на своё понимание, а не на убеждение.
+- Медленное мышление ≠ быстрое: метод требует сознательного замедления; обычная беседа идёт на автоматическом мышлении.
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+## Силы
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Notes prepared but never voiced | Constraint "Prepared notes required" makes writing the notes feel like doing the work; attention drifts toward polishing the written notes instead of actually articulating them aloud, skipping the verbal test entirely |
-| Smoothing over detected gaps | Purpose names error detection as the mechanism of value ("reveals logical gaps ... aloud"), but once a gap surfaces mid-speech, attention drifts toward talking past it fluently rather than stopping to name what wasn't understood |
+| Сила | Напряжение |
+|---|---|
+| Привычное внимание к форме ↔ требуемое внимание к содержанию | Обычная речь следит за тем, как она звучит; метод требует переключить внимание на понятия — против глубоко натренированной привычки |
+| Доступность в одиночку ↔ проверка слушателем | Зеркало и диктофон делают метод доступным без людей, но метод действеннее всего с собеседником, который ловит содержательные ошибки: вариант в одиночку теряет сам механизм, который делает проговаривание проверкой понимания (формулировка автора). <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> ИИ-слушатель — частичная замена: вопросы из списка возвращают часть проверки, но содержательные ошибки он ловит хуже живого собеседника (гипотеза) |
+| Скорость беседы ↔ требование медленного мышления | Повседневная речь идёт на быстром автоматическом мышлении; метод работает против режима, в котором выполняется |
 
----
+## Искажения
 
-## Container-Word Unpacking Drill
+| Искажение | Направление |
+|---|---|
+| Заметки готовы, но не произнесены | Подготовка заметок ощущается как сделанная работа; внимание уходит на шлифовку записей вместо проговаривания вслух |
+| Сглаживание разрыва | Когда разрыв обнаружился посреди речи, внимание тянет проговорить его гладко, вместо того чтобы остановиться и назвать непонятое |
 
-Один раз за тренировку выберите одно широкое слово из своей речи: например, «система», «развитие», «качество», «платформа» или «результат». Не останавливайте речь для допроса каждого слова: цель — один диагностический разбор, а не паралич формулировки.
+## Типичные сбои
 
-1. Произнесите исходную фразу как есть.
-2. Назовите субъект: кто или что действует либо обладает свойством?
-3. Назовите отношение: что именно субъект делает, меняет или связывает?
-4. Назовите обстоятельства: где, когда и при каких условиях утверждение верно?
-5. Скажите вторую версию фразы для конкретного слушателя и добавьте следующую работу слушателя.
+| Сбой | Описание |
+|---|---|
+| Онтологический шум | Непоследовательное употребление понятий — полезный сигнал разрыва, если его назвали, и сбой, если его пропустили |
+| Быстрое мышление | Автоматическая речь вместо сознательного проговаривания понятий |
+| Подмена риторикой | Внимание на убедительности, а не на своём понимании |
+| Проговаривание без подготовки | Без заметок объяснению не хватает структуры и понятий |
+| Подсказка ИИ <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | ИИ-слушатель выдаёт готовую формулировку, человек её повторяет — разрыва в записи нет |
+| Форма вместо содержания | Внимание на том, как звучит речь, а не на том, какие понятия используются |
+| Распаковка каждого слова <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Речь останавливается на каждом широком слове, сеанс не доходит до итога |
 
-Разница между двумя версиями — наблюдаемый результат упражнения. Если смысл не изменился, контейнерное слово было допустимой навигацией; если появился другой субъект, отношение или условие, исходная фраза скрывала онтологический разрыв.
+## Опора и статус
 
----
+**Статус:** `current`.
 
-## Constraints and Applicability
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Основание:** практика автора программы (методология Aisystant). В когнитивной науке описаны близкие эффекты (проработочное повторение, эффект протеже), но эффект протеже относится к объяснению другому, а метод — к своему пониманию; перенос на этот метод — гипотеза. Опора на свод принципов по каталогу — частичная: NOT.8 (основная) и EXD.5 (вторичная: сохранить первую формулировку до правки); при этой проработке с текстом свода не сверялась.
 
-| Constraint | Description |
-|------------|-------------|
-| **Prepared notes required** | More effective with written notes containing concepts and principles |
-| **Slow thinking engagement** | Must consciously slow down and attend to concepts being used |
-| **Complementary to writing** | Not a substitute for thinking in writing; both practices needed |
-| **Social environment** | Most effective with peers or mentor who can detect content errors |
+**Критерий пересмотра:** появятся данные, что проговаривание не даёт добавочной пользы по сравнению с чтением и письмом для усвоения знания.
 
-### When Applicable
-- When learning a new discipline or theory
-- When needing to verify understanding before writing
-- When social environment is available for knowledge exchange
+## Ссылки
 
-### When Not Applicable
-- When deep written analysis is needed (use thinking in writing)
-- When the goal is persuasion (use rhetoric)
-
----
-
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Ontological noise | Inconsistent use of concepts reveals gaps in understanding (a useful signal) |
-| Fast thinking mode | Using automatic thinking instead of deliberate concept articulation |
-| Confusing with rhetoric | Focusing on persuasion instead of personal understanding |
-| Speaking without preparation | Without notes, articulation lacks structure and concept focus |
-| Ignoring content for form | Attending to how something sounds rather than what concepts are being used |
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: Verbal articulation as learning method is established in cognitive science (elaborative rehearsal, the protege effect). The specific formulation with concept-focus and slow-thinking requirement draws from Aisystant methodology.
-
-**Revision criterion**: Status would change if evidence shows verbal articulation provides no additional benefit over silent reading and writing for knowledge integration.
+- Рабочий продукт: [PD.WP.003 Образовательные заметки](../04-work-products/PD.WP.003-educational-notes.md)
+- Карта: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---
 
-## References to Related Items
-
-- Work Product: [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-23 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `pack/_template/03-methods/_method-card-template.md`.
+> 2026-07-23 — обогащённый формат карточки (силы и искажения). 2026-12-11 — переведено на русский и доработано по критической проработке пачки 1: части метода, запись как результат, ИИ-слушатель, подметод «Распаковка контейнерного слова» (единственное место в паке, решение № 10); прежнее утверждение «80 % внимания — форма, 20 % — содержание» снято как числовое без источника, различение формы и содержания остаётся.
