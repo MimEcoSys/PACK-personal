@@ -1,203 +1,172 @@
 ---
 id: PD.METHOD.004
-name: Thinking in Writing
+name: Мышление письмом
+name_ru: Мышление письмом
+name_en: Thinking in Writing
 status: active
-summary: "Метод создания мыслей через письмо: заметки → черновики → заготовки, обучающий нейронную сеть агента через материализацию мышления"
+summary: "Акт мышления письмом: мысль складывается в процессе письма, а не записывается готовой — от вопроса, записанного одной фразой, через текст о понятиях и связях к итоговой мысли в одно-два предложения, сверенной с исходным вопросом"
 catalog_code: LMS.M.024
 sota: current
 created: 2026-02-11
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
   produces: [PD.WP.004]
   uses: [PD.D.019]
   fails_with: [PD.FAIL.009]
   requires_role: [PD.ROLE.001]
   precedes: []
-  follows: [PD.METHOD.003]
-tags: [writing, thinking, exocortex, creative-pipeline, notes]
+  follows: [PD.METHOD.003, PD.METHOD.005]
+  see_also: [PD.METHOD.019, PD.METHOD.078]
+tags: [письмо, мышление, понятия]
 ---
 
-# [PD.METHOD.004] Thinking in Writing
+# PD.METHOD.004 — Мышление письмом
 
-> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.024** («Мышление письмом», тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.024** «Мышление письмом» (тождество: карточка и метод каталога совпадают). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге, не в этой карточке.
 
----
+## Определение
 
-## Definition
+Мышление письмом — метод, в котором мысль складывается в процессе письма: текст — не запись заранее готовой идеи, а среда, в которой новая мысль возникает. Письмо держится на понятиях и связях между ними; сеанс начинается с вопроса или затруднения и заканчивается сформулированной мыслью.
 
-**Thinking in Writing** is a method of creating thoughts through the act of writing, where the text is not a record of pre-formed ideas but the medium in which new ideas emerge. The method operates as a four-stage creative pipeline: fleeting notes → draft sorting → priority selection → publications (drafts for peers).
+Путь от заметок к черновикам и публикации — творческий конвейер ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)); мышление письмом работает в нём на стадии разбора, но конвейером не является.
 
-Thinking in writing is NOT:
-- Journaling or diary-keeping (those record events, not generate thought)
-- Free writing (thinking in writing requires focus on concepts and their connections)
-- Professional writing for audience (that requires additional applied practices)
-- Recording pre-formed thoughts (thoughts must emerge during writing)
+Мышление письмом — это НЕ:
+- дневник (фиксирует события, а не порождает мысль);
+- свободное письмо (у него нет критерия качества; мышление письмом держится на понятиях и связях, D.019);
+- подготовка материала для читателя (это стадия «артефакт» творческого конвейера, [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md));
+- запись уже сложившейся мысли (это составление заметок, LMS.M.052);
+- короткая заметка на остановке при чтении (это часть чтения, [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md)); если такую мысль нужно додумать, сеанс мышления письмом идёт после чтения.
 
----
+## Назначение
 
-## Purpose
+| Функция | Что даёт |
+|---|---|
+| Материализация мышления | Мысль выносится в текст, который можно перечитать, проверить и поправить |
+| Работа со сложным | В трудной ситуации письмо раскладывает задачу на понятия и связи, с которыми можно работать |
+| Сырьё для конвейера | Сложившаяся мысль становится черновиком стадии разбора творческого конвейера |
 
-| Function | Description |
-|----------|-------------|
-| **Neural network training** | Creates new neural pathways by connecting concepts through writing |
-| **Thought materialization** | Externalizes thinking into inspectable, revisable artifacts |
-| **Knowledge base building** | Produces personal knowledge base in exocortex (notes, drafts, publications) |
-| **Complexity handling** | In difficult situations, writing decomposes problems into manageable elements |
+## Состав метода
 
----
+Метод состоит из пяти частей одного сеанса.
 
-## Forces
+| Часть | Что происходит | Признак, что часть выполнена |
+|---|---|---|
+| Записать вопрос | Вопрос или затруднение записывается одной фразой. | Есть фраза-вопрос. |
+| Писать ответ | Ответ пишется своими словами, с называнием понятий и связей между ними, без правки на ходу. | Текст называет понятия и связи, а не пересказывает впечатления. |
+| Отметить затык | Когда текст начал противоречить себе или упёрся, записывается, чего не хватает. Если затык — в широком слове, за которым неясен субъект, отношение или условие, применяется подметод «Распаковка контейнерного слова» из [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md). | Недостающее записано, а не обойдено. |
+| Сформулировать мысль | В конце мысль формулируется одним-двумя предложениями. | Есть итоговая формулировка. |
+| Сверить с вопросом | Итоговая мысль сверяется с вопросом из первой части: ответила ли она на него, сдвинула ли его. | Видно, что изменилось между вопросом и итоговой мыслью. |
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Человек и ИИ-среда.** Пишет человек. ИИ подключается после того, как мысль записана: задаёт вопросы к записи, ищет противоречия; порядок «своя запись до ИИ» — как в методе [PD.METHOD.078](PD.METHOD.078-own-understanding-before-ai.md). ИИ-среда хранит записи сеансов. Текст, написанный ИИ вместо человека, — не этот метод.
 
-| Force | Tension |
-|-------|---------|
-| Consistency for beginners ↔ concept-focus quality | Constraint "Daily practice" explicitly trades quality for consistency at the start, while the defining distinction from freewriting (D.019) is precisely quality of concept engagement — the same practice is asked to satisfy both at once |
-| Externalizing thought ↔ sharing it unfinished | Purpose names "thought materialization" as making thinking inspectable and revisable, but the Publication requirement forces that half-formed artifact out to peers before it is ready, which the Failure Mode "Expecting perfect first draft" shows agents resist |
-| Bottom-up accumulation ↔ urge to write from scratch | The Four-Stage Pipeline requires notes to accumulate before drafts form, and the Constraint "No writing from scratch" enforces this order, but starting directly from a blank page is the more natural impulse when an idea feels ready |
+## Когда применять
 
----
+- Мысль по вопросу не складывается, и её нужно додумать.
+- Сложная задача требует разложения на понятия и связи.
+- Заметка при чтении или сигнал дня помечены «додумать».
+- Готовится материал стратегирования, и нужна своя формулировка.
 
-## Inputs
+## Когда не применять
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Fleeting notes | Spontaneous ideas captured during the day (smartphone, quick notes) | Yes |
-| Educational notes | Notes from Systematic Slow Reading when cognitive resonance occurs | Yes |
-| Vanishing notes | Raw material for sorting — original notes deleted after processing into drafts | No |
-| Existing drafts | Previously accumulated drafts for further development | No |
+- Мысль уже сложилась и её нужно только записать — составление заметок (LMS.M.052, в составе [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)).
+- Нужно проверить понимание уже усвоенного — мышление проговариванием ([PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md)).
+- Много сигналов и нужен готовый продукт для читателя — творческий конвейер ([PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)).
+- Цель — эмоциональное выражение без работы с понятиями.
 
----
+## Входы
 
-## Outputs (Work Products)
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Вопрос или затруднение | Своё, сформулированное одной фразой | Да |
+| Заметки | Образовательные заметки чтения ([PD.WP.003](../04-work-products/PD.WP.003-educational-notes.md)) или мимолётные заметки ([PD.WP.010](../04-work-products/PD.WP.010-fleeting-notes.md)), если вопрос пришёл из них | Нет |
 
-| Output | Link | Description |
-|--------|------|-------------|
-| Draft (заготовка) | [PD.WP.004](../04-work-products/PD.WP.004-draft.md) | Unfinished text written for self and peers, not for public audience |
+## Результат и как проверить
 
----
+| Выход | Ссылка | Описание |
+|---|---|---|
+| Запись сеанса | [PD.WP.004](../04-work-products/PD.WP.004-draft.md) | Черновик: вопрос, текст о понятиях и связях, итоговая мысль одним-двумя предложениями |
 
-## Roles Involved
+**Проверка результата:** в записи есть исходный вопрос и итоговая мысль, сформулированная своими словами; итоговая мысль опирается на понятия, названные в тексте.
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Performs daily note-taking and weekly draft creation |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.024).** Есть запись, где вопрос, с которым человек сел писать, и сформулированная в конце мысль отличаются.
 
----
+## Связанные методы
 
-## Related Methods
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Творческий конвейер | Включение: мышление письмом — стадия разбора конвейера; путь заметки → черновики → артефакт для читателя описан там |
+| [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md) Систематическое медленное чтение | До: даёт заметки, помеченные «додумать»; сеанс письма идёт после чтения |
+| [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md) Мышление проговариванием | До: проговаривание может идти перед письмом, а неразрешённый разрыв проговаривания додумывают письмом; вместо — когда нужно проверить понимание; содержит подметод «Распаковка контейнерного слова» |
+| LMS.M.052 Составление заметок | Вместо: когда мысль уже сложилась и её нужно только записать |
+| [PD.METHOD.078](PD.METHOD.078-own-understanding-before-ai.md) Своё понимание до проверки с ИИ | Порядок работы с ИИ: своя запись до обращения к ИИ |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Стратегирование | Использует: продукты стратегирования формулируются письмом |
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.003 Systematic Slow Reading](./PD.METHOD.003-systematic-slow-reading.md) | Simultaneous — educational notes are created during reading |
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Produces inputs — strategizing products are created through thinking in writing |
-| [PD.METHOD.005 Thinking by Speaking](./PD.METHOD.005-thinking-by-speaking.md) | Complementary — speaking can precede writing; both develop thinking |
+## Ключевые различения
 
----
+- [D.019](../01-domain-contract/01B-distinctions.md#d019-thinking-in-writing-vs-freewriting) Мышление письмом ≠ свободное письмо: критерий — работа с понятиями и связями.
 
-## Key Distinctions
+## Силы
 
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Thinking in writing vs. Freewriting | [D.019](../01-domain-contract/01B-distinctions.md#d019-thinking-in-writing-vs-freewriting) | Thinking in writing focuses on concepts and SoTA theories; freewriting has no quality criterion |
+| Сила | Напряжение |
+|---|---|
+| Регулярность ↔ качество работы с понятиями | Сеанс ценен работой с понятиями (D.019), но держать её трудно, и тянет писать «просто чтобы писать» |
+| Письмо без правки ↔ желание сразу писать чисто <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Мысль складывается, пока текст пишется без правки на ходу; гипотеза: привычка редактировать каждую фразу останавливает мышление |
+| Додумать до мысли ↔ остановиться на затыке <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Затык — признак, что мысль ещё не сложилась; соблазн закончить сеанс на нём, не записав, чего не хватает |
 
----
+## Искажения
 
-## Bias-Annotation
+| Искажение | Направление |
+|---|---|
+| Объём как глубина | Внимание съезжает на то, сколько написано за сеанс, и длина становится заменой сложившейся мысли |
+| Уход в инструмент | Внимание уходит от понятий к настройке приложения и структуры папок — ощущение продвижения без единой новой мысли |
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+## Типичные сбои
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Word count read as thinking-depth | Purpose frames the method around forming new connections between concepts (Neural network training), but attention drifts toward how much was written in a sitting, treating length as a proxy for how much genuine thinking occurred |
-| Organizing tool over-tended | Tools list the exocortex and note-taking apps as storage, but attention drifts from grappling with concepts (Purpose: concept focus) toward tuning the app or folder structure, producing a feeling of progress without a single new thought recorded (Constraints and Applicability: Concept focus) |
+| Сбой | Описание |
+|---|---|
+| Письмо без понятий | Получается собрание мнений, а не мысль |
+| Нет итоговой формулировки <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | Текст написан, но мысль в одно-два предложения не сформулирована — сеанс не закончен |
+| Ожидание идеального текста | Страх «плохого» текста останавливает письмо; запись сеанса — черновик, не статья |
+| Текст от ИИ <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> | ИИ пишет ответ на вопрос, человек его правит — мысль не складывается у человека |
 
----
+Связанный сбой: [PD.FAIL.009](../05-failure-modes/PD.FAIL.009-inability-to-sustain-learning.md). Сбои конвейера, которые раньше были в этом описании, описаны в паке отдельно: письмо с чистого листа — [PD.FAIL.013](../05-failure-modes/PD.FAIL.013-writing-from-blank-page.md), паралич перфекционизма — [PD.FAIL.014](../05-failure-modes/PD.FAIL.014-perfectionism-paralysis.md), накопление неразобранных заметок — [PD.FAIL.015](../05-failure-modes/PD.FAIL.015-unsorted-notes-accumulation.md).
 
-## Four-Stage Pipeline
+## Опора и статус
 
-| Stage | Activity | Frequency | Output |
-|-------|----------|-----------|--------|
-| 1 | Note-taking | Daily | Fleeting + educational notes |
-| 2 | Note sorting | ≥1x/week | Drafts (organized by projects, concepts, topics) |
-| 3 | Priority selection | During strategizing | List of priority drafts for the period |
-| 4 | Writing and sharing | ≥1x/week | Drafts shared with peers (skin in the game) |
+**Статус:** `current`.
 
-Stages 5-7 (public articles, promotion, revision) are beyond thinking in writing and require additional applied practices.
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Основание:** практика автора программы (методология Aisystant); идея письма как среды мышления близка к картотеке Лумана (Zettelkasten), но с расхождением: там заметки постоянны, а в программе исходные заметки после разбора могут удаляться (это относится к конвейеру [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md)). Перенос на участника программы — гипотеза, проверяется по записям сеансов. Опора на свод принципов: по каталогу не найдено.
 
-## Boundary: Self-Draft → Reader Material
+**Критерий пересмотра:** появятся данные, что мышление без вынесения в текст даёт такое же усвоение, или что совместное письмо с ИИ полностью заменяет складывание мысли у человека.
 
-Черновик для собственного мышления не становится материалом для читателя только потому, что автор закончил писать. Перед передачей он получает отдельный контракт:
+## Снято при проработке, место не решено (автору)
 
-1. Назвать конкретного читателя и обстоятельства чтения.
-2. Назвать следующую работу, которую материал должен открыть читателю.
-3. Выбрать режим точности: `wide`, `explanatory` или `engineering`.
-4. Распаковать ключевые контейнерные слова до субъекта, отношения и обстоятельств.
-5. Передать материал рецензенту; после исправлений вернуть ему на повторную проверку.
+<!-- оставлено при проработке Ф33 11.12: правила и сбои прежнего описания (c98bd22), относящиеся к конвейеру, а не к акту письма. Автору решить: перенести в PD.METHOD.019 / PD.FORM.005, оставить здесь или снять. Текст — прежний (английский оригинал), без изменений -->
+Прежние правила и сбои конвейера (c98bd22, разделы Purpose, Constraints and Applicability, Failure Modes, Tools). После разделения (решение № 7) они относятся к конвейеру, но в [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) как правила не записаны. Вопросы автору: (1) норма регулярности — «каждый день», и остаётся ли она нормой акта письма или конвейера; (2) требование публикации — черновики показываются хотя бы единомышленникам, не реже раза в неделю («skin in the game»), — куда его записать; (3) «не писать с чистого листа» (есть сбой [PD.FAIL.013](../05-failure-modes/PD.FAIL.013-writing-from-blank-page.md)) и «личная база знаний» как функция — переносить ли в 019.
 
-Ежедневная тренировка: выбрать одно предложение из заметок и дописать к нему `кто/что?`, `в каких условиях?`, `что читатель сможет сделать дальше?`. Это упражнение развивает точность, но не требует превращать каждую личную заметку в публикацию.
+| Было | Текст автора |
+|---|---|
+| Функция | **Knowledge base building** — Produces personal knowledge base in exocortex (notes, drafts, publications) |
+| Правило | **Daily practice** — Must be performed every day; consistency over quality for beginners |
+| Правило | **Publication requirement** — Drafts must be shared at minimum among peers — skin in the game (конвейер: stage 4 «Writing and sharing», ≥1x/week) |
+| Правило | **No writing from scratch** — First publications only from accumulated notes, not from blank page |
+| Когда применять | When building personal knowledge base |
+| Когда не применять | When the goal is professional-quality public writing (requires additional practices) |
+| Сбой | Not taking daily notes — No input for the pipeline; neural network not trained |
+| Сбой | Writing from scratch — Bypassing note accumulation stage leads to burnout |
+| Сбой | Not sharing drafts — No skin in the game; hypotheses not tested; motivation drops |
+| Сбой | Confusing stages — Jumping from notes directly to public article skips essential stages |
+| Инструменты | Smartphone — capturing fleeting notes; note-taking app — organizing notes, drafts, publications; exocortex — long-term storage of all pipeline products |
 
----
+## Ссылки
 
-## Constraints and Applicability
-
-| Constraint | Description |
-|------------|-------------|
-| **Daily practice** | Must be performed every day; consistency over quality for beginners |
-| **Publication requirement** | Drafts must be shared at minimum among peers — skin in the game |
-| **No writing from scratch** | First publications only from accumulated notes, not from blank page |
-| **Concept focus** | Writing must engage with concepts, principles, and their connections |
-
-### When Applicable
-- When processing new information (alongside reading)
-- When facing complex problems requiring decomposition
-- When building personal knowledge base
-- When preparing strategizing materials
-
-### When Not Applicable
-- When the goal is professional-quality public writing (requires additional practices)
-- When the goal is emotional expression without cognitive engagement
-
----
-
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Not taking daily notes | No input for the pipeline; neural network not trained |
-| Expecting perfect first draft | Fear of publishing prevents practice; drafts are not articles |
-| Writing from scratch | Bypassing note accumulation stage leads to burnout |
-| Writing without concept focus | Produces opinion collection instead of knowledge base |
-| Not sharing drafts | No skin in the game; hypotheses not tested; motivation drops |
-| Confusing stages | Jumping from notes directly to public article skips essential stages |
+- Рабочий продукт: [PD.WP.004 Черновик](../04-work-products/PD.WP.004-draft.md)
+- Конвейер «заметки → черновики → отбор → публикация», откуда выделен этот метод: формализация [PD.FORM.005](../02-domain-entities/formalizations/PD.FORM.005-creative-pipeline.md), метод [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md), список черновиков [PD.WP.011](../04-work-products/PD.WP.011-draft-list.md)
+- Карта: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---
 
-## Tools Commonly Used
-
-| Tool | How Used |
-|------|----------|
-| Smartphone | Capturing fleeting notes during the day |
-| Note-taking app | Organizing notes, drafts, and publications |
-| Exocortex (personal knowledge base) | Long-term storage of all pipeline products |
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: The practice draws on Zettelkasten methodology (Luhmann), extended with the creative pipeline model and neural network training metaphor from Aisystant methodology. Writing as thinking medium is supported by cognitive science research on extended cognition.
-
-**Revision criterion**: Status would change if evidence shows that thinking without external materialization produces equivalent knowledge integration, or if AI co-writing fully substitutes the neural pathway formation effect.
-
----
-
-## References to Related Items
-
-- Work Product: [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-23 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `pack/_template/03-methods/_method-card-template.md`.
+> 2026-07-23 — обогащённый формат карточки (силы и искажения). 2026-12-11 — переведено на русский и разделено по решению пилота № 7 (пачка 1, 11.12.2026): прежние утверждения о «новых нейронных путях» и о поддержке исследованиями «расширенного познания» сняты как не имеющие источника (метафора и гипотеза, не основание); здесь остался только акт мышления письмом; конвейер «заметки → черновики → публикация» описан в [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md), граница «черновик для себя → материал для читателя» перенесена туда же, в стадию «артефакт»; приём «Распаковка контейнерного слова» описан один раз в [PD.METHOD.005](PD.METHOD.005-thinking-by-speaking.md).

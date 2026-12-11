@@ -1,186 +1,164 @@
 ---
 id: PD.METHOD.006
-name: Leisure Organization
+name: Эшелонирование досуга
+name_ru: Эшелонирование досуга
+name_en: Leisure Organization (echeloned leisure)
 status: active
-summary: "Метод систематического управления практиками досуга: выбор, планирование и контроль на всех временных горизонтах для восстановления и качества жизни"
+summary: "Раскладка досуга по шести горизонтам времени — от микроперерыва до саббатикала — так, чтобы восстановление шло на каждом: опись своих практик по горизонтам, заполнение пустых, внесение в распорядок, ежедневный подбор досуга под уровень состояния и пересмотр фактического использования не реже раза в квартал"
 catalog_code: LMS.M.004
-sota: current
+sota: hypothesis
 created: 2026-02-11
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 related:
-  produces: []
-  uses: [PD.D.020]
+  produces: [PD.WP.013, PD.WP.014]
+  uses: [PD.D.020, PD.FORM.066, PD.FORM.038, PD.CAT.002, PD.METHOD.022]
+  see_also: [PD.METHOD.083, PD.METHOD.080, PD.METHOD.001, PD.METHOD.008, PD.FORM.009]
   fails_with: []
   requires_role: [PD.ROLE.001]
   precedes: []
-  follows: [PD.METHOD.008]
-tags: [leisure, rest, recovery, wellbeing, routine]
+  follows: []
+tags: [досуг, восстановление, горизонты, распорядок, состояние]
 ---
 
-# [PD.METHOD.006] Leisure Organization
+# PD.METHOD.006 — Эшелонирование досуга
 
-> Методы каталога методов стиля жизни и работы эпохи ИИ, которые выполняет эта карточка: **LMS.M.004** «Эшелонирование досуга» (включение, основная карточка). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге и графе РП-600, не в этой карточке.
+> Код в каталоге методов стиля жизни и работы эпохи ИИ: **LMS.M.004** «Эшелонирование досуга» (включение, основная карточка). Разрез каталога (такт, необходимость, граф зависимостей) хранится в каталоге, не в этой карточке.
 
----
+## Определение
 
-## Definition
+Эшелонирование досуга — метод, по которому человек выбирает, размещает во времени и пересматривает свои досуговые практики так, чтобы досуг был на каждом горизонте времени: от минут до месяцев и лет. Набор горизонтов — один, по каркасу эшелонированного досуга ([PD.FORM.066](../02-domain-entities/formalizations/PD.FORM.066-echeloned-leisure-framework.md)): микроперерыв, восстановительный слот, выходной, мини-отпуск, отпуск, саббатикал.
 
-**Leisure Organization** is a method of systematic selection, planning, and execution of leisure practices across all time horizons (minutes, hours, days, weeks, months, years). Leisure is defined as activity where the primary benefit occurs during the process itself (positive impressions), as opposed to work where the primary benefit is the result (work product).
+**Досуг** — занятие, главная польза которого возникает в самом процессе, а не в результате ([D.020](../01-domain-contract/01B-distinctions.md#d020-leisure-vs-work)); эту пользу метод называет **впечатлениями**. **Эшелон** — горизонт времени со своей длительностью и своим видом восстановления; эшелонирование означает, что досуг одного горизонта не заменяет досуг другого (PD.FORM.066 §2).
 
-Leisure organization is NOT:
-- Leisure practice itself (swimming, reading fiction, traveling — those are practices being organized)
-- Passive rest (TV, social media — those produce weak impressions and poor recovery)
-- Spontaneous "doing nothing" (that is absence of method, not the method)
-- Work disguised as leisure (if result matters more than process, it is work)
+Эшелонирование досуга — это НЕ:
+- сама досуговая практика (плавание, чтение художественной книги, поездка — это то, что размещается методом);
+- пассивный «отдых» у экрана (ленты и сериалы, по наблюдению автора, дают слабые впечатления и плохое восстановление);
+- стихийное «ничегонеделание» (отсутствие метода, а не метод);
+- работа под видом досуга (если результат важнее процесса, это работа).
 
----
+## Назначение
 
-## Purpose
+Без раскладки по горизонтам восстановление зависит от одного вида отдыха, а пустой горизонт обнаруживается поздно — по усталости, которая уже накопилась. Метод держит досуг на каждом горизонте и раз в квартал проверяет, что горизонты используются на деле, а не только спроектированы.
 
-| Function | Description |
-|----------|-------------|
-| **Quality of life** | Systematic generation of strong positive impressions and joy |
-| **Recovery** | Physical and mental restoration enabling sustained productive work (6-9 hours/day) |
-| **Role expansion** | Increasing the number of roles performed makes life richer |
-| **Burnout prevention** | Echeloned defense against fatigue, exhaustion, and depression |
+Предполагаемая польза (гипотеза автора, на применениях не измерена): восстановление, которое делает возможной устойчивую продуктивную работу (в прежней записи — 6–9 часов в день); профилактика выгорания; более богатая жизнь за счёт сильных впечатлений и большего числа ролей.
 
----
+## Состав метода
 
-## Forces
+| Часть | Что происходит | Признак, что часть пройдена |
+|---|---|---|
+| Опись досуга по горизонтам | Человек записывает, какие досуговые практики у него на деле есть на каждом из шести горизонтов PD.FORM.066. | Таблица практик ([PD.WP.013](../04-work-products/PD.WP.013-my-leisure-practices.md)), в которой у каждого горизонта есть практика или пометка «пусто» |
+| Заполнение пустых горизонтов | Для пустого горизонта выбирается практика — из каталога досуговых практик ([PD.CAT.002](../02-domain-entities/catalogs/PD.CAT.002-leisure-practices.md)) или своя. Минимум — горизонты 1–3 заняты регулярными практиками; цель — ни один горизонт не пуст: горизонты 4–6 планируются заблаговременно (PD.FORM.066 §2). | У горизонтов 1–3 есть практики; у горизонтов 4–6 — практика с датой или пометка «не запланировано» |
+| Внесение в распорядок | Практики горизонтов 1–3 получают время в распорядке дня и недели; практики горизонтов 4–6 — даты в годовом плане. **Распорядок** — записанное время практик по горизонтам; **практика** — конкретное занятие с указанным горизонтом. | Распорядок дня ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md)) с временем практик |
+| Подбор досуга под уровень состояния | Каждый день человек берёт свой уровень по шкале продуктивного состояния (его даёт работа с состоянием, [PD.METHOD.022](PD.METHOD.022-state-management.md)) и подбирает досуг по шкале [PD.FORM.038](../02-domain-entities/formalizations/PD.FORM.038-productive-state-scale.md) (см. ниже). | Отметка досуга дня: практика и горизонт, или запись «не было» |
+| Пересмотр фактического использования | Не реже раза в квартал человек сверяет по датам последнего применения, какие горизонты на деле используются. Неиспользуемый горизонт возвращается в заполнение пустых. | Отметка пересмотра с датой и списком горизонтов, которые не использовались |
 
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+### Досуг по уровню состояния
 
-| Force | Tension |
-|-------|---------|
-| Leisure as process ↔ leisure as recovery-for-work | Definition draws leisure by where the benefit lands (process, not result), but Purpose justifies the whole method by "Recovery" enabling 6-9 hours of productive work — leisure is asked to be both self-contained and instrumental to work at once |
-| Echeloned coverage at every horizon ↔ finite time/money/health | The Echeloned Defense Principle requires no time horizon (minutes to years) be empty, while Inputs list time budget, financial resources, and physical capabilities as hard constraints — full coverage competes directly with the resources available |
-| State-dependent selection ↔ scheduled routine | State-Dependent Practice Selection asks leisure intensity to match the agent's current productive state, but Failure Mode "No routine" demands a fixed schedule for reliability — adapting to the state of the moment pulls against keeping to the plan |
+Владелец шкалы — PD.FORM.038 (§2 и дневной протокол §4.1); здесь только то, что касается досуга:
 
----
+| Уровень | Что предписывает шкала |
+|---|---|
+| 0 — Критический | Только сон и базовый уход; при остром или устойчивом неблагополучии — профильная помощь. Досуговая практика не применяется. |
+| 1 — Провал | Пассивный отдых, отключение от задач. |
+| 2 — Спад | Только активный досуг: прогулка, лёгкое движение, смена обстановки; рабочие задачи не ставить. |
+| 3–5 | Рабочие задачи по дневному протоколу шкалы; досуг идёт по распорядку. |
 
-## Inputs
+Требовательные, возбуждающие практики на низких уровнях могут ухудшить восстановление; подбор под уровень защищает от того, чтобы истощать и без того истощённого человека «восстановлением». Тот же принцип для рабочих задач — [PD.FORM.068](../02-domain-entities/formalizations/PD.FORM.068-state-dependent-task-allocation.md).
 
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Time budget | Available time across different horizons | Yes |
-| Financial resources | Budget for leisure practices | Yes |
-| Physical capabilities | Health constraints and possibilities | Yes |
-| Available roles and social environment | People and communities for social leisure | No |
-| Sleep and daily routine data | Foundation for scheduling leisure | Yes |
+### Человек и ИИ-среда
 
----
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+Метод выполняет человек: он выбирает практики, делает их и оценивает своё состояние. ИИ-среда хранит таблицу практик, напоминает о квартальном пересмотре и задаёт вопросы по пустым горизонтам. Досуг за человека не выбирается.
 
-## Outputs (Work Products)
+## Когда применять
 
-| Output | Description |
-|--------|-------------|
-| Leisure practices table | Documented system of practices organized by time horizon |
-| Daily routine | Structured schedule with echeloned leisure at all time scales |
-| Strong positive impressions | The primary product — memories of full life |
-| Restored body and mind | Readiness for productive work |
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+- Усталость обнаруживается поздно, когда уже накопилась.
+- Отдых не восстанавливает: свободное время уходит на пассивный «отдых».
+- В году нет ни одного длинного отдыха, или досуг есть на одних горизонтах и пуст на других.
 
----
+## Когда не применять
 
-## Roles Involved
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+- Нужно заменить одну тягу к «лёгкому» удовольствию в момент, а не строить систему досуга, — это замена «лёгких» удовольствий «сложными» ([PD.METHOD.083](PD.METHOD.083-easy-to-hard-pleasure-replacement.md)).
+- Состояние на уровнях 0–1: досуговая практика не применяется, нужны сон, базовый уход, при необходимости профильная помощь (PD.FORM.038).
+- Нужно наладить сон — это удержание режима сна ([PD.METHOD.080](PD.METHOD.080-sleep-regime-keeping.md)).
 
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Selects, plans, and controls leisure practices |
+## Входы
 
----
+| Вход | Описание | Обязателен? |
+|---|---|---|
+| Бюджет времени | Свободное время на разных горизонтах | Да |
+| Денежный бюджет | Средства на досуговые практики | Да |
+| Физические возможности | Ограничения и возможности здоровья | Да |
+| Режим сна и распорядок дня | Основа, в которую встраивается досуг | Да |
+| Уровень состояния | Из работы с состоянием (PD.METHOD.022) | Да |
+| Доступные роли и люди | Люди и сообщества для совместного досуга | Нет |
 
-## Related Methods
+## Результат и как проверить
 
-| Method | Relationship |
-|--------|--------------|
-| [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Provides data — tracks time invested in leisure practices |
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Determines resource allocation — leisure budgets set during strategizing |
-| [PD.METHOD.007 Environment Formation](./PD.METHOD.007-environment-formation.md) | Creates conditions — leisure happens within formed environment |
+| Выход | Описание |
+|---|---|
+| Таблица практик ([PD.WP.013](../04-work-products/PD.WP.013-my-leisure-practices.md)) | Практики по шести горизонтам, у каждой — дата последнего фактического применения |
+| Распорядок дня ([PD.WP.014](../04-work-products/PD.WP.014-daily-routine.md)) | Время практик горизонтов 1–3 |
+| Отметка квартального пересмотра | Дата и горизонты, которые не использовались |
 
----
+**Проверка результата:** в таблице у каждого горизонта есть практика, у каждой практики — дата последнего фактического применения; есть отметка последнего квартального пересмотра. Сильные впечатления и восстановленные тело и голова — заявленная польза метода, но проверяются они только самоотчётом, поэтому признаком результата не служат.
 
-## Key Distinctions
+<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Признак первого применения (LMS.M.004).** В любой день, и без особого повода, отмечен досуг дня на горизонтах «микроперерыв» и «восстановительный слот» — или записано, что его не было.
 
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Leisure vs. Work | [D.020](../01-domain-contract/01B-distinctions.md#d020-leisure-vs-work) | In leisure, attention is on process; in work, on result. Confusing them corrupts both |
-| Leisure practice vs. Leisure organization | — | Practice is the activity itself; organization is managing the system of practices |
+## Связанные методы
 
----
+| Метод | Отношение |
+|---|---|
+| [PD.METHOD.022](PD.METHOD.022-state-management.md) Работа с состоянием | До: опора. Её уровень состояния — вход для подбора досуга |
+| [PD.METHOD.083](PD.METHOD.083-easy-to-hard-pleasure-replacement.md) Замена «лёгких» удовольствий «сложными» | Вместо: когда нужно заменить одну тягу в моменте, а не строить систему досуга |
+| [PD.METHOD.080](PD.METHOD.080-sleep-regime-keeping.md) Удержание режима сна | Рядом: сон — основа, без которой досуг не восстанавливает |
+| [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Учёт времени | Даёт данные: сколько времени фактически ушло на досуг |
+| [PD.METHOD.008](PD.METHOD.008-strategizing.md) Стратегирование | См. также: бюджет времени и денег на досуг может задаваться при стратегировании |
 
-## Bias-Annotation
+## Ключевые различения
 
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+- [D.020](../01-domain-contract/01B-distinctions.md#d020-leisure-vs-work) Досуг ≠ работа: в досуге внимание на процессе, в работе — на результате; смешение портит и то, и другое.
+- Досуговая практика ≠ эшелонирование досуга: практика — само занятие; эшелонирование — ведение системы практик по горизонтам.
+- Горизонт ≠ горизонт: восстановление на одном горизонте не заменяет восстановления на другом (PD.FORM.066 §2).
 
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Impressions overshadowed by visible achievement | Definition locates leisure's benefit in the process itself, but attention drifts toward practices that also produce a visible marker (a trip checked off the "at least once" list, a skill learned) — process-only impressions are undervalued next to anything that leaves a trophy |
-| Habitual practice overriding state signal | State-Dependent Practice Selection ties recommended leisure class to current productive state, but attention drifts toward the same familiar go-to activity regardless of state, so the state-check is skipped and mismatched leisure gets applied anyway |
+## Силы
 
----
+| Сила | Напряжение |
+|---|---|
+| Досуг ради процесса ↔ досуг ради восстановления для работы | Определение отделяет досуг по тому, где польза (в процессе), а назначение оправдывает метод восстановлением для работы: от досуга ждут и самоценности, и пользы для работы. |
+| Досуг на каждом горизонте ↔ конечные время, деньги и здоровье | Требование «ни один горизонт не пуст» спорит с ограничениями из входов; поэтому минимум — горизонты 1–3, а 4–6 планируются заблаговременно. |
+| Подбор под состояние ↔ распорядок | Подбор досуга под уровень дня тянет против постоянного распорядка, без которого досуг стихиен и не даёт накопленного эффекта. |
 
-## Echeloned Defense Principle
+## Искажения
 
-Leisure must be present at all time scales — no horizon should be empty:
+| Искажение | Направление |
+|---|---|
+| Впечатления заслоняются видимыми достижениями | Внимание уходит к практикам с «трофеем» (отмеченная поездка, освоенный навык), а практики, польза которых только в процессе, недооцениваются. |
+| Привычная практика вместо сверки с состоянием | Человек берёт одно и то же привычное занятие при любом уровне, сверка с состоянием пропускается, и досуг не подходит к уровню. |
 
-| Horizon | Examples |
-|---------|----------|
-| Minutes | Micro-breaks, breathing exercises |
-| Hours | Pomodoro breaks, walks |
-| Days | Evening leisure practices, exercise |
-| Weeks | Weekend activities, social events |
-| Months | Vacations, retreats |
-| Years | Major life experiences ("at least once" list) |
+## Типичные сбои
 
----
+- Пассивный «отдых»: экран и ленты дают слабые впечатления и плохо восстанавливают голову.
+- Нет распорядка: досуг стихиен и ненадёжен, накопленного эффекта нет.
+- Позднее обнаружение усталости: сигнал усталости приходит слишком поздно, поэтому досуг размещается заранее, а не по сигналу.
+- Пренебрежение сном и распорядком: без них остальные практики не работают.
+- Однобокая жизнь: только работа (выгорание) или только досуг (нет достижений).
+- Вредные привычки (курение, алкоголь) ломают ритм и отнимают время и внимание.
+- Пустые горизонты: досуг есть на одних горизонтах и отсутствует на других.
 
-## State-Dependent Practice Selection
+## Опора на свод принципов
 
-Leisure practice selection depends on the agent's current productive state ([PD.FORM.038 Productive State Scale](../02-domain-entities/formalizations/PD.FORM.038-productive-state-scale.md)). Not all leisure is accessible at all states — at low states, demanding or stimulating practices may worsen recovery. Matching leisure intensity to current state prevents the common failure mode of exhausting an already depleted agent with demanding "recovery" activities.
+По сверке каталога: паттерн MNT.2 («выбрать и пересматривать политику обслуживания») опирает метод частично — несколько одновременных политик обслуживания похожи на эшелоны досуга, но перенос на отдых аналогический (гипотеза). Своего метода о досуге или восстановлении в своде нет.
 
-| State Level | Recommended Leisure Class |
-|-------------|--------------------------|
-| 0 Critical — complete blackout, illness | Medical care, accept help; no leisure practice applicable |
-| 1 Failure — burnout, depression, cannot focus | Disconnect from work, sleep, quiet; passive rest only |
-| 2 Decline — energy exhausted, clearly conscious fatigue | Passive recovery, simple mechanical tasks, nature walks |
-| 3 Satisfactory — stable, habitual rhythm | Active leisure, sport, standard echeloned practices apply |
-| 4 Functional — clear thinking, ready for new and complex | Full echeloned leisure including intense experiences |
-| 5 Peak — invulnerable, energy overflow | Creative breakthroughs, demanding practices (travel, new skills) |
+## Статус
 
-Source: scale and descriptions adapted from [Шкала оценки продуктивного состояния от 0 до 5](https://systemsworld.club/t/shkala-oczenki-produktivnogo-sostoyaniya-ot-0-do-5/31341).
+**Статус:** `hypothesis`.
 
-Related: [PD.FORM.068 State-Dependent Task Allocation](../02-domain-entities/formalizations/PD.FORM.068-state-dependent-task-allocation.md) — the same principle applied to work tasks.
+**Основание:** опыт автора и методология Aisystant; шкала состояния — по [«Шкале оценки продуктивного состояния от 0 до 5»](https://systemsworld.club/t/shkala-oczenki-produktivnogo-sostoyaniya-ot-0-do-5/31341), владелец шкалы в паке — PD.FORM.038. Утверждения о восстановлении (в том числе о качестве сна как интегральном показателе) — гипотезы автора, ссылок на исследования в описании нет; перенос на других людей, в том числе на молодого человека без опыта, не проверен.
 
----
+**Критерий пересмотра:** появятся данные, что неструктурированный стихийный досуг даёт то же восстановление и ту же удовлетворённость жизнью.
 
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Passive "rest" | TV and social media produce weak impressions and poor mental recovery |
-| No routine | Without schedule, leisure is spontaneous and unreliable; no cumulative effect |
-| Late fatigue detection | Fatigue sensor triggers too late; systematic scheduling needed as prevention |
-| Sleep and routine neglect | Without sleep hygiene and daily routine, other practices are ineffective |
-| One-sided life | All work (burnout) or all leisure (no achievement); balance required |
-| Bad habits | Smoking, alcohol disrupt rhythm and steal time-attention |
-| Missing time horizons | Leisure present at some horizons but absent at others |
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: The echeloned defense model and leisure-as-process distinction draw from Aisystant methodology. Sleep quality as integral indicator is supported by sleep science research.
-
-**Revision criterion**: Status would change if evidence shows that unstructured spontaneous leisure produces equivalent recovery and life satisfaction outcomes.
-
----
-
-## References to Related Items
-
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-23 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `pack/_template/03-methods/_method-card-template.md`.
+Карта пака: [PD.MAP.001](../07-map/PD.MAP.001.md).

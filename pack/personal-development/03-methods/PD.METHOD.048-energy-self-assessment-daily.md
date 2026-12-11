@@ -1,9 +1,11 @@
 ---
 id: PD.METHOD.048
+# добавлено при проработке Ф33 11.12, текст агента: проверить автору
+summary: "Субъективная оценка уровня энергии в конце дня по шкале 1–5 как интегрального сигнала работоспособности и восстановления; недельная динамика точек — базовый сигнал субслоя «восстановление» физического слоя ст. 0"
 type: method
 domain: personal-development
 status: draft
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 valid_from: 2026-05-31
 wp: WP-377
 name_ru: "Ежедневная самооценка энергии (физический слой ст. 0)"
@@ -104,7 +106,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 
 | Метод | Граница |
 |-------|---------|
-| [PD.METHOD.012 Day Rhythm (OWC Fractal)](PD.METHOD.012-day-rhythm-owc-fractal.md) | METHOD.012 — структура дня (Open-Work-Close); METHOD.048 — поле в Close-протоколе для отметки энергии |
+| [PD.METHOD.012 Открытие и закрытие дня и сессии](PD.METHOD.012-day-rhythm.md) | METHOD.012 — структура дня (открытие — работа — закрытие); METHOD.048 — отметка энергии в конце дня, рядом с закрытием дня; в описание закрытия дня (012) она не входит <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору --> |
 | [PD.STATE.008 Productive States Scale](../02-domain-entities/states/PD.STATE.008-productive-states-scale.md) | STATE.008 — 6-уровневая шкала продуктивного состояния (0-5) для управления нагрузкой; METHOD.048 — измерение энергии как сигнала восстановления (пересечение шкал — открытый вопрос PD.FORM.138 §9) |
 | Психологическая интерпретация низкой энергии | METHOD.048 — measurement; интерпретация (депрессия, выгорание, тревога) — компетенция психолога/психиатра, downstream |
 | HRV / ECG / sleep stage monitoring | METHOD.048 — minimal viable proxy; биометрия — более точный proxy, требует wearable + валидации |
@@ -147,7 +149,7 @@ _(Optional, WP-448 Ф12) Куда систематически съезжает 
 
 - **produces:** baseline-сигнал для субслоя «восстановление» PD.FORM.138 §2
 - **requires_role:** [PD.ROLE.006 Тело как первая система](../02-domain-entities/roles/PD.ROLE.006-body-as-first-system.md)
-- **see_also:** [PD.METHOD.012 Day Rhythm (OWC Fractal)](PD.METHOD.012-day-rhythm-owc-fractal.md) — интеграция в Close-протокол дня
+- **see_also:** [PD.METHOD.012 Открытие и закрытие дня и сессии](PD.METHOD.012-day-rhythm.md) — отметка энергии делается рядом с закрытием дня, в само описание закрытия не входит <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
 - **see_also:** [PD.STATE.008 Productive States Scale](../02-domain-entities/states/PD.STATE.008-productive-states-scale.md) — родственная шкала, открытый вопрос об интеграции
 - **implementation_guide:** [systems-based-fitness](https://github.com/aisystant/docs/tree/main/docs/ru/personal/systems-based-fitness) — operational руководство по физическому слою
 

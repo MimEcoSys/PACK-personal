@@ -1,15 +1,18 @@
 ---
 id: PD.METHOD.010
+name_ru: Ежедневная рефлексия по ролям и продуктам
+name_en: Daily Reflective Role-Product Review
 name: Daily Reflective Role-Product Review
 type: method-card
 status: active
 summary: "Вечерняя микро-практика: перечисление ролей дня, внешних и внутренних рабочих продуктов — предотвращение иллюзии продуктивности"
 created: 2026-02-19
-last_updated: 2026-11-04
+last_updated: 2026-12-11
 related:
   uses: [D.076, D.077]
   produces: []
   prevents: [PD.FAIL.033, PD.FAIL.034]
+  follows: [PD.METHOD.012]
 ---
 
 # [PD.METHOD.010] Daily Reflective Role-Product Review
@@ -94,6 +97,7 @@ This method does not produce a formal work product. Its output is a brief evenin
 | [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Complementary — time accounting tracks time; this method tracks roles and products |
 | [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Upstream — strategizing determines which roles to prioritize |
 | [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md) | Upstream — planning distributes roles across the week |
+| [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) | После — рефлексия идёт следом за закрытием дня и в закрытие не входит |
 
 ---
 

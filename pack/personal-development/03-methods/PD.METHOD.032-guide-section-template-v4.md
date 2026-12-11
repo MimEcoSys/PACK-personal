@@ -8,7 +8,7 @@ sota: current
 title: "Шаблон подраздела руководства v4"
 summary: "14-элементная структура подраздела персонального руководства с массивами frontmatter-проверок cp_checks и bh_checks"
 created: 2026-05-17
-last_updated: 2026-08-25
+last_updated: 2026-12-11
 valid_from: 2026-05-17
 epistemic_stage: formed
 domains: [personal-guide, lr-program, pedagogy]
@@ -18,7 +18,7 @@ related:
   produces: [PD.WP.002]
   fails_with: [PD.FAIL.077]
   informs: [PD.METHOD.027, PD.FORM.089]
-  see_also: [PD.METHOD.016, PD.FORM.003]
+  see_also: [PD.FORM.003]
 ---
 
 # Метод: Шаблон подраздела руководства v4
