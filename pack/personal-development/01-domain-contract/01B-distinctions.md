@@ -126,7 +126,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.155](#d155-four-states-creator) | Four States of Creator: Chaos / Dead-End / Pivot / Development (Четыре состояния созидателя + мета-принцип «диагностика предшествует действию») | current | D.134, FORM.078 |
 | [D.156](#d156-stage-as-behavior-mode) | Stage = Verified Profile ≠ Self-Assessment (ступень = композиция bh + cp, а для ст.5 ещё FORM.093) | current | FORM.089, MIM.R.009 |
 | [D.157](#d157-systemic-self-development-project-vs-course) | Systemic Self-Development Project ≠ Course with Deadline (Бесконечный цикл vs разовая задача) | current | METHOD.008, MIM.R.007 |
-| [D.158](#d158-conceptualization-vs-memorization) | Thinking as Modeling ≠ Memorization (Мышление как моделирование ≠ запоминание определений) | current | FORM.102, FAIL.070, METHOD.035 |
+| [D.158](#d158-thinking-as-modeling) | Thinking as Modeling ≠ Memorization (Мышление как моделирование ≠ запоминание определений) | current | FORM.102, FAIL.070, METHOD.035 |
 | [D.159](#d159-material-object-vs-description) | Material Object ≠ Description (4D-ontology) (Материальный объект ≠ Описание — фундамент 4D-онтологии) | current | D.005, D.160, METHOD.035 |
 | [D.160](#d160-product-vs-work-product) | Product ≠ Work Product (Продукт ≠ Рабочий продукт — что поставляется надсистеме vs артефакт работы) | current | D.005, D.159 |
 | [D.161](#d161-pack-personal-vs-pack-digital-platform) | Pack-personal (человек) ≠ PACK-digital-platform (IWE) — два компонента созидателя | current | FORM.088, FORM.091 |

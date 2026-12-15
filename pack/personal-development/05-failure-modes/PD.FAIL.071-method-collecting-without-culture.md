@@ -116,8 +116,6 @@ related:
 - [PD.FORM.001 §3 Гигиенический минимум](../02-domain-entities/formalizations/PD.FORM.001-development-programs.md) — культура как условие
 - [PD.FAIL.055](PD.FAIL.055-knowledge-without-behavior.md) — более широкий failure
 - [PD.FAIL.070](PD.FAIL.070-conceptualization-without-grounding.md) — предусловие
-- [PD.METHOD.039 Эпистемический ритм](../03-methods/PD.METHOD.039-epistemic-rhythm.md) — детектор
-- [PD.METHOD.041 Работа с наставником](../03-methods/PD.METHOD.041-mentor-partnership.md) — внешний контроль
 - [D.163 Культура (допуск) ≠ Мастерство (результат)](../01-domain-contract/01B-distinctions.md#d163-culture-as-access-vs-mastery-as-result)
 
 ---

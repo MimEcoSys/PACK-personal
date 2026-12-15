@@ -8,8 +8,6 @@ domain: personal-development / learning-methods
 epistemic_stage: empirical
 valid_from: 2026-07-09
 source: "session-close 2026-07-09 (WP-330 марафон волна-2 встреча 2, commit 5971d3e3)"
-related:
-  see_also: [PD.METHOD.040]
 ---
 
 # PD.METHOD.052 — Парадокс мелкого шага как педагогический паттерн
