@@ -1,13 +1,13 @@
 ---
 id: PD.METHOD.010
-name_ru: Ежедневная рефлексия по ролям и продуктам
+name_ru: Ежедневный разбор ролей и рабочих продуктов
 name_en: Daily Reflective Role-Product Review
-name: Daily Reflective Role-Product Review
+name: Ежедневный разбор ролей и рабочих продуктов
 type: method-card
 status: active
-summary: "Вечерняя микро-практика: перечисление ролей дня, внешних и внутренних рабочих продуктов — предотвращение иллюзии продуктивности"
+summary: "Вечерний разбор на 3–5 минут: какие роли были за день, какие внешние и внутренние рабочие продукты созданы; если внешнего не было — первое дело завтра дописывается внешним продуктом"
 created: 2026-02-19
-last_updated: 2026-12-11
+last_updated: 2026-12-15
 related:
   uses: [D.076, D.077]
   produces: []
@@ -15,157 +15,165 @@ related:
   follows: [PD.METHOD.012]
 ---
 
-# [PD.METHOD.010] Daily Reflective Role-Product Review
+# Ежедневный разбор ролей и рабочих продуктов (PD.METHOD.010)
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Что это
+
+Вечером, за 3–5 минут, человек вспоминает день и записывает: в каких ролях он действовал, какие **внешние** рабочие продукты создал (то, что реально ушло другим людям или наружу) и какие **внутренние** (то, что наработано для себя: планы, разборы, заметки). Если внешнего продукта за день не было, он дописывает внешний продукт в первое дело завтра.
+
+Зачем: не попасть в иллюзию продуктивности, когда день был занят «анализом», но ничего не изменил в мире; видеть равновесие между работой для себя и работой наружу; приучаться называть роли.
+
+Внешний продукт — результат инженерной работы, внутренний — аналитической (различение из руководства «Введение в системное мышление», раздел 3.5 «Метод»).
+
+Разбор — это НЕ:
+- проверка списка дел (проверяются роли и продукты, а не задачи);
+- дневник (не чувства и рассказ о дне, а короткий список);
+- учёт времени (учёт считает часы, разбор называет роли и продукты).
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Когда применять
+
+- Каждый вечер, когда за день была хоть какая-то работа, включая выходные (роли играются и в выходные).
+- День ощущается занятым, но непонятно, что из него вышло.
+- Вы замечаете, что неделями готовитесь, планируете и разбираете, а наружу ничего не отдаёте.
+- Вы осваиваете понятия «роль» и «метод» и хотите тренироваться называть их на своём дне.
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Когда не применять
+
+- День отдыха без работы — разбор не нужен.
+- Усталый вечер: полный разбор не делать, записать только отметку — был ли сегодня внешний продукт; сигнал в «первое дело завтра» тогда не уходит. <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+- Нужно разобрать один момент или одну ситуацию прямо сейчас — для этого «Самонаблюдение в моменте» (PD.METHOD.016).
+- Нужно проверить, что дала одна рабочая сессия, — для этого «Проверка сессии по трём результатам» (PD.METHOD.061).
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Человек и ИИ-среда
+
+**Что делает человек.** Вспоминает день, называет роли и продукты и решает, что записать. Сам решает, что дописать в первое дело завтра.
+
+**Что может ИИ-среда.** Показать сделанное за день по записям дня и списку рабочих продуктов. Предложить роль и метод у продукта — с опорой на запись, задавая по одному вопросу: что сделано, какими действиями, для кого. Не больше двух уточнений на продукт.
+
+**Чего ИИ не делает.** Если сведений мало, ИИ спрашивает, а не присваивает роль. Каждое предложение ИИ проходит проверку человека.
+
+**Не этот метод.** Список ролей и продуктов, составленный ИИ без подтверждения человека, — не этот разбор.
+
+Метод работает без наставника и без ИИ-среды — на бумаге.
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Что нужно до начала
+
+| Что | Откуда | Обязательно? |
+|-----|--------|--------------|
+| Память о дне | Сам человек | Да |
+| Запись дня | Закрытие дня (PD.METHOD.012) | Желательно |
+| Список рабочих продуктов на задачи | Формирование и учёт рабочего продукта на каждую задачу (PD.METHOD.072) | Нет |
+| Записи учёта времени | Учёт времени (PD.METHOD.001) | Нет |
+| Понятия «роль», «метод», «рабочий продукт» | Программа «Личное развитие», S1, тема 5 | Да |
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Шаги
+
+Разбор идёт после закрытия дня (PD.METHOD.012), когда первое дело завтра уже выбрано. Всё время — 3–5 минут.
+
+**Шаг 1. Вспомнить день от утра.** Опора — запись дня и список рабочих продуктов. Пройдите день от утра, а не от последнего дела: роли первой половины дня забываются первыми.
+*Готово, когда:* перед вами список того, что делалось за день, с утра до вечера.
+
+**Шаг 2. Записать внешние продукты.** Что ушло другим людям или наружу: кому и где это можно найти (письмо, опубликованный текст, отправленный отчёт).
+*Готово, когда:* у каждого внешнего продукта указано, где он и кому ушёл, или записано «внешнего не было».
+
+**Шаг 3. Записать внутренние продукты.** Что наработано для себя: планы, разборы, заметки, решения.
+*Готово, когда:* внутренние продукты перечислены (или записано «не было»).
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+**Шаг 4. Назвать роль и метод у каждого продукта.** Для каждого продукта назовите, в какой роли и по какому методу вы его сделали. Название должности, бытового занятия или самого продукта ролью не считается («работал», «менеджер», «отчёт» — не роли).
+
+*Вариант «от продукта к роли»* (если роли даются с трудом): начните с продукта; опишите наблюдаемые действия, которыми он сделан; по действиям предложите метод; по методу — роль исполнителя в конкретной системе. Это вход в тот же шаг, а не другой метод. ИИ-среда может предложить такую разметку, но каждое предложение опирается на описание работы и проверяется человеком; если сведений мало, остаётся вопрос, а не уверенно присвоенная роль. Список ролей служит выбору улучшения работы; его полнота — не цель.
+
+Вариант проверяется: работает, если участник связывает предложенную роль и метод с конкретными действиями и исправляет неподходящее предложение ИИ. Пересмотреть, если разметка лишь переименовывает задачи, требует выдуманных сведений или не помогает увидеть, как изменить способ работы. Источник варианта — встреча практикума 04.11.2026 ([разбор встречи](https://github.com/MimEcoSys/Programs/blob/main/personal-development/practicums/S1-S2/2026-11-04/README.md), идея 4; [запись](https://drive.google.com/file/d/1xBsXQAW1G-T7FxjphoP0v_CFL7MQHDqH/view), 57:00–63:00).
+
+*Готово, когда:* у каждого продукта названа роль (или записан вопрос, если роль не ясна).
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+**Шаг 5. Если внешнего продукта не было — дописать его в первое дело завтра.** Запишите, какой внешний продукт можно отдать завтра, и допишите его к уже выбранному первому делу завтра. Дописать, а не переписать: выбор, сделанный при закрытии дня, остаётся.
+*Готово, когда:* в первом деле завтра есть внешний продукт, или внешний продукт сегодня был.
+
+**Шаг 6 (по желанию). Отметить роль без метода.** Если в какой-то роли вы действовали «как получится», без понятного способа, отметьте её — это кандидат на смену способа работы.
+*Готово, когда:* отмечена роль без метода или записано, что таких не было.
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Результат и признак готовности
+
+**Результат:** строка разбора в записи дня (той же, что ведёт закрытие дня): роли дня; внешние продукты с указанием, где он и кому ушёл; внутренние продукты; отметка «внешнего не было», если список пуст, и дописанный внешний продукт в первом деле завтра.
+
+**Проверка:** у каждого внешнего продукта указано, где его можно найти.
+
+**Признак первого применения:** в записи дня есть строка разбора — хотя бы одна роль и отметка, был ли внешний продукт (пустой список — тоже итог).
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Место в программе
+
+Программа «Личное развитие», S1, тема 5 «Роль, метод, стиль»; новая строка каталога программы (код строки: не установлен, присваивается в каталоге). Метод не входит в ядро программы.
+
+Три линии в программе:
+- **дело** — неделя записей разбора;
+- **метод** — назвать роль и метод у сделанного, заметить роль без метода;
+- **ИИ-среда** — ИИ предлагает разметку роли по записи, человек принимает или правит.
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Связи с другими методами
+
+| Связь | Метод | Как связаны |
+|-------|-------|-------------|
+| До | [Открытие и закрытие дня и сессии (PD.METHOD.012)](./PD.METHOD.012-day-rhythm.md) | Разбор идёт следом за закрытием дня и в закрытие не входит; закрытие выбирает первое дело завтра, разбор может его дописать |
+| Опора | [Формирование и учёт рабочего продукта на каждую задачу (PD.METHOD.072)](./PD.METHOD.072-work-product-per-task.md) | Список продуктов дня — вход шагов 2–3 |
+| Рядом | [Ежедневная самопохвала за рабочие продукты (PD.METHOD.076)](./PD.METHOD.076-daily-self-praise.md) | Тот же вечер; перечень самопохвалы годится как вход шага 2 |
+| Рядом | [Учёт времени (PD.METHOD.001)](./PD.METHOD.001-time-accounting.md) | Учёт считает время, разбор называет роли и продукты; записи учёта помогают вспомнить день |
+| Вместо | [Проверка сессии по трём результатам (PD.METHOD.061)](./PD.METHOD.061-session-three-results-test.md) | Когда нужно проверить заявленный результат одной сессии, а не весь день |
+| Вместо | [Самонаблюдение в моменте (PD.METHOD.016)](./PD.METHOD.016-self-diagnostics.md) | Когда разбирается один момент, а не день |
+| После | [Самодиагностика по карте (PD.METHOD.074)](./PD.METHOD.074-self-diagnostics-by-map.md) | Записи разбора — наблюдения для карты |
+| После | [Изменение стиля (PD.METHOD.069)](./PD.METHOD.069-style-change.md) | Роль без метода — кандидат на смену способа работы |
+| Выше | [Стратегирование (PD.METHOD.008)](./PD.METHOD.008-strategizing.md), [Планирование (PD.METHOD.009)](./PD.METHOD.009-planning.md) | Определяют, какие роли важны и как они распределены по неделе |
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Ключевые различения
+
+| Различение | Ссылка | Почему важно |
+|------------|--------|--------------|
+| Осознанное исполнение роли ≠ автоматическое поведение | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | Разбор показывает, какой режим преобладал |
+| Аналитическая работа ≠ инженерная работа | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | Разбор показывает равновесие работы для себя и работы наружу |
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Трудности и куда тянет внимание
+
+| Трудность | Что происходит |
+|-----------|----------------|
+| Краткость против честности | Разбор ограничен 3–5 минутами, но честный список требует вспомнить весь день; поэтому шаг 1 идёт от утра по записи дня |
+| Внешнее против объёма внутреннего | Внутренних продуктов обычно больше, и внимание уходит к тому, чего много, а проверяется наличие внешнего |
+| Последнее дело заслоняет день | Вспоминается то, что было перед разбором, роли утра выпадают |
+| Свежее в руках важнее отданного | Внутренние продукты ещё открыты на экране, а внешние ушли днём и их надо вспоминать |
+| Роль подменяется задачей | Разбор незаметно превращается в проверку списка дел — то, чем он не является |
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Типовые ошибки
+
+| Ошибка | Суть |
+|--------|------|
+| Пропуск разбора | Без вечерней проверки иллюзия продуктивности остаётся незамеченной ([PD.FAIL.033](../05-failure-modes/PD.FAIL.033-no-external-work-products.md)) |
+| Расплывчатые роли | «Работал» вместо названной роли — разбор теряет смысл ([PD.FAIL.034](../05-failure-modes/PD.FAIL.034-acting-without-role-awareness.md)) |
+| Внутреннее засчитано как внешнее | План или заметка для себя записаны как продукт наружу — главный сигнал теряется |
+| Сигнал никуда не ушёл | «Внешнего не было» отмечено, но в первое дело завтра ничего не дописано |
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+## Опора и статус
+
+**Источник.** Руководство «Введение в системное мышление», раздел 3.5 «Метод»: рекомендация вечером фиксировать список созданных внешних и внутренних рабочих продуктов, чтобы избежать иллюзии продуктивности и сбалансировать роли аналитика и инженера. Порядок шагов, связь с закрытием дня и правило «дописать в первое дело завтра» — практика автора пака.
+
+**Что проверено, а что нет.** Эффект «снимает иллюзию продуктивности» — опыт автора; проверяется по записям участников. Данных применения участниками: не установлено. Вариант «от продукта к роли» — проверяется (см. шаг 4).
+
+**Автор описания** — автор пака; опора — руководство, раздел 3.5.
 
 ---
 
-## Definition
-
-**Daily Reflective Role-Product Review** is an evening micro-practice: list (1) roles performed today, (2) external work products created, (3) internal work products created. Purpose: prevent productivity illusion, balance analytical/engineering work, build role awareness.
-
-A Daily Reflective Review is NOT:
-- A to-do list review (which checks tasks, not roles and products)
-- Journaling (which captures emotions and narratives, not structured role/product data)
-- Time accounting (which tracks time allocation, not role-product mapping)
-
----
-
-## Purpose
-
-| Function | Description |
-|----------|-------------|
-| **Productivity illusion prevention** | Reveals days with zero external work products |
-| **Analytical/engineering balance** | Shows ratio of internal vs. external WPs |
-| **Role awareness building** | Trains the habit of naming roles throughout the day |
-| **Daily feedback loop** | Quick correction signal before the next day |
-
----
-
-## Forces
-
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
-
-| Force | Tension |
-|-------|---------|
-| Brevity ↔ honesty | Constraint caps the review at 3-5 minutes, but Constraint also demands the list "reflect actual roles and products, not aspirational ones" — a fuller, more honest accounting takes more than the time-box allows |
-| External WP visibility ↔ internal WP volume | Purpose asks the review to surface an empty external-WP list as a signal, but most days generate more internal WPs (plans, analyses) than external ones, pulling attention toward what was produced in quantity rather than what the signal is checking |
-| Daily practice ↔ genuine rest | Constraint requires the review "every evening (including weekends)", while When Not Applicable exempts "sick days or genuine rest days" — the two rules leave no explicit line for an ordinary tired evening that is neither |
-
----
-
-## Inputs
-
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Memory of the day | What was done today | Yes |
-| Time budget data | From Time Accounting if available | No |
-
----
-
-## Outputs (Work Products)
-
-This method does not produce a formal work product. Its output is a brief evening list (3-5 minutes of reflection) that may be recorded in notes or exocortex. The primary value is the reflective act itself, not the artifact.
-
----
-
-## Procedure
-
-| Step | Action | Duration |
-|------|--------|----------|
-| 1 | List roles performed today (e.g., "engineer, learner, strategist") | 1 min |
-| 2 | List external WPs created today (deliverables, artifacts for others) | 1 min |
-| 3 | List internal WPs created today (plans, analyses for self) | 1 min |
-| 4 | Check: is the external WP list empty? If yes, note the imbalance | 30 sec |
-| 5 | Optional: note which role was unconscious (no clear method) | 30 sec |
-
-**Total time**: 3-5 minutes
-
----
-
-## Roles Involved
-
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Learner](../02-domain-entities/02A-roles.md#learner) | Performs the evening review |
-
----
-
-## Related Methods
-
-| Method | Relationship |
-|--------|-------------|
-| [PD.METHOD.001 Time Accounting](./PD.METHOD.001-time-accounting.md) | Complementary — time accounting tracks time; this method tracks roles and products |
-| [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md) | Upstream — strategizing determines which roles to prioritize |
-| [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md) | Upstream — planning distributes roles across the week |
-| [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) | После — рефлексия идёт следом за закрытием дня и в закрытие не входит |
-
----
-
-## Key Distinctions
-
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Conscious Role Execution vs. Automatic Behavior | [D.076](../01-domain-contract/01B-distinctions.md#d076-conscious-role-execution-vs-automatic-behavior) | The review builds awareness of which mode was dominant |
-| Analytical Work vs. Engineering Work | [D.077](../01-domain-contract/01B-distinctions.md#d077-analytical-work-vs-engineering-work-agents-daily-split) | The review reveals the balance between the two |
-
----
-
-## Bias-Annotation
-
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
-
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Recency dominance | Attention drifts toward the last task performed before the review — roles played earlier in the day fade from what gets listed, even though Procedure step 1 asks for the whole day |
-| Fresh-in-hand outweighs sent-away | Internal WPs (plans, notes) are still open on screen at review time — easy to point to; external WPs already left your hands earlier in the day and require actively recalling who received them, so attention gravitates to what's still in front of you before step 4's check ("is the external WP list empty?") is even reached |
-| Role read as task | Attention drifts from named roles (D.076) toward completed tasks — the review quietly turns into a to-do check, the exact framing Definition rules out ("is NOT a to-do list review") |
-
----
-
-## Failure Modes
-
-| Failure Mode | Description |
-|--------------|-------------|
-| Skipping the review | Without the evening check, productivity illusion goes undetected |
-| Vague role naming | "I worked" instead of naming specific roles — defeats the purpose |
-| Not tracking external WPs | Counting internal WPs as "products" — misses the key signal |
-
----
-
-## Constraints and Applicability
-
-| Constraint | Description |
-|------------|-------------|
-| **Daily practice** | Must be done every evening (including weekends — roles are played on weekends too) |
-| **Brevity** | Maximum 5 minutes — not a journaling session |
-| **Honesty** | The list must reflect actual roles and products, not aspirational ones |
-
-### When Applicable
-- Every day, regardless of how "productive" the day felt
-
-### When Not Applicable
-- Sick days or genuine rest days with no work attempted
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: Derived from systems thinking role-method-product framework applied to daily reflective practice. Source: Guide 1-3, Section 3.5 (explicit recommendation to list analytical vs. engineering work daily).
-
-**Revision criterion**: Status would change if a superior micro-reflection method for productivity illusion detection is established.
-
----
-
-> 2026-07-23 — миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `pack/_template/03-methods/_method-card-template.md`.
-
-## Уточнение применения по встрече 04.11.2026: от продукта к роли
-
-**Статус:** гипотеза варианта разбора; [разбор встречи 04.11.2026](https://github.com/MimEcoSys/Programs/blob/main/personal-development/practicums/S1-S2/2026-11-04/README.md), идея 4, [расшифровка](https://drive.google.com/file/d/1xBsXQAW1G-T7FxjphoP0v_CFL7MQHDqH/view) 57:00–63:00.
-
-Если перечисление ролей даётся абстрактно, разбор можно начинать с выполненной работы: указать рабочий продукт и наблюдаемые действия, предложить применённый метод и роль исполнителя в конкретной системе. Это вариант входа в тот же разбор, а не новый метод. Название должности, бытовой деятельности или продукта само по себе роль не подтверждает.
-
-ИИ может предложить разметку, но каждое предложение должно иметь основание в описании работы и пройти проверку человека. При недостатке сведений остаётся вопрос, а не уверенно присвоенная роль. Список ролей служит выбору улучшения работы; его полнота не самоцель.
-
-**Проверка:** участник может связать предложенную роль и метод с конкретными действиями и исправить неподходящее предложение ИИ. **Критерий пересмотра:** разметка лишь переименовывает задачи, требует выдуманного контекста или не помогает увидеть изменение способа работы.
+> 2026-07-23 — переведено на расширенный формат описания (трудности и смещения внимания).
+> 2026-12-15 — доработка по критической проработке РП-600 Ф33 и решениям автора 15.12; текст агента ждёт подтверждения автором.

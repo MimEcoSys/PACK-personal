@@ -20,11 +20,10 @@ summary: "Тест заявленного результата рабочей с
 source: "Пост №229 «Одна сессия, три результата» (DS-Knowledge-Index-Tseren, автор — пилот, status: ready); пир-сессия 2026-09-14-02-wp560-extractor-browser-vs-vscode (Claude+Kimi+Codex), триаж WP-560 Ф13; capture inbox/captures/2026-09.md [feed:peer-session 2026-09-14]"
 related:
   component_of: [PD.METHOD.012]
-  refines: [PD.METHOD.010]
   uses: [D.005, D.077, D.036, D.160]
   produces: [PD.WP.014]
   prevents: [PD.FAIL.033, PD.FAIL.006]
-  see_also: [PD.METHOD.036, PD.METHOD.028, PD.METHOD.007, PD.METHOD.035, PD.WP.002, PD.FORM.079, PD.FORM.137]
+  see_also: [PD.METHOD.010, PD.METHOD.036, PD.METHOD.028, PD.METHOD.007, PD.METHOD.035, PD.WP.002, PD.FORM.079, PD.FORM.137]
 tags: [reflection, session-close, results, work-products, environment, productivity-illusion]
 ---
 
@@ -40,7 +39,7 @@ tags: [reflection, session-close, results, work-products, environment, productiv
 - Требованием заполнить все три слота в каждой сессии (пустой слот — допустимый и информативный итог; тест проверяет заявления, а не полноту)
 - Стадией сессии (стадии Open-Work-Close задаёт [PD.METHOD.012](./PD.METHOD.012-day-rhythm.md); тест выполняется внутри стадии Close)
 - Учётом времени сессии (это [PD.METHOD.036](./PD.METHOD.036-session-time-accounting.md): факт времени, а не факт результата)
-- Обзором ролей и внешних/внутренних рабочих продуктов ([PD.METHOD.010](./PD.METHOD.010-daily-reflective-review.md): другая ось — кто действовал и какого рода продукт; здесь ось — где произошло изменение)
+- Ежедневным разбором ролей и рабочих продуктов ([PD.METHOD.010](./PD.METHOD.010-daily-reflective-review.md): другая ось — кто действовал и какого рода продукт; здесь ось — где произошло изменение)
 
 ---
 
@@ -118,7 +117,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 | Method | Relationship |
 |--------|--------------|
 | [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) | Component of — тест выполняется в стадии Close на масштабе сессии; Day Close агрегирует слоты за день |
-| [PD.METHOD.010 Daily Reflective Role-Product Review](./PD.METHOD.010-daily-reflective-review.md) | Complementary / refines — METHOD.010 проверяет ось «роли / внешние / внутренние РП», тест — ось «где произошло изменение»; оба ловят иллюзию продуктивности с разных сторон |
+| [PD.METHOD.010 Ежедневный разбор ролей и рабочих продуктов](./PD.METHOD.010-daily-reflective-review.md) | Соседний — METHOD.010 проверяет ось «роли / внешние / внутренние РП», тест — ось «где произошло изменение»; оба ловят иллюзию продуктивности с разных сторон |
 | [PD.METHOD.036 Session Time Accounting](./PD.METHOD.036-session-time-accounting.md) | Complementary — та же гранулярность сессии; METHOD.036 фиксирует факт времени, тест — факт результата |
 | [PD.METHOD.028 Рефлексия с read-back агентом](./PD.METHOD.028-reflection-with-readback-agent.md) | Alternative carrier — три слота могут быть полями мини-формы, читаемой агентом |
 | [PD.METHOD.007 Осознанное формирование окружения](./PD.METHOD.007-environment-formation.md) | Upstream для социальной части слота «среда» — что считается изменением окружения |
@@ -191,7 +190,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 ## Связанные документы
 
 - [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) — стадия Close, в которой выполняется тест
-- [PD.METHOD.010 Daily Reflective Role-Product Review](./PD.METHOD.010-daily-reflective-review.md) — соседний тест по другой оси
+- [PD.METHOD.010 Ежедневный разбор ролей и рабочих продуктов](./PD.METHOD.010-daily-reflective-review.md) — соседний метод по другой оси
 - [PD.FAIL.033 No External Work Products](../05-failure-modes/PD.FAIL.033-no-external-work-products.md) — иллюзия продуктивности
 - [PD.WP.014 Daily Routine](../04-work-products/PD.WP.014-daily-routine.md) — носитель записи трёх слотов
 - [PD.WP.002 Learner Works](../04-work-products/PD.WP.002-learner-works.md) — недельная агрегация слота «человек»
