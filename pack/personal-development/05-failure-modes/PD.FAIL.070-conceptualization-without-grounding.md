@@ -10,7 +10,7 @@ created: 2026-05-17
 last_updated: 2026-05-17
 related:
   violates: [PD.FORM.101, PD.FORM.102]
-  applies_to: [PD.METHOD.034, PD.METHOD.035, PD.ROLE.001]
+  applies_to: [PD.METHOD.034, PD.METHOD.035, PD.METHOD.037, PD.ROLE.001]
 source: "Семинар В.В.Агроскина 16.05.2026 (антипаттерн «концептуализация без заземления»); уточнение пилота 2026-05-17 10:13 МСК"
 ---
 

@@ -13,7 +13,7 @@ source: "Семинар В.В.Агроскина 16.05.2026; уточнение 
 related:
   formalizes: [PD.FORM.101]
   uses_distinctions: [D.158, D.159]
-  see_also: [PD.METHOD.035, PD.FAIL.070, PD.FORM.097, PD.FORM.102]
+  see_also: [PD.METHOD.035, PD.METHOD.037, PD.FAIL.070, PD.FORM.097, PD.FORM.102]
 ---
 
 # Метод: Заземление понятия
