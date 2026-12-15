@@ -28,8 +28,8 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.018](#d018-mastery-level-vs-learning-stage) | Mastery Level vs. Learning Stage | current | ROLE.001-005 |
 | [D.019](#d019-thinking-in-writing-vs-freewriting) | Thinking in Writing vs. Freewriting | current | METHOD.004 |
 | [D.020](#d020-leisure-vs-work) | Leisure vs. Work | current | METHOD.006 |
-| [D.021](#d021-professional-learner-vs-intuitive-learner) | Professional Learner vs. Intuitive Learner | current | ROLE.001, METHOD.002 |
-| [D.022](#d022-learning-as-training-vs-learning-as-cinema) | Learning as Training vs. Learning as Cinema | current | METHOD.002, FAIL.009 |
+| [D.021](#d021-professional-learner-vs-intuitive-learner) | Professional Learner vs. Intuitive Learner | current | ROLE.001, METHOD.073 |
+| [D.022](#d022-learning-as-training-vs-learning-as-cinema) | Learning as Training vs. Learning as Cinema | current | METHOD.087, FAIL.009 |
 | [D.023](#d023-information-consumption-vs-systematic-slow-reading) | Information Consumption vs. Systematic Slow Reading | current | METHOD.003 |
 | [D.024](#d024-cognitive-resonance-vs-reading-comprehension) | Cognitive Resonance vs. Reading Comprehension | current | METHOD.003, WP.003 |
 | [D.025](#d025-thinker-in-writing-vs-writer-journalist) | Thinker-in-Writing vs. Writer/Journalist | current | METHOD.004 |
@@ -52,7 +52,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.042](#d042-strategizing-horizon-vs-planning-horizon) | Strategizing Horizon vs. Planning Horizon | current | METHOD.008, METHOD.009 |
 | [D.043](#d043-goal-setting-vs-strategizing-vs-planning-vs-execution) | Goal-Setting vs. Strategizing vs. Planning vs. Execution | current | FORM.012, FAIL.017 |
 | [D.044](#d044-agent-vs-personality) | Agent vs. Personality | current | FORM.018, CHR.001 |
-| [D.045](#d045-conscious-vs-unconscious-learning) | Conscious vs. Unconscious Learning | current | ROLE.001, METHOD.002 |
+| [D.045](#d045-conscious-vs-unconscious-learning) | Conscious vs. Unconscious Learning | current | ROLE.001, METHOD.087 |
 | [D.046](#d046-transdiscipline-vs-discipline) | Transdiscipline vs. Discipline | current | FORM.019 |
 | [D.047](#d047-education-vs-professionalism) | Education (Образованность) vs. Professionalism | current | CHR.001 |
 | [D.048](#d048-characteristic-vs-state) | Characteristic vs. State | current | CHR.001, STATE.001 |
@@ -71,7 +71,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.089](#d089-resilience-mastery-vs-problem-solving) | Resilience Mastery vs. Problem Solving | current | — |
 | [D.090](#d090-selfflow-vs-reflash) | Selfflow vs. Reflash | current | PRINC.030 |
 | [D.091](#d091-anti-entropy-practice-vs-willpower) | Anti-Entropy Practice vs. Willpower | current | D.010 |
-| [D.092](#d092-meme-productive-vs-meme-unproductive) | Meme (Productive) vs. Meme (Unproductive) | current | METHOD.011 |
+| [D.092](#d092-meme-productive-vs-meme-unproductive) | Meme (Productive) vs. Meme (Unproductive) | current | METHOD.014 |
 | [D.093](#d093-lifestyle-as-architecture-vs-lifestyle-as-habits) | Lifestyle as Architecture vs. Lifestyle as Habits | current | D.090, FORM.002 |
 | [D.094](#d094-knowledge-base-vs-creative-process) | Knowledge Base vs. Creative Process | current | D.012 |
 | [D.095](#d095-creators-norm-vs-ideal-conditions) | Creator's Norm vs. Ideal Conditions | current | CHR.001 |
@@ -140,7 +140,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.169](#d169-easy-life-trap-vs-genuine-fatigue) | Ловушка «жизни полегче» ≠ Реальное переутомление | current | D.148, DP.D.046 |
 | [D.170](#d170-forecast-vs-plan-vs-goal) | Прогноз ≠ план ≠ цель | current | D.171 |
 | [D.171](#d171-deviation-vs-failure) | Отклонение ≠ провал | current | D.170, D.133 |
-| [D.172](#d172-episteme-vs-method) | U.Episteme (Машинный код личности) ≠ U.Method (Инструмент мышления) | current | D.148, PD.METHOD.001, D.170 |
+| [D.172](#d172-episteme-vs-method) | U.Episteme (Машинный код личности) ≠ U.Method (Инструмент мышления) | current | D.148, D.170 |
 | [D.173](#d173-fleeting-note-vs-post) | Мимолётная заметка ≠ Пост | current | D.026, PD.METHOD.004 |
 | [D.174](#d174-noise-interference-vs-attention-depletion) | Помехи ≠ Истощение внимания (два механизма информационного шума) | current | D.054, D.091 |
 | [D.175](#d175-stop-moment-as-awareness-vs-scheduled-pause) | Stop-moment as Awareness ≠ Scheduled Pause (Стоп-момент = осознание себя в действии ≠ запланированная пауза в расписании) | current | D.054, FORM.078 |
@@ -2684,7 +2684,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Why It Matters**: The agent IS the totality of their memes. Self-development is fundamentally the cycle of detecting unproductive memes and replacing them with productive ones. In the AI era, memes spread faster, and generative AI may collapse personal diversity into average templates.
 
 **Related Items**:
-- Method: [PD.METHOD.011](../03-methods/PD.METHOD.011-meme-audit.md)
+- Method: [PD.METHOD.014](../03-methods/PD.METHOD.014-meme-editing-practice.md)
 - Distinction: [D.015](#d015-worldview-vs-description) — memes are components of worldview
 
 **SoTA**: `current`
@@ -4722,7 +4722,7 @@ Gate перехода между ступенями программы разв�
 - **U.Method (Б):** метод как декларативная структура (если X, то Y), которую человек осознанно применяет. Активируется через обращение к нему, не автоматически. Учится быстрее, чем меняется Episteme.
 - **Почему важно для программ развития:** работа с методами (U.Method) даёт быстрый результат, но без изменения убеждений (U.Episteme) методы «не приживаются». Проектировать рычаги раздельно: deliberate practice → U.Method; W-рефлексии, парадигм-кейсы → U.Episteme.
 - **source:** Guide 4 §1.03-§1.04 (PACK-personal, commit d8ccc99 + eae532c)
-- **related:** D.148 (Мировоззрение ≠ мнение), PD.METHOD.001 (MIM deliberate practice), D.170 (Прогноз ≠ план)
+- **related:** D.148 (Мировоззрение ≠ мнение), D.170 (Прогноз ≠ план) <!-- исправлено при доработке Ф33 15.12, текст агента: проверить автору; убрана неверная ссылка на PD.METHOD.001 (это учёт времени, не «осознанная практика»); описания метода осознанной практики в паке не найдено -->
 
 ## [D.173] Мимолётная заметка ≠ Пост {#d173-fleeting-note-vs-post}
 

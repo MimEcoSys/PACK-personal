@@ -13,7 +13,7 @@ domains: [self-development, intellectual-work, lr-rr-program]
 source: "systemsworld.club/t/33824 (Земмельвейс); systemsworld.club/t/33879 (Культура как допуск к сложности); WP-332 Этап 4"
 related:
   uses_distinctions: [D.013, D.117, D.142, D.163]
-  detected_by: [PD.METHOD.011, PD.METHOD.014]
+  detected_by: [PD.METHOD.014]
   see_also: [PD.FAIL.055, PD.FAIL.040, PD.FAIL.070, PD.FORM.001, PD.ROLE.002]
 ---
 
