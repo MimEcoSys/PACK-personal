@@ -34,9 +34,9 @@ Methods that determine priorities and resource allocation.
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
 | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) | Стратегирование (Strategizing) | [WP.005](../04-work-products/PD.WP.005-dissatisfaction-list.md), [WP.006](../04-work-products/PD.WP.006-strategy.md), [WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | active | current |
-| [PD.METHOD.017](../03-methods/PD.METHOD.017-wp-selection.md) | Work Product Selection | [WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | active | current |
+| [PD.METHOD.017](../03-methods/PD.METHOD.017-wp-selection.md) | Work Product Selection — снят 16.12.2026: отбор дел недели — PD.METHOD.008 (часть 4, критерии выбора), бюджет — PD.METHOD.009 | — | deprecated | current |
 | [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) | Planning | [WP.001](../04-work-products/PD.WP.001-time-budget.md), [WP.014](../04-work-products/PD.WP.014-daily-routine.md), [WP.015](../04-work-products/PD.WP.015-task-list.md) | active | current |
-| [PD.METHOD.018](../03-methods/PD.METHOD.018-lifework-pack-composition.md) | Lifework Pack Composition | 6 Lifework-документов по существующим шаблонам (без отдельных PD.WP-ID) | active | hypothesis |
+| [PD.METHOD.018](../03-methods/PD.METHOD.018-lifework-pack-composition.md) | Composing a Scope-Level Document (Составление документа своего уровня охвата) | один Lifework-документ своего уровня охвата; рамка уровней — PD.FORM.090 §6.1 | active | hypothesis |
 | [PD.METHOD.025](../03-methods/PD.METHOD.025-planning-cascade.md) | Каскадное планирование (Learner Planning Cascade, каталог LMS.M.009 — смежный) | [WP.001](../04-work-products/PD.WP.001-time-budget.md), [WP.020](../04-work-products/PD.WP.020-horizon-documents.md) | active | current |
 | [PD.METHOD.086](../03-methods/PD.METHOD.086-calibre-lens.md) | Линза калибра (Caliber Lens; подметод полной сессии стратегирования PD.METHOD.008) | — | draft | hypothesis |
 | [PD.METHOD.070](../03-methods/PD.METHOD.070-work-product-formulation.md) | Work Product Formulation (Формирование рабочего продукта, каталог LMS.M.036) | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) | draft | hypothesis |
@@ -58,6 +58,7 @@ Methods that structure the learning process.
 | [PD.METHOD.063](../03-methods/PD.METHOD.063-density-of-distinctions-with-throughline-example.md) | Сквозной пример для связи различений | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
 | [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check (Формирование своего понимания до проверки с ИИ, каталог LMS.M.044) | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
 | [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) | Обращение к ИИ (Addressing AI, каталог LMS.M.018) | — | active | current |
+| [PD.METHOD.043](../03-methods/PD.METHOD.043-ai-management-skills.md) | Step-by-Step Delegation of a Task to AI (Поручение задачи ИИ по шагам) | принятый продукт поручённой задачи | draft | hypothesis |
 
 ### Reflective Methods
 
