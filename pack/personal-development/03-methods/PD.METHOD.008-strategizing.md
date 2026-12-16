@@ -191,7 +191,7 @@ tags: [strategy, planning, projects, dissatisfactions, priorities, cascade]
 | Метод | Отношение |
 |---|---|
 | [PD.METHOD.012](PD.METHOD.012-day-rhythm.md) Открытие и закрытие дня и сессии | Подметод маршрута: стадии 3 и 5 |
-| [DP.METHOD.053](../../../../PACK-digital-platform/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) Разбор неудовлетворённостей (было «Метод извлечения НЭП») <!-- доработано Ф33 16.12, текст агента: проверить автору --> | Подметод маршрута: часть 0 недельной сессии (основное описание LMS.M.026) |
+| [DP.METHOD.053](../../../../PACK-digital-platform/pack/digital-platform/03-methods/DP.METHOD.053-nep-extraction.md) Разбор неудовлетворённостей (было «Метод извлечения НЭП») | Подметод маршрута: часть 0 недельной сессии (основное описание LMS.M.026) |
 | [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) Творческий конвейер | Подметод маршрута: разбор заметок, часть 1б недельной сессии и стадия 3 (основное описание LMS.M.052) |
 | [PD.METHOD.086](PD.METHOD.086-calibre-lens.md) Линза калибра | Подметод полной сессии со ступени 4: часть 2б недельной и 3б месячной сессии |
 | [PD.METHOD.049](PD.METHOD.049-iwe-multiplier-calculation.md) Расчёт мультипликатора | Расчёт на стадии 6 |
