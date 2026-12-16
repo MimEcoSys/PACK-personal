@@ -21,7 +21,7 @@ aliases:
   - обучающийся
 related:
   specializes: [U.RoleAssignment]
-  uses: [PD.METHOD.073, PD.METHOD.087, PD.METHOD.008, PD.METHOD.010, PD.METHOD.079]
+  uses: [PD.METHOD.073, PD.METHOD.087, PD.METHOD.008, PD.METHOD.010, PD.METHOD.019]
   precedes: [PD.ROLE.002]
 ---
 
@@ -33,7 +33,7 @@ related:
 
 **FPF A.7 Strict Distinction:**
 - **Роль** (этот документ) — кто такой Ученик
-- **Методы** → как Ученик учится: защита ежедневных слотов саморазвития ([PD.METHOD.073](../../03-methods/PD.METHOD.073-daily-development-slot-protection.md)), повторение по памяти до сверки ([PD.METHOD.087](../../03-methods/PD.METHOD.087-retrieval-practice.md)), недельное планирование и разбор ([PD.METHOD.008](../../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.010](../../03-methods/PD.METHOD.010-daily-reflective-review.md)), хранилище заметок ([PD.METHOD.079](../../03-methods/PD.METHOD.079-digital-exocortex-building.md)); прежний общий метод ученика (PD.METHOD.002) снят 15.12.2026
+- **Методы** → как Ученик учится: защита ежедневных слотов саморазвития ([PD.METHOD.073](../../03-methods/PD.METHOD.073-daily-development-slot-protection.md)), повторение по памяти до сверки ([PD.METHOD.087](../../03-methods/PD.METHOD.087-retrieval-practice.md)), недельное планирование и разбор ([PD.METHOD.008](../../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.010](../../03-methods/PD.METHOD.010-daily-reflective-review.md)), заметки и заготовки по творческому конвейеру ([PD.METHOD.019](../../03-methods/PD.METHOD.019-creative-pipeline.md)); прежний общий метод ученика (PD.METHOD.002) снят 15.12.2026, метод PD.METHOD.079 «Построение цифрового экзокортекса» — 16.12.2026
 - **Работа** → [PD.WP.002](../../04-work-products/PD.WP.002-learner-works.md) — что Ученик производит
 
 ---

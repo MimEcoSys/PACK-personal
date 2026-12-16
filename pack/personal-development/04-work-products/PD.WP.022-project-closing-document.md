@@ -5,7 +5,7 @@ name_en: Project Closing Document
 status: draft
 summary: "Записанный итог завершённого проекта: исход (результат получен или проект остановлен с причиной), что сделано, какой результат и где он находится, что осталось открытым и куда передано"
 created: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-16
 related:
   produced_by: [PD.METHOD.077]
   see_also: [PD.WP.021]
@@ -42,7 +42,7 @@ related:
 
 | Consumer | How Used |
 |----------|----------|
-| [PD.METHOD.075 Публичная демонстрация прогресса](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Может опираться на документ при предъявлении результата проекта |
+| [PD.METHOD.027 Защита потока](../03-methods/PD.METHOD.027-stream-defense.md) | Подготовка к защите может опираться на документ при предъявлении результата проекта |
 
 ---
 
