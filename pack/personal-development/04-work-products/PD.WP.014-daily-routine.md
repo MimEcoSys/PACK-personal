@@ -4,7 +4,7 @@ name: Daily Routine
 status: active
 summary: "Шаблон дня: примерное время подъёма и отбоя, общие принципы распределения работы и отдыха"
 created: 2026-02-19
-last_updated: 2026-02-19
+last_updated: 2026-12-16
 related:
   produced_by: [PD.METHOD.009, PD.METHOD.006, PD.METHOD.073, PD.METHOD.080, PD.METHOD.081]
 ---
@@ -45,7 +45,7 @@ A daily routine is NOT:
 | [PD.METHOD.006 Leisure Organization](../03-methods/PD.METHOD.006-leisure-organization.md) | Leisure blocks integrated into the daily template |
 | [PD.METHOD.073 Защита ежедневных слотов саморазвития](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | Защищённый слот саморазвития в распорядке |
 | [PD.METHOD.080 Удержание режима сна](../03-methods/PD.METHOD.080-sleep-regime-keeping.md) | Время отбоя и подъёма и условия сна |
-| [PD.METHOD.081 Соблюдение режима питания и питья](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Время приёмов пищи |
+| [PD.METHOD.081 Соблюдение режима питания](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Время приёмов пищи и способ не забыть воду <!-- доработано Ф33 16.12, текст агента: проверить автору --> |
 
 ---
 
@@ -148,3 +148,7 @@ Sleep: ~[time] (target: [N]h)
 - Produced by: [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md)
 - Principle: PD.PRINC.019 (Important on Protected Time)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+
+---
+
+> 2026-12-16 — имя PD.METHOD.081 в таблице методов обновлено на «Соблюдение режима питания», в строке добавлен способ не забыть воду (РП-600 Ф33, пачка П1-7). Текст агента ждёт подтверждения автором.
