@@ -78,7 +78,7 @@ Methods that build self-awareness and feedback loops.
 | [PD.METHOD.075](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Public Progress Demonstration (Публичная демонстрация прогресса, каталог LMS.M.033) | [WP.004](../04-work-products/PD.WP.004-draft.md), [WP.021](../04-work-products/PD.WP.021-work-product-list.md) (входы) | draft | hypothesis |
 | [PD.METHOD.076](../03-methods/PD.METHOD.076-daily-self-praise.md) | Daily Self-Praise for Work Products (Ежедневная самопохвала за рабочие продукты, каталог LMS.M.034) | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) (вход) | draft | hypothesis |
 | [PD.METHOD.022](../03-methods/PD.METHOD.022-state-management.md) | Работа с состоянием (State Management, каталог LMS.M.003) | — | active | current |
-| [PD.METHOD.042](../03-methods/PD.METHOD.042-stop-cycle.md) | Стоп-цикл для тревожных мыслей (Stop Cycle for Anxious Thoughts) | запись стоп-цикла: один следующий шаг и время окна <!-- доработано Ф33 16.12, текст агента: проверить автору --> | active | current |
+| [PD.METHOD.042](../03-methods/PD.METHOD.042-stop-cycle.md) | Стоп-цикл для тревожных мыслей (Stop Cycle for Anxious Thoughts) | запись стоп-цикла: один следующий шаг и время окна | active | current |
 
 ### Infrastructure Methods
 
@@ -111,8 +111,8 @@ Methods that discipline conceptual thinking and tie it to the material world.
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.034](../03-methods/PD.METHOD.034-grounding.md) | Заземление понятия (Grounding a Concept) | не меньше двух разных находок из своей недели, на которые можно указать <!-- доработано Ф33 16.12, текст агента: проверить автору --> | active | current |
-| [PD.METHOD.035](../03-methods/PD.METHOD.035-description-of-what.md) | Вопрос-якорь «описание чего?» (Anchor Question "Description of What?") | у ключевых слов текста или модели записан объект физического мира или пометка «без объекта» с решением <!-- доработано Ф33 16.12, текст агента: проверить автору --> | active | current |
+| [PD.METHOD.034](../03-methods/PD.METHOD.034-grounding.md) | Заземление понятия (Grounding a Concept) | не меньше двух разных находок из своей недели, на которые можно указать | active | current |
+| [PD.METHOD.035](../03-methods/PD.METHOD.035-description-of-what.md) | Вопрос-якорь «описание чего?» (Anchor Question "Description of What?") | у ключевых слов текста или модели записан объект физического мира или пометка «без объекта» с решением | active | current |
 
 ### Measurement & Authoring Methods (recent additions)
 
