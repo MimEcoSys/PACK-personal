@@ -53,6 +53,7 @@ Methods that structure the learning process.
 |----|-------------|----------|--------|------|
 | [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md) | Learner Method — снят 15.12.2026: повторение по памяти — PD.METHOD.087; слоты — PD.METHOD.073; неделя и разбор — PD.METHOD.008, PD.METHOD.010; заметки — PD.METHOD.079 <!-- РП-600 Ф33, пачка П1-1 --> | — | deprecated | current |
 | [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) | Повторение по памяти до сверки (Retrieval Practice before Checking) | — | draft | hypothesis |
+| [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Building a Concept Network (Построение понятийной сетки) | concept network of a topic kept in a concept table: own explanation, 1–3 related concepts with the link explained, each concept linked to another concept of the table or earlier sections, real-world finding, dated state 1–4 | active | current |
 | [PD.METHOD.015](../03-methods/PD.METHOD.015-first-development-slot.md) | First Development Slot | [WP.010](../04-work-products/PD.WP.010-fleeting-notes.md) + применённый след в рабочем продукте живого проекта | active | hypothesis |
 | [PD.METHOD.063](../03-methods/PD.METHOD.063-density-of-distinctions-with-throughline-example.md) | Сквозной пример для связи различений | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
 | [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check (Формирование своего понимания до проверки с ИИ, каталог LMS.M.044) | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
@@ -116,11 +117,10 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Conceptual Work (Понятийная работа) | concept node with ≥3 connections | draft | current |
-| [PD.METHOD.038](../03-methods/PD.METHOD.038-modelling.md) | Modelling as Thinking Technique (Моделирование) | rebuildable model of situation | draft | current |
-| [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) | Epistemic Rhythm (Эпистемический ритм) | log of mismatches and open questions | draft | current |
-| [PD.METHOD.040](../03-methods/PD.METHOD.040-transfer-of-learning.md) | Transfer of Learning (Перенос теории в практику) | documented transfer cases across domains | draft | current |
-| [PD.METHOD.041](../03-methods/PD.METHOD.041-mentor-partnership.md) | Intellectual's Mentor Partnership (Работа с наставником) | debriefs log + next-step artifacts | draft | current |
+| [PD.METHOD.038](../03-methods/PD.METHOD.038-modelling.md) | Modelling as Thinking Technique (Моделирование) — снят 15.12.2026 | rebuildable model of situation | deprecated | current |
+| [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) | Epistemic Rhythm (Эпистемический ритм) — снят 15.12.2026 | log of mismatches and open questions | deprecated | current |
+| [PD.METHOD.040](../03-methods/PD.METHOD.040-transfer-of-learning.md) | Transfer of Learning (Перенос теории в практику) — снят 15.12.2026 | documented transfer cases across domains | deprecated | current |
+| [PD.METHOD.041](../03-methods/PD.METHOD.041-mentor-partnership.md) | Intellectual's Mentor Partnership (Работа с наставником) — снят 15.12.2026 | debriefs log + next-step artifacts | deprecated | current |
 
 ---
 
@@ -200,7 +200,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 
 | Role | Methods Performed |
 |------|-------------------|
-| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) |
+| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md), [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) |
 | [Analyst](02A-roles.md#analyst) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) |
 
 ---

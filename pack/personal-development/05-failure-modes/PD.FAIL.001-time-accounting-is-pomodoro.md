@@ -5,7 +5,7 @@ category: distinction-confusion
 type: methodological
 severity: major
 status: active
-summary: \"Ошибка: считать учётом времени число «помидорок» или сам таймер; включение трекера как ритуал входа в роль — не ошибка\"
+summary: "Ошибка: считать учётом времени число «помидорок» или сам таймер; включение трекера как ритуал входа в роль — не ошибка"
 created: 2025-02-04
 last_updated: 2026-12-15
 related:
