@@ -98,11 +98,11 @@ Methods that build conditions and environment for productive activity.
 
 ### Mentor Methods (временно в этом паке)
 
-Методы наставника; место — пак МИМ, перенос отдельным запросом (решение автора 16.12).
+Методы наставника; место — пак МИМ (решение автора 16.12), перенесены 16.12.2026. <!-- перенос в пак МИМ 16.12 (РП-600 Ф33) -->
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.089](../03-methods/PD.METHOD.089-growth-case-card.md) | Оценка роста ученика по карточке кейса (Growth Case Assessment by Case Card; метод наставника, выделен из 060; место — пак МИМ, здесь временно) | карточка кейса: блок «А» до замера, блок «Б», пометка «один источник», проверка устойчивости | draft | hypothesis |
+| [PD.METHOD.089](../03-methods/PD.METHOD.089-growth-case-card.md) | Оценка роста ученика по карточке кейса (Growth Case Assessment by Case Card; метод наставника, выделен из 060) — перенесён в пак МИМ (MIM.M.039) 16.12.2026 <!-- перенос в пак МИМ 16.12 (РП-600 Ф33) --> | — | deprecated | hypothesis |
 
 ### Thinking Discipline Methods
 
