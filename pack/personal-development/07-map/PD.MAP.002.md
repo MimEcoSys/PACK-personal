@@ -5,7 +5,7 @@ summary: "Восемь стержневых паттернов ЛР (пробл�
 status: active
 scope: cross-cutting (03-methods, 05-failure-modes, 02-domain-entities/principles, 06-sota)
 created: 2026-09-08
-last_updated: 2026-09-08
+last_updated: 2026-12-16
 generated: false
 source_session: "MC-sessions:2026-09/08/2026-09-08-21-wp385-lr-patterns-fpf"
 related_wp: "WP-565"
@@ -124,7 +124,7 @@ related_wp: "WP-565"
 
 **Проблема/силы:** без явных гипотез и регулярной ретроспективы опыт не кумулируется, а повторяющиеся ошибки маскируются под «занятость».
 
-**Методы пака:** [PD.METHOD.060](../03-methods/PD.METHOD.060-pre-registration-hypotheses-metrics-before-data-query.md) (пре-регистрация гипотез и метрик), [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md) (ежедневный рефлексивный обзор), [PD.METHOD.028](../03-methods/PD.METHOD.028-reflection-with-readback-agent.md) (рефлексия с зачитыванием агентом), [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) (эпистемический ритм), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) (тест трёх результатов сессии).
+**Методы пака:** [PD.METHOD.060](../03-methods/PD.METHOD.060-pre-registration-hypotheses-metrics-before-data-query.md) (пре-регистрация гипотез и метрик), [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md) (ежедневный рефлексивный обзор), [PD.METHOD.012](../03-methods/PD.METHOD.012-day-rhythm.md) (открытие и закрытие дня и сессии) <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору -->, [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) (эпистемический ритм), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) (тест трёх результатов сессии).
 
 **Анти-паттерны пака:** [PD.FAIL.079](../05-failure-modes/PD.FAIL.079-practice-without-deliberate-work.md), [PD.FAIL.061](../05-failure-modes/PD.FAIL.061-insight-without-rhythm.md) (инсайт без ритма).
 
@@ -162,7 +162,7 @@ related_wp: "WP-565"
 
 **Проблема/силы:** личное развитие сильно зависит от социального и физического контекста — доступа к провайдерам, инструментам, поддерживающему окружению; без устройства среды даже верный метод не удерживается.
 
-**Методы пака:** [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) (формирование среды), [PD.METHOD.021](../03-methods/PD.METHOD.021-learner-culture.md) (культура ученика).
+**Методы пака:** [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) (формирование среды), понятие культуры ученика [PD.FORM.147](../02-domain-entities/formalizations/PD.FORM.147-learner-culture-as-admission.md), [PD.METHOD.073](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) (защита ежедневных слотов саморазвития). <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору -->
 
 **Анти-паттерны пака:** [PD.FAIL.028](../05-failure-modes/PD.FAIL.028-social-environment-dependency.md) (зависимость от социальной среды), [PD.FAIL.025](../05-failure-modes/PD.FAIL.025-indoctrination-default.md) (индоктринация по умолчанию), [PD.FAIL.012](../05-failure-modes/PD.FAIL.012-environment-driven-reading.md) (чтение, навязанное средой).
 
@@ -180,3 +180,4 @@ related_wp: "WP-565"
 
 - Паттерны 2 (фокусировка) и 5 (саморегуляция состояния) — доменные оригиналы без прямого аналога в FPF на дату `2026-09-08`. Пересмотреть при следующей содержательной сверке с апстримом (не по расписанию — на следующем пересмотре программы личного развития).
 - Program-binding (ступень → паттерн → сигнал → ответственный) — не в этой карте, секция в `DS-my-strategy/docs/personal-dev-program-architecture.md`.
+> 2026-12-16 — по независимой проверке (РП-600 Ф33, этап П2) и решениям автора 16.12.2026: снятые методы 028 и 021 заменены ссылками на PD.METHOD.012 (закрытие дня), понятие PD.FORM.147 и PD.METHOD.073. Текст агента ждёт подтверждения автором.

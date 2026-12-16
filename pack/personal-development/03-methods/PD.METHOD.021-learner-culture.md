@@ -2,20 +2,23 @@
 id: PD.METHOD.021
 type: domain-entity
 subtype: method
-status: active
+status: deprecated  # доработано Ф33 16.12, текст агента: проверить автору
 summary: "Культура ученика как допуск к SoTA: пять установок (любопытство, незнание, черновик, ритм, передача), без которых новое знание не усваивается"
 created: 2026-05-04
-last_updated: 2026-11-30
+last_updated: 2026-12-16
 epistemic_stage: formed
 applies_to_steps: [1, 2, 3, 4, 5]
 related:
-  uses: [PD.METHOD.087, PD.METHOD.003, PD.METHOD.020, PD.METHOD.073]
+  uses: [PD.METHOD.087, PD.METHOD.003, PD.METHOD.073]  # доработано Ф33 16.12, текст агента: проверить автору (020 перенесён в see_also как соседний)
   prevents: [PD.FAIL.055, PD.FAIL.052, PD.FAIL.067]
-  see_also: [PD.FORM.003, PD.FORM.081]
+  see_also: [PD.FORM.003, PD.FORM.081, PD.METHOD.020, PD.FORM.147]  # доработано Ф33 16.12, текст агента: проверить автору
+  replaced_by: [PD.FORM.147]  # доработано Ф33 16.12, текст агента: проверить автору
 name_ru: "Культура ученика как допуск к SoTA"
 ---
 
 # Метод: Культура ученика как допуск к SoTA
+
+> **Метод снят 16.12.2026 решением автора (РП-600 Ф33, пачка П1-3): у автора культура ученика — набор практик (методов), а не установок («Это не мотивация. Не „правильный настрой“», пост № 67, 13.12.2025), и своего способа действия сверх уже описанных методов у неё нет. Понятие «культура ученика = допуск к SoTA» с аналогией асептики и различением «культура ≠ мотивация» перенесено в [PD.FORM.147 «Культура ученика как допуск к сложности»](../02-domain-entities/formalizations/PD.FORM.147-learner-culture-as-admission.md); практики допуска — методы [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md), [001](PD.METHOD.001-time-accounting.md), [009](PD.METHOD.009-planning.md), [012](PD.METHOD.012-day-rhythm.md), [088](PD.METHOD.088-physical-layer-check.md), [006](PD.METHOD.006-leisure-organization.md), [022](PD.METHOD.022-state-management.md), [072](PD.METHOD.072-work-product-per-task.md), [004](PD.METHOD.004-thinking-in-writing.md); проверку, держатся ли они, делает [PD.METHOD.020 «Проверка гигиенического минимума»](PD.METHOD.020-hygienic-minimum.md). Пять установок не перенесены: в посте автора их нет.** Текст ниже сохранён без изменений как исторический. <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 
 ## 1. Определение
 
@@ -121,3 +124,5 @@ _(Optional, WP-448 Ф12) Куда систематически съезжает 
 ---
 
 > 2026-07-23 — миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `pack/_template/03-methods/_method-card-template.md`.
+
+> 2026-12-16 — метод снят решением автора (РП-600 Ф33, пачка П1-3, решение пилота 16.12); понятие перенесено в PD.FORM.147. <!-- доработано Ф33 16.12, текст агента: проверить автору -->

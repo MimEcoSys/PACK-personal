@@ -10,7 +10,7 @@ status: draft
 sota: hypothesis
 created: 2026-09-14
 valid_from: 2026-09-14
-last_updated: 2026-09-14
+last_updated: 2026-12-16  # доработано Ф33 16.12, текст агента: проверить автору
 trust:
   F: 2
   G: domain
@@ -23,7 +23,7 @@ related:
   uses: [D.005, D.077, D.036, D.160]
   produces: [PD.WP.014]
   prevents: [PD.FAIL.033, PD.FAIL.006]
-  see_also: [PD.METHOD.010, PD.METHOD.036, PD.METHOD.028, PD.METHOD.007, PD.METHOD.035, PD.WP.002, PD.FORM.079, PD.FORM.137]
+  see_also: [PD.METHOD.010, PD.METHOD.036, PD.METHOD.007, PD.METHOD.035, PD.WP.002, PD.FORM.079, PD.FORM.137]  # доработано Ф33 16.12 (снят PD.METHOD.028), текст агента: проверить автору
 tags: [reflection, session-close, results, work-products, environment, productivity-illusion]
 ---
 
@@ -116,10 +116,9 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 
 | Method | Relationship |
 |--------|--------------|
-| [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) | Component of — тест выполняется в стадии Close на масштабе сессии; Day Close агрегирует слоты за день |
+| [PD.METHOD.012 Открытие и закрытие дня и сессии](./PD.METHOD.012-day-rhythm.md) | Component of — тест выполняется в стадии Close на масштабе сессии; Day Close агрегирует слоты за день; три слота записываются в записи закрытия дня, она же носитель для чтения ИИ-средой (прежний носитель-анкета PD.METHOD.028 снят 16.12.2026) <!-- доработано Ф33 16.12, текст агента: проверить автору --> |
 | [PD.METHOD.010 Ежедневный разбор ролей и рабочих продуктов](./PD.METHOD.010-daily-reflective-review.md) | Соседний — METHOD.010 проверяет ось «роли / внешние / внутренние РП», тест — ось «где произошло изменение»; оба ловят иллюзию продуктивности с разных сторон |
 | [PD.METHOD.036 Session Time Accounting](./PD.METHOD.036-session-time-accounting.md) | Complementary — та же гранулярность сессии; METHOD.036 фиксирует факт времени, тест — факт результата |
-| [PD.METHOD.028 Рефлексия с read-back агентом](./PD.METHOD.028-reflection-with-readback-agent.md) | Alternative carrier — три слота могут быть полями мини-формы, читаемой агентом |
 | [PD.METHOD.007 Осознанное формирование окружения](./PD.METHOD.007-environment-formation.md) | Upstream для социальной части слота «среда» — что считается изменением окружения |
 | [PD.METHOD.085 Настройка минималистичного рабочего места](./PD.METHOD.085-minimal-workplace-setup.md) | Upstream для физической части слота «среда» — условия рабочего слота |
 | [PD.METHOD.035 Description Of What](./PD.METHOD.035-description-of-what.md) | Same discipline — вопрос «результат чего это?» возвращает от описания к объекту |
@@ -154,7 +153,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 | Tool | How Used |
 |------|----------|
 | Шаблон закрытия сессии/дня в экзокортексе | Три поля (проект / человек / среда) с местом для носителя и отметкой «пусто» |
-| Агент-экзоскелет (read-back) | Предлагает маппинг заявлений на слоты по артефактам сессии; см. PD.METHOD.028 |
+| Агент-экзоскелет (read-back) | Предлагает маппинг заявлений на слоты по артефактам сессии; запись — в закрытии дня, см. PD.METHOD.012 <!-- доработано Ф33 16.12, текст агента: проверить автору --> |
 
 ---
 
@@ -198,3 +197,5 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 - [PD.FORM.137 Нарратив 4 уровней](../02-domain-entities/formalizations/PD.FORM.137-narrative-4-levels.md) — среда как уровень результата программы
 
 > Источник: пост №229 «Одна сессия, три результата» (пилот, DS-Knowledge-Index-Tseren, status: ready); пир-сессия `2026-09-14-02-wp560-extractor-browser-vs-vscode`, триаж WP-560 Ф13. Extraction report: `DS-my-strategy/inbox/extraction-reports/2026-09-14-inbox-check-2.md`, кандидат #1.
+
+> 2026-12-16 — ссылки на снятый метод PD.METHOD.028 переведены на PD.METHOD.012 (РП-600 Ф33, пачка П1-3); содержательная проработка 061 — своей очередью. <!-- доработано Ф33 16.12, текст агента: проверить автору -->
