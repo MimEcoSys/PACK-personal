@@ -24,7 +24,7 @@ aliases:
   - артефакты ученика
   - результаты работы ученика
 related:
-  produced_by: [PD.METHOD.008, PD.METHOD.010, PD.METHOD.079, PD.METHOD.087, PD.METHOD.069, PD.METHOD.016]
+  produced_by: [PD.METHOD.008, PD.METHOD.010, PD.METHOD.019, PD.METHOD.087, PD.METHOD.069, PD.METHOD.016]  # доработано Ф33 16.12, текст агента: проверить автору — снятый PD.METHOD.079 → PD.METHOD.019
 ---
 
 # Work Products: Работы ученика (Learner Works)
@@ -35,7 +35,7 @@ related:
 
 **FPF A.7**: Работа ≠ Роль ≠ Метод
 - **Роль** → [PD.ROLE.001](../02-domain-entities/roles/PD.ROLE.001-learner.md)
-- **Методы** → недельные обязательства и рефлексии — [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) и [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md); заметки — [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md); отметки повторений — [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) (прежний общий метод ученика PD.METHOD.002 снят 15.12.2026)
+- **Методы** → недельные обязательства и рефлексии — [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) и [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md); заметки — творческий конвейер [PD.METHOD.019](../03-methods/PD.METHOD.019-creative-pipeline.md); отметки повторений — [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) (прежний общий метод ученика PD.METHOD.002 снят 15.12.2026; метод PD.METHOD.079 «Построение цифрового экзокортекса» снят 16.12.2026) <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 - **Работа** (этот документ) — что Ученик производит
 
 <!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору -->
