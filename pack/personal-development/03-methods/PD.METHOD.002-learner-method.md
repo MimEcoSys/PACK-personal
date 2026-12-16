@@ -4,7 +4,7 @@ type: method
 status: deprecated
 summary: "Метод обучения ученика: регулярные слоты, экзокортекс, рефлексия и недельные контракты"
 created: 2026-02-07
-last_updated: 2026-12-15
+last_updated: 2026-12-16  # доработано Ф33 16.12, текст агента: проверить автору — адрес хранилища заметок в шапке: снятый PD.METHOD.079 → PD.METHOD.019
 migrated_from: ecosystem-development/A2.2.Architecture/2.2.2.1
 trust:
   F: 4
@@ -27,7 +27,7 @@ related:
 
 # Метод: Обучение ученика (Learner Method)
 
-> **Метод снят 15.12.2026 решением автора (РП-600 Ф33): повторение по памяти — [PD.METHOD.087](PD.METHOD.087-retrieval-practice.md); регулярность слотов — [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md); недельное планирование и разбор — [PD.METHOD.008](PD.METHOD.008-strategizing.md) и [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md); хранилище заметок — [PD.METHOD.079](PD.METHOD.079-digital-exocortex-building.md); недельный контракт — шаг недельной сессии в [PD.METHOD.008](PD.METHOD.008-strategizing.md).** Текст ниже сохранён без изменений как исторический.
+> **Метод снят 15.12.2026 решением автора (РП-600 Ф33): повторение по памяти — [PD.METHOD.087](PD.METHOD.087-retrieval-practice.md); регулярность слотов — [PD.METHOD.073](PD.METHOD.073-daily-development-slot-protection.md); недельное планирование и разбор — [PD.METHOD.008](PD.METHOD.008-strategizing.md) и [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md); хранилище заметок — [PD.METHOD.019](PD.METHOD.019-creative-pipeline.md) <!-- доработано Ф33 16.12, текст агента: проверить автору -->; недельный контракт — шаг недельной сессии в [PD.METHOD.008](PD.METHOD.008-strategizing.md).** Текст ниже сохранён без изменений как исторический.
 
 ## 0. Назначение
 

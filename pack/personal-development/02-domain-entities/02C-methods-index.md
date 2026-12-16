@@ -51,7 +51,7 @@ Methods that structure the learning process.
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md) | Learner Method — снят 15.12.2026: повторение по памяти — PD.METHOD.087; слоты — PD.METHOD.073; неделя и разбор — PD.METHOD.008, PD.METHOD.010; заметки — PD.METHOD.079 <!-- РП-600 Ф33, пачка П1-1 --> | — | deprecated | current |
+| [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md) | Learner Method — снят 15.12.2026: повторение по памяти — PD.METHOD.087; слоты — PD.METHOD.073; неделя и разбор — PD.METHOD.008, PD.METHOD.010; заметки — PD.METHOD.019 <!-- РП-600 Ф33, пачка П1-1 --> <!-- доработано Ф33 16.12, текст агента: проверить автору --> | — | deprecated | current |
 | [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) | Повторение по памяти до сверки (Retrieval Practice before Checking) | — | draft | hypothesis |
 | [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Building a Concept Network (Построение понятийной сетки) | concept network of a topic kept in a concept table: own explanation, 1–3 related concepts with the link explained, each concept linked to another concept of the table or earlier sections, real-world finding, dated state 1–4 | active | current |
 | [PD.METHOD.015](../03-methods/PD.METHOD.015-first-development-slot.md) | First Development Slot | [WP.010](../04-work-products/PD.WP.010-fleeting-notes.md) + применённый след в рабочем продукте живого проекта | active | hypothesis |
@@ -166,11 +166,11 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 | [PD.METHOD.072](../03-methods/PD.METHOD.072-work-product-per-task.md) | Work Product per Task | Strategic | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) | hypothesis |
 | [PD.METHOD.073](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | Daily Development Slot Protection | Strategic | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
 | [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Self-Diagnostics by Map | Reflective | [WP.017](../04-work-products/PD.WP.017-learner-diagnostic-map.md) | hypothesis |
-| [PD.METHOD.075](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Public Progress Demonstration | Reflective | [WP.004](../04-work-products/PD.WP.004-draft.md), [WP.021](../04-work-products/PD.WP.021-work-product-list.md) (входы) | hypothesis |
-| [PD.METHOD.076](../03-methods/PD.METHOD.076-daily-self-praise.md) | Daily Self-Praise for Work Products | Reflective | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) (вход) | hypothesis |
+| [PD.METHOD.075](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Public Progress Demonstration (снят 16.12.2026) | Reflective | — | deprecated | <!-- доработано Ф33 16.12, текст агента: проверить автору -->
+| [PD.METHOD.076](../03-methods/PD.METHOD.076-daily-self-praise.md) | Daily Self-Praise for Work Products (снят 16.12.2026) | Reflective | — | deprecated | <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 | [PD.METHOD.077](../03-methods/PD.METHOD.077-project-closing.md) | Project Closing | Strategic | [WP.022](../04-work-products/PD.WP.022-project-closing-document.md) | hypothesis |
 | [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check | Learning | [WP.004](../04-work-products/PD.WP.004-draft.md) | hypothesis |
-| [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md) | Digital Exocortex Building | Infrastructure | [WP.002](../04-work-products/PD.WP.002-learner-works.md), [WP.004](../04-work-products/PD.WP.004-draft.md), [WP.010](../04-work-products/PD.WP.010-fleeting-notes.md) (хранит) | hypothesis |
+| [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md) | Digital Exocortex Building (снят 16.12.2026) | Infrastructure | — | deprecated | <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 | [PD.METHOD.080](../03-methods/PD.METHOD.080-sleep-regime-keeping.md) | Sleep Regime Keeping | Infrastructure | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
 | [PD.METHOD.081](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Meal and Water Regime Keeping | Infrastructure | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
 | [PD.METHOD.082](../03-methods/PD.METHOD.082-attention-control.md) | Attention Control | Infrastructure | [WP.023](../04-work-products/PD.WP.023-attention-leaks-list.md) | hypothesis |
@@ -186,7 +186,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 | Work Product | Produced By Methods |
 |--------------|---------------------|
 | [PD.WP.001 Time Budget](../04-work-products/PD.WP.001-time-budget.md) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) |
-| [PD.WP.002 Learner Works](../04-work-products/PD.WP.002-learner-works.md) | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md), [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.069](../03-methods/PD.METHOD.069-style-change.md), [PD.METHOD.016](../03-methods/PD.METHOD.016-self-diagnostics.md) |
+| [PD.WP.002 Learner Works](../04-work-products/PD.WP.002-learner-works.md) | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.069](../03-methods/PD.METHOD.069-style-change.md), [PD.METHOD.016](../03-methods/PD.METHOD.016-self-diagnostics.md) | <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 | [PD.WP.003 Educational Notes](../04-work-products/PD.WP.003-educational-notes.md) | [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md) |
 | [PD.WP.004 Draft](../04-work-products/PD.WP.004-draft.md) | [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) |
 | [PD.WP.005 Dissatisfaction List](../04-work-products/PD.WP.005-dissatisfaction-list.md) | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) |
