@@ -7,9 +7,9 @@ severity: major
 status: active
 summary: "Все провалы исполнения приписываются 'плохому планированию', когда реальная причина — плохое целеполагание (стратегирование) или плохая формулировка задач (моделирование)"
 created: 2026-02-19
-last_updated: 2026-02-19
+last_updated: 2026-12-16
 related:
-  violates: [PD.D.046]
+  violates: [PD.D.043]
   applies_to: [PD.METHOD.009, PD.METHOD.008]
 ---
 
@@ -85,7 +85,7 @@ Planning is the most visible stage (it produces a plan artifact), so all failure
 |------|------|--------------|
 | Method | [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) | The method incorrectly blamed for all failures |
 | Method | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) | The upstream method often actually at fault |
-| Distinction | [PD.D.046](../01-domain-contract/01B-distinctions.md#d046) | Distinction between the four stages that is collapsed |
+| Distinction | [PD.D.043](../01-domain-contract/01B-distinctions.md#d043-goal-setting-vs-strategizing-vs-planning-vs-execution) | Distinction between the four stages that is collapsed |
 
 ---
 
@@ -96,3 +96,5 @@ Planning is the most visible stage (it produces a plan artifact), so all failure
 | Four-stage diagnosis | When agent says "my plan failed" — ask which of the four stages failed |
 | Task formulation audit | Check tasks in the plan — do they have all 6 components? If not, the problem is modeling |
 | Priority check | Are the tasks in the plan the right tasks? If not, the problem is strategizing |
+
+> 2026-12-16 — исправлен сдвиг кодов различений (было PD.D.046 — «трансдисциплина / дисциплина»; РП-600 Ф33, пачка П1-2, по проработке PD.METHOD.017).
