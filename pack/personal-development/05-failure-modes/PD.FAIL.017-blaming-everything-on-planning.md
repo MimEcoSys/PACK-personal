@@ -9,7 +9,7 @@ summary: "Все провалы исполнения приписываются 
 created: 2026-02-19
 last_updated: 2026-12-16
 related:
-  violates: [PD.D.043]  # добавлено при доработке Ф33 16.12 (было PD.D.046, сдвиг кода), текст агента: проверить автору
+  violates: [PD.D.043]
   applies_to: [PD.METHOD.009, PD.METHOD.008]
 ---
 
@@ -85,7 +85,7 @@ Planning is the most visible stage (it produces a plan artifact), so all failure
 |------|------|--------------|
 | Method | [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) | The method incorrectly blamed for all failures |
 | Method | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) | The upstream method often actually at fault |
-| Distinction | [PD.D.043](../01-domain-contract/01B-distinctions.md#d043-goal-setting-vs-strategizing-vs-planning-vs-execution) | Distinction between the four stages that is collapsed <!-- добавлено при доработке Ф33 16.12, текст агента: проверить автору --> |
+| Distinction | [PD.D.043](../01-domain-contract/01B-distinctions.md#d043-goal-setting-vs-strategizing-vs-planning-vs-execution) | Distinction between the four stages that is collapsed |
 
 ---
 

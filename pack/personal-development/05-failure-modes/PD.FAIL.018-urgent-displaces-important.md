@@ -9,7 +9,7 @@ summary: "Тушение пожаров занимает весь день — �
 created: 2026-02-19
 last_updated: 2026-12-16
 related:
-  violates: [PD.D.039, PD.D.040, PD.PRINC.019]  # добавлено при доработке Ф33 16.12 (было PD.D.042, сдвиг кода), текст агента: проверить автору
+  violates: [PD.D.039, PD.D.040, PD.PRINC.019]
   applies_to: [PD.METHOD.009]
 ---
 
@@ -85,7 +85,7 @@ Urgent work is infinite — it expands to fill all available time. Without delib
 | Type | Item | Relationship |
 |------|------|--------------|
 | Method | [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) | Planning method that fails to protect important time |
-| Distinction | [PD.D.039](../01-domain-contract/01B-distinctions.md#d039-important-vs-current), [PD.D.040](../01-domain-contract/01B-distinctions.md#d040-planned-vs-urgent) | Important vs Current, Planned vs Urgent — the confused distinctions <!-- добавлено при доработке Ф33 16.12, текст агента: проверить автору --> |
+| Distinction | [PD.D.039](../01-domain-contract/01B-distinctions.md#d039-important-vs-current), [PD.D.040](../01-domain-contract/01B-distinctions.md#d040-planned-vs-urgent) | Important vs Current, Planned vs Urgent — the confused distinctions |
 | Principle | [PD.PRINC.019](../01-domain-contract/01A-bounded-context.md) | Principle requiring investment time protection |
 
 ---
