@@ -655,7 +655,6 @@ generated: true
 | PD.METHOD.030 | 113 |
 | PD.METHOD.031 | 113 |
 | PD.SOTA.006 | 113 |
-| PD.MAP.002 | 99 |
 
 ---
 
