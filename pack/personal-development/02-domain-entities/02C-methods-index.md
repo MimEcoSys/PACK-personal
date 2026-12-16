@@ -110,7 +110,7 @@ Methods that discipline conceptual thinking and tie it to the material world.
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.034](../03-methods/PD.METHOD.034-grounding.md) | Grounding (Заземление понятия) | concept with three anchors (object / action / sign) | active | current |
+| [PD.METHOD.034](../03-methods/PD.METHOD.034-grounding.md) | Grounding (Заземление понятия) | at least two findings from own week the concept points to | active | current |
 | [PD.METHOD.035](../03-methods/PD.METHOD.035-description-of-what.md) | Anchor Question «Description of What?» | restored object-level focus in thinking | active | current |
 
 ### Measurement & Authoring Methods (recent additions)
