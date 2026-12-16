@@ -59,6 +59,8 @@ Methods that structure the learning process.
 | [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check (Формирование своего понимания до проверки с ИИ, каталог LMS.M.044) | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
 | [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) | Обращение к ИИ (Addressing AI, каталог LMS.M.018) | — | active | current |
 | [PD.METHOD.043](../03-methods/PD.METHOD.043-ai-management-skills.md) | Step-by-Step Delegation of a Task to AI (Поручение задачи ИИ по шагам) | принятый продукт поручённой задачи | draft | hypothesis |
+| [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md) | Role Entry Ritual (Ритуал входа в роль; прежний код PD.M.068) | учтённый отрезок с делом, ролью и продуктом в журнале слотов | draft | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
+| [PD.METHOD.091](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md) | Using AI as an Exoskeleton (Использование ИИ как экзоскелета, каталог LMS.M.018) | результат, в котором своё суждение названо и объяснимо без ИИ | draft | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
 
 ### Reflective Methods
 
@@ -69,7 +71,8 @@ Methods that build self-awareness and feedback loops.
 | [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md) | Daily Reflective Role-Product Review (Ежедневный разбор ролей и рабочих продуктов) | — | active | current |
 | [PD.METHOD.012](../03-methods/PD.METHOD.012-day-rhythm.md) | Открытие и закрытие дня и сессии (Day Rhythm, каталог LMS.M.008) | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | active | current |
 | [PD.METHOD.016](../03-methods/PD.METHOD.016-self-diagnostics.md) | Самонаблюдение в моменте (Self-Observation in the Moment, каталог LMS.M.035) | [WP.002](../04-work-products/PD.WP.002-learner-works.md) | active | hypothesis |
-| [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) | Session Three-Results Test (Project / Person / Environment) | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | draft | hypothesis |
+| [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) | Session Three-Results Test (Проверка сессии по трём результатам) | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | draft | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
+| [PD.METHOD.060](../03-methods/PD.METHOD.060-pre-registration-hypotheses-metrics-before-data-query.md) | Writing Down a Hypothesis Before Looking at the Data (Запись гипотезы до просмотра данных) | запись гипотезы с признаком и порогом до просмотра данных, итог сверки | draft | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
 | [PD.METHOD.069](../03-methods/PD.METHOD.069-style-change.md) | Style Change (Изменение стиля, каталог LMS.M.043) | [WP.002](../04-work-products/PD.WP.002-learner-works.md) | draft | hypothesis |
 | [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Self-Diagnostics by Map (Самодиагностика по карте, каталог LMS.M.031) | [WP.017](../04-work-products/PD.WP.017-learner-diagnostic-map.md) | draft | hypothesis |
 | [PD.METHOD.075](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Public Progress Demonstration (Публичная демонстрация прогресса, каталог LMS.M.033) | [WP.004](../04-work-products/PD.WP.004-draft.md), [WP.021](../04-work-products/PD.WP.021-work-product-list.md) (входы) | draft | hypothesis |
@@ -87,14 +90,19 @@ Methods that build conditions and environment for productive activity.
 | [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md) | Digital Exocortex Building (Построение цифрового экзокортекса, каталог LMS.M.017) | [WP.002](../04-work-products/PD.WP.002-learner-works.md), [WP.004](../04-work-products/PD.WP.004-draft.md), [WP.010](../04-work-products/PD.WP.010-fleeting-notes.md) (хранит) | draft | hypothesis |
 | [PD.METHOD.080](../03-methods/PD.METHOD.080-sleep-regime-keeping.md) | Sleep Regime Keeping (Удержание режима сна, каталог LMS.M.001) | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | draft | hypothesis |
 | [PD.METHOD.088](../03-methods/PD.METHOD.088-physical-layer-check.md) | Physical Condition Check (Проверка физического состояния; вместо снятых 046, 047, 048) | недельная сверка сна, питания, движения и энергии со своей базой, сигнал просадки | draft | hypothesis |
-| [PD.METHOD.089](../03-methods/PD.METHOD.089-growth-case-card.md) | Growth Case Card (Карточка кейса роста; метод наставника, выделен из 060) | карточка кейса: блок «А» до замера, блок «Б», пометка «один источник», проверка устойчивости | draft | hypothesis |
-| [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md) | Role Entry Ritual (Ритуал входа в роль; прежний код PD.M.068) | учтённый отрезок с делом, ролью и продуктом в журнале слотов | draft | hypothesis |
-| [PD.METHOD.091](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md) | Using AI as an Exoskeleton (Использование ИИ как экзоскелета, каталог LMS.M.018) | результат, в котором своё суждение названо и объяснимо без ИИ | draft | hypothesis |
 | [PD.METHOD.081](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Meal and Water Regime Keeping (Соблюдение режима питания и питья, каталог LMS.M.002) | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | draft | hypothesis |
 | [PD.METHOD.082](../03-methods/PD.METHOD.082-attention-control.md) | Attention Control (Контроль внимания, каталог LMS.M.005) | [WP.023](../04-work-products/PD.WP.023-attention-leaks-list.md) | draft | hypothesis |
 | [PD.METHOD.083](../03-methods/PD.METHOD.083-easy-to-hard-pleasure-replacement.md) | Replacing Easy Pleasures with Hard Ones (Замена «лёгких» удовольствий «сложными», каталог LMS.M.006) — снят 11.12.2026: содержание — в PD.WP.013 и примером в PD.METHOD.069 <!-- РП-600 Ф33, пачка 2, решение пилота № 2 --> | — | deprecated | hypothesis |
 | [PD.METHOD.084](../03-methods/PD.METHOD.084-digital-environment-cleanup.md) | Digital Environment Cleanup (Очистка цифровой среды, каталог LMS.M.041) | [WP.023](../04-work-products/PD.WP.023-attention-leaks-list.md) (вход) | draft | hypothesis |
 | [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) | Настройка минималистичного рабочего места (Minimal Workplace Setup, каталог LMS.M.007) | [WP.025](../04-work-products/PD.WP.025-workplace-checklist.md) | draft | hypothesis |
+
+### Mentor Methods (временно в этом паке)
+
+Методы наставника; место — пак МИМ, перенос отдельным запросом (решение автора 16.12). <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору -->
+
+| ID | Method Name | Produces | Status | SoTA |
+|----|-------------|----------|--------|------|
+| [PD.METHOD.089](../03-methods/PD.METHOD.089-growth-case-card.md) | Оценка роста ученика по карточке кейса (Growth Case Assessment by Case Card; метод наставника, выделен из 060; место — пак МИМ, здесь временно) | карточка кейса: блок «А» до замера, блок «Б», пометка «один источник», проверка устойчивости | draft | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
 
 ### Thinking Discipline Methods
 
@@ -150,7 +158,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 | [PD.METHOD.022](../03-methods/PD.METHOD.022-state-management.md) | Работа с состоянием | Reflective | — | current |
 | [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) | Обращение к ИИ | Learning | — | current |
 | [PD.METHOD.025](../03-methods/PD.METHOD.025-planning-cascade.md) | Каскадное планирование | Strategic | [WP.001](../04-work-products/PD.WP.001-time-budget.md), [WP.020](../04-work-products/PD.WP.020-horizon-documents.md) | current |
-| [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) | Session Three-Results Test | Reflective | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
+| [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) | Session Three-Results Test (Проверка сессии по трём результатам) | Reflective | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
 | [PD.METHOD.069](../03-methods/PD.METHOD.069-style-change.md) | Style Change | Reflective | [WP.002](../04-work-products/PD.WP.002-learner-works.md) | hypothesis |
 | [PD.METHOD.070](../03-methods/PD.METHOD.070-work-product-formulation.md) | Work Product Formulation | Strategic | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) | hypothesis |
 | [PD.METHOD.071](../03-methods/PD.METHOD.071-work-product-list.md) | Work Product List Keeping | Strategic | [WP.021](../04-work-products/PD.WP.021-work-product-list.md) | hypothesis |
@@ -205,7 +213,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 
 | Role | Methods Performed |
 |------|-------------------|
-| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md), [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) |
+| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md), [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md), [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md), [PD.METHOD.091](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md) <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору --> |
 | [Analyst](02A-roles.md#analyst) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) |
 
 ---
@@ -232,3 +240,5 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 3. Update [../07-map/PD.MAP.001.md](../07-map/PD.MAP.001.md)
 4. Add to relevant role in [02A-roles.md](02A-roles.md)
 5. Verify pre-commit checklist in [CLAUDE.md](/CLAUDE.md)
+
+<!-- История: 2026-12-16 — Ф33 по проверке Fable: 061 переименован единообразно, добавлен 060, 090 и 091 перенесены к методам обучения и в строку роли Learner, 089 вынесен в раздел методов наставника (текст агента: проверить автору) -->

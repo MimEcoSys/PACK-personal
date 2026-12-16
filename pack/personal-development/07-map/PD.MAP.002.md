@@ -124,7 +124,7 @@ related_wp: "WP-565"
 
 **Проблема/силы:** без явных гипотез и регулярной ретроспективы опыт не кумулируется, а повторяющиеся ошибки маскируются под «занятость».
 
-**Методы пака:** [PD.METHOD.060](../03-methods/PD.METHOD.060-pre-registration-hypotheses-metrics-before-data-query.md) (запись гипотезы до просмотра данных) <!-- доработано Ф33 16.12, текст агента: проверить автору -->, [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md) (ежедневный рефлексивный обзор), [PD.METHOD.012](../03-methods/PD.METHOD.012-day-rhythm.md) (открытие и закрытие дня и сессии), [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) (эпистемический ритм), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) (тест трёх результатов сессии).
+**Методы пака:** [PD.METHOD.060](../03-methods/PD.METHOD.060-pre-registration-hypotheses-metrics-before-data-query.md) (запись гипотезы до просмотра данных) <!-- доработано Ф33 16.12, текст агента: проверить автору -->, [PD.METHOD.010](../03-methods/PD.METHOD.010-daily-reflective-review.md) (ежедневный рефлексивный обзор), [PD.METHOD.012](../03-methods/PD.METHOD.012-day-rhythm.md) (открытие и закрытие дня и сессии), [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) (эпистемический ритм), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md) (проверка сессии по трём результатам). <!-- доработано Ф33 16.12 по проверке Fable, текст агента: проверить автору -->
 
 **Анти-паттерны пака:** [PD.FAIL.079](../05-failure-modes/PD.FAIL.079-practice-without-deliberate-work.md), [PD.FAIL.061](../05-failure-modes/PD.FAIL.061-insight-without-rhythm.md) (инсайт без ритма).
 
@@ -181,3 +181,4 @@ related_wp: "WP-565"
 - Паттерны 2 (фокусировка) и 5 (саморегуляция состояния) — доменные оригиналы без прямого аналога в FPF на дату `2026-09-08`. Пересмотреть при следующей содержательной сверке с апстримом (не по расписанию — на следующем пересмотре программы личного развития).
 - Program-binding (ступень → паттерн → сигнал → ответственный) — не в этой карте, секция в `DS-my-strategy/docs/personal-dev-program-architecture.md`.
 > 2026-12-16 — по независимой проверке (РП-600 Ф33, этап П2) и решениям автора 16.12.2026: снятые методы 028 и 021 заменены ссылками на PD.METHOD.012 (закрытие дня), понятие PD.FORM.147 и PD.METHOD.073. Текст агента ждёт подтверждения автором.
+> 2026-12-16 — по проверке Fable (РП-600 Ф33): имя PD.METHOD.061 приведено к «Проверка сессии по трём результатам». Текст агента ждёт подтверждения автором.
