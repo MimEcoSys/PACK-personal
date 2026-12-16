@@ -7,7 +7,7 @@ trust: pilot-validated
 created: 2026-10-13
 valid_from: 2026-10-12
 last_updated: 2026-12-16
-source: "git commit 0fd74b250 в DS-my-strategy (WP-600 Ф2, пир-сессия Claude+Kimi+Codex); слит с прежней карточкой PD.M.068 (аудит набора практик; код позже использован повторно для ритуала входа в роль, ныне PD.METHOD.090) (тот же источник, независимый capture следующего дня) решением пилота 2026-10-13, пир-сессия 2026-10-13-04-wp170-knowledge-triage"  # доработано Ф33 16.12, текст агента: проверить автору
+source: "git commit 0fd74b250 в DS-my-strategy (WP-600 Ф2, пир-сессия Claude+Kimi+Codex); слит с прежней карточкой PD.M.068 (аудит набора практик; код позже использован повторно для ритуала входа в роль, ныне PD.METHOD.090) (тот же источник, независимый capture следующего дня) решением пилота 2026-10-13, пир-сессия 2026-10-13-04-wp170-knowledge-triage"
 source_capture: "DS-my-strategy/inbox/captures/2026-10.md:3058"
 extraction_report: "DS-my-strategy/inbox/extraction-reports/2026-10-13-inbox-check-2.md"
 source_candidate: 5
