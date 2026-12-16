@@ -9,7 +9,7 @@ last_updated: 2026-11-30
 epistemic_stage: formed
 applies_to_steps: [1, 2, 3, 4, 5]
 related:
-  uses: [PD.METHOD.002, PD.METHOD.003, PD.METHOD.020, PD.METHOD.073]
+  uses: [PD.METHOD.087, PD.METHOD.003, PD.METHOD.020, PD.METHOD.073]
   prevents: [PD.FAIL.055, PD.FAIL.052, PD.FAIL.067]
   see_also: [PD.FORM.003, PD.FORM.081]
 name_ru: "Культура ученика как допуск к SoTA"
@@ -111,7 +111,7 @@ _(Optional, WP-448 Ф12) Куда систематически съезжает 
 - #67 (2025-12-13) «Культура ученика как допуск к SoTA (аналогия с асептикой / разминкой)»
 
 Связь с методами в Pack:
-- [PD.METHOD.002](./PD.METHOD.002-learner-method.md) — метод ученика: базовые практики, которые культура делает возможными
+- [PD.METHOD.087](./PD.METHOD.087-retrieval-practice.md) — повторение по памяти до сверки: одна из базовых практик, которые культура делает возможными (прежний общий метод ученика PD.METHOD.002 снят 15.12.2026)
 - [PD.METHOD.003](./PD.METHOD.003-systematic-slow-reading.md) — систематическое медленное чтение: реализация установки «ритм + незнание»
 - [PD.METHOD.019](./PD.METHOD.019-creative-pipeline.md) — творческий конвейер: установка «черновик» питает стадию разбора
 - [PD.FORM.081](../02-domain-entities/formalizations/PD.FORM.081-culture-of-development.md) — культура саморазвития через сообщество и ритуалы

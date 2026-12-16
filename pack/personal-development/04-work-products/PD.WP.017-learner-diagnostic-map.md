@@ -10,7 +10,7 @@ last_updated: 2026-12-11
 related:
   produced_by: [PD.METHOD.074]
   consumed_by: [PD.METHOD.008, PD.METHOD.074]
-  see_also: [PD.METHOD.010, PD.METHOD.002, PD.WP.002]
+  see_also: [PD.METHOD.010, PD.METHOD.087, PD.WP.002]
 ---
 
 # [PD.WP.017] Карта диагностики ученика

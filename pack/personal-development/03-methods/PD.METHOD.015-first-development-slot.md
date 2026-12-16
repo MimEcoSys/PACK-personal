@@ -11,7 +11,7 @@ created: 2026-03-21
 last_updated: 2026-08-25
 epistemic_stage: formed
 related:
-  uses: [PD.METHOD.012, PD.METHOD.009, PD.METHOD.040, PD.FORM.131, PD.WP.014]
+  uses: [PD.METHOD.012, PD.METHOD.009, PD.FORM.131, PD.WP.014]
   produces: [PD.WP.010]
 ---
 
@@ -94,7 +94,6 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 
 - [PD.METHOD.012](./PD.METHOD.012-day-rhythm.md) -- ритм дня (контекст для слота)
 - [PD.METHOD.009](./PD.METHOD.009-planning.md) -- планирование (стратегический уровень)
-- [PD.METHOD.040](./PD.METHOD.040-transfer-of-learning.md) -- перенос освоенного принципа в живую задачу
 - [PD.FORM.131](../02-domain-entities/formalizations/PD.FORM.131-cyberhuman.md) -- четыре наблюдаемых результата и тест границы утверждения о развитии системы «человек + IWE»
 - [PD.FAIL.019](../05-failure-modes/PD.FAIL.019-procrastination-unclear-task.md) -- прокрастинация из-за неясной задачи (антипаттерн: слот без конкретного действия)
 - [D.013 Description vs. Knowledge](../01-domain-contract/01B-distinctions.md#d013-description-vs-knowledge) -- описание становится знанием не при сохранении конспекта, а при появлении воспроизводимой способности действовать

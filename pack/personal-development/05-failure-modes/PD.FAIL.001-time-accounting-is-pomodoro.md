@@ -5,9 +5,9 @@ category: distinction-confusion
 type: methodological
 severity: major
 status: active
-summary: \"Ошибка смешивания учёта времени (регистрация фактов) с Помодоро (планирование интервалов работы)\"
+summary: "Ошибка: считать учётом времени число «помидорок» или сам таймер; включение трекера как ритуал входа в роль — не ошибка"
 created: 2025-02-04
-last_updated: 2025-02-04
+last_updated: 2026-12-15
 related:
   violates: [D.003, D.009]
   applies_to: [PD.METHOD.001]
@@ -19,7 +19,10 @@ related:
 
 ## Definition
 
-This failure mode occurs when time accounting is treated as a work interval technique (Pomodoro, timeboxing) rather than as a registration method. The agent expects accounting to structure work sessions rather than to record actual time allocation.
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+Ошибка — считать учётом времени число «помидорок» или сам таймер: «сделал 8 помидорок» вместо записи отрезков по делам и итога недели. Учёт — это регистрация: какие отрезки, над каким делом, сколько в сумме за неделю.
+
+Не ошибка: включение трекера как ритуал входа в роль (какая роль, какой метод, какой рабочий продукт) помогает сосредоточиться. Руководство «Методы саморазвития» (в тексте курса — «Практики саморазвития», раздел 2) прямо описывает такой ритуал. Это соседний приём — вход в роль; его можно вести вместе с учётом, но сосредоточение — его результат, а не результат учёта.
 
 ---
 
@@ -44,12 +47,15 @@ This failure mode occurs when time accounting is treated as a work interval tech
 | Symptom | Example |
 |---------|---------|
 | Work interval framing | "I'll do 25-minute accounting sessions" |
-| Focus expectation | "Time accounting helps me concentrate" |
 | Break structure | "After accounting, I take a 5-minute break" |
 | Timer-centricity | "My accounting timer went off" |
 | Session counting | "I did 8 accounting sessions today" |
+| <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору --> Подсчёт помидорок вместо учёта | «Сегодня 8 помидорок» — без записи, над каким делом шли отрезки, и без итога недели |
 
 **Test question**: Does the person describe accounting as a way to structure work, or as a way to record time?
+
+<!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору -->
+**Не признак ошибки:** «включение трекера помогает мне войти в роль и сосредоточиться» — это соседний приём (вход в роль), а не смешение методов.
 
 ---
 
@@ -78,8 +84,8 @@ Time accounting registers facts about past time allocation. Pomodoro prescribes 
 
 | Risk | Description |
 |------|-------------|
-| **Method abandonment** | "Accounting doesn't help me focus" — wrong expectation leads to false conclusion |
-| **Data contamination** | Forcing actuals into Pomodoro-shaped intervals produces inaccurate records |
+| **Method abandonment** | <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору --> «Учёт не помогает сосредоточиться» — сосредоточение даёт вход в роль, а не сама запись; ожидание от учёта чужого результата ведёт к ложному выводу |
+| **Data contamination** | Учёт подменяется подсчётом «помидорок»: число интервалов записано, а дела, категории и итог недели — нет <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору --> |
 | **Misattribution** | Attributing focus failures to accounting method |
 
 ---
@@ -99,5 +105,5 @@ Time accounting registers facts about past time allocation. Pomodoro prescribes 
 | Method | When to Apply |
 |--------|---------------|
 | Speech analysis | When agent describes "accounting sessions" with duration structure |
-| Expectation check | When agent expects accounting to improve focus |
-| Tool confusion | When agent uses Pomodoro timer for accounting |
+| Expectation check | <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору --> Когда человек ждёт сосредоточения от самой записи, а не от входа в роль |
+| Подмена учёта таймером | Человек отчитывается числом «помидорок» без записи, на какое дело ушёл отрезок; запись отрезков в трекере «Помодоро» по руководству — допустимый способ учёта <!-- добавлено при доработке Ф33 15.12, текст агента: проверить автору --> |
