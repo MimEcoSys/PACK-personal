@@ -7,9 +7,9 @@ severity: critical
 status: active
 summary: "Тушение пожаров занимает весь день — недостаточное внимание к важным (развивающим) работам, как конвейер ломается без профилактики"
 created: 2026-02-19
-last_updated: 2026-02-19
+last_updated: 2026-12-16
 related:
-  violates: [PD.D.042, PD.PRINC.019]
+  violates: [PD.D.039, PD.D.040, PD.PRINC.019]  # добавлено при доработке Ф33 16.12 (было PD.D.042, сдвиг кода), текст агента: проверить автору
   applies_to: [PD.METHOD.009]
 ---
 
@@ -85,7 +85,7 @@ Urgent work is infinite — it expands to fill all available time. Without delib
 | Type | Item | Relationship |
 |------|------|--------------|
 | Method | [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) | Planning method that fails to protect important time |
-| Distinction | [PD.D.042](../01-domain-contract/01B-distinctions.md#d042) | Important vs Current — the confused distinction |
+| Distinction | [PD.D.039](../01-domain-contract/01B-distinctions.md#d039-important-vs-current), [PD.D.040](../01-domain-contract/01B-distinctions.md#d040-planned-vs-urgent) | Important vs Current, Planned vs Urgent — the confused distinctions <!-- добавлено при доработке Ф33 16.12, текст агента: проверить автору --> |
 | Principle | [PD.PRINC.019](../01-domain-contract/01A-bounded-context.md) | Principle requiring investment time protection |
 
 ---
@@ -97,3 +97,5 @@ Urgent work is infinite — it expands to fill all available time. Without delib
 | Time allocation audit | Weekly — what percentage of time was invested vs. spent? |
 | Morning hours check | Daily — were the first 2 productive hours used for important work? |
 | Strategic project progress | Monthly — did strategic projects advance or stall? |
+
+> 2026-12-16 — исправлен сдвиг кодов различений (было PD.D.042 — «горизонт стратегирования / горизонт планирования»; РП-600 Ф33, пачка П1-2, по проработке PD.METHOD.017).
