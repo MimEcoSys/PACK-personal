@@ -70,4 +70,3 @@ related:
 - [Плановое / срочное (PD.D.040)](../../01-domain-contract/01B-distinctions.md#d040-planned-vs-urgent)
 - [Постоянные / временные задачи (PD.D.041)](../../01-domain-contract/01B-distinctions.md#d041-permanent-vs-temporary-tasks)
 
-<!-- исправлен сдвиг кодов различений (было D.042/D.043/D.044) при доработке Ф33 15.12, текст агента: проверить автору -->
