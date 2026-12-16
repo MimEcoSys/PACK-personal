@@ -3,9 +3,9 @@ id: PD.M.067
 title: "3-шаговый приём нового правила рабочей культуры"
 type: method
 domain: personal-development
-status: active
+status: deprecated
 valid_from: 2026-05-26
-last_updated: 2026-07-14
+last_updated: 2026-12-16
 sources:
   - peer-сессия 2026-05-26-16-wp337-parliament-boundary (report.md, тема 5)
 related:
@@ -14,6 +14,8 @@ trust: pilot-validated
 ---
 
 # PD.M.067 — 3-шаговый приём нового правила рабочей культуры
+
+> **Метод снят 16.12.2026 решением автора (РП-600 Ф33, пачка П1-5): повторяет подтверждённые методы [PD.METHOD.069 «Изменение стиля»](PD.METHOD.069-style-change.md) и [PD.METHOD.026 «Физическая подсказка для новой практики»](PD.METHOD.026-physical-anchors-for-role-switching.md).** Текст ниже сохранён без изменений как исторический.
 
 ## Проблема
 
@@ -74,3 +76,4 @@ _(Optional, WP-448 Ф12) Куда систематически съезжает 
 ---
 
 > 2026-07-14 — пилотная миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `SPF/pack-template/03-methods/_method-card-template.md`.
+> 2026-12-16 — метод снят решением автора (РП-600 Ф33, пачка П1-5, решение пилота 16.12).
