@@ -116,7 +116,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Keeping a Concept Table (Ведение таблицы понятий) | concept network of a topic kept in a concept table: own explanation, 1–3 related concepts with the link explained, no isolated concepts, real-world finding, dated state 1–4 | draft | current |
+| [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Keeping a Concept Table (Ведение таблицы понятий) | concept network of a topic kept in a concept table: own explanation, 1–3 related concepts with the link explained, each concept linked to another concept of the table or earlier sections, real-world finding, dated state 1–4 | draft | current |
 | [PD.METHOD.038](../03-methods/PD.METHOD.038-modelling.md) | Modelling as Thinking Technique (Моделирование) — снят 15.12.2026 | rebuildable model of situation | deprecated | current |
 | [PD.METHOD.039](../03-methods/PD.METHOD.039-epistemic-rhythm.md) | Epistemic Rhythm (Эпистемический ритм) — снят 15.12.2026 | log of mismatches and open questions | deprecated | current |
 | [PD.METHOD.040](../03-methods/PD.METHOD.040-transfer-of-learning.md) | Transfer of Learning (Перенос теории в практику) — снят 15.12.2026 | documented transfer cases across domains | deprecated | current |
