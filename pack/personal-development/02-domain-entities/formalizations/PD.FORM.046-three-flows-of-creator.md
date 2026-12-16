@@ -7,7 +7,7 @@ summary: "Три потока созидателя: созидательный (
 created: 2026-02-19
 epistemic_stage: formed
 related:
-  uses: [PD.FORM.008, PD.METHOD.004, PD.METHOD.023, PD.METHOD.041]
+  uses: [PD.FORM.008, PD.METHOD.004, PD.METHOD.023]
   refines: [PD.FORM.082]
 ---
 

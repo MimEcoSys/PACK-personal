@@ -12,7 +12,7 @@ trust:
   R: 0.4
 related:
   uses: [PD.FORM.018, PD.FORM.004, PD.D.002, PD.D.044]
-  consumed_by: [PD.CAT.001, PD.METHOD.011]
+  consumed_by: [PD.CAT.001, PD.METHOD.014]
 ---
 
 # Формализация: Мета-модели описания агента (Agent Description Meta-Models)

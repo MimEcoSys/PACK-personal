@@ -1,182 +1,191 @@
 ---
 id: PD.METHOD.001
-name: Time Accounting
+name: Учёт времени
 status: active
-summary: \"Метод непрерывной регистрации и категоризации трат времени для получения эмпирических данных о распределении ресурса\"
+summary: "Учёт вложенного времени: человек записывает отрезки работы над своими делами и в конце недели сравнивает итог с намерением; сплошная неделя учёта всего времени — необязательный режим"
+source: "Руководство «Методы саморазвития» (в тексте курса — «Практики саморазвития») (версия LMS, текст автора), раздел 2 «Инвестирование и учёт времени»: подразделы «Что такое инвестирование и учёт времени», «Ключевые количественные параметры учёта времени», этапы освоения; идея — практика А. А. Любищева"
 sota: current
 created: 2025-02-04
-last_updated: 2026-07-22
+last_updated: 2026-12-15
 related:
   produces: [PD.WP.001]
   fails_with: [PD.FAIL.001, PD.FAIL.002, PD.FAIL.003, PD.FAIL.004, PD.FAIL.005]
   requires_role: [PD.ROLE.001]
+  uses: [PD.D.016, PD.D.184, PD.D.034]
+  follows: [PD.METHOD.008, PD.METHOD.073]
+  precedes: [PD.METHOD.009]
 ---
 
-# [PD.METHOD.001] Time Accounting
+# Учёт времени (PD.METHOD.001)
+
+## Что это
+
+**Учёт времени** — способ видеть, сколько времени вы на самом деле вложили в свои дела. Во время работы человек записывает отрезки: когда начал, когда закончил, над каким делом работал. В конце недели он складывает отрезки по делам и сравнивает итог с тем, что собирался вложить.
+
+Главное здесь — **вложенное время**: время, которое идёт на освоение нового и на свои важные дела (учёбу, личные проекты, работу, в которой вы растёте). Руководство «Методы саморазвития» (в тексте курса — «Практики саморазвития») говорит прямо: вложенное время учитывать обязательно, а учитывать ли остальное — решаете вы; на первом этапе освоения достаточно учитывать вложенное время, остальное — на следующих этапах.
+
+Учёт времени — это НЕ:
+- планирование (учёт записывает, что было; решение «как перераспределить» принимается в планировании);
+- дисциплина или контроль (учёт сам по себе не заставляет и не оценивает, он показывает);
+- приём сосредоточения (таймер и вход в роль перед отрезком работы — соседний метод, см. «Связи»);
+- инструмент (трекер, таблица, бумага — средства записи; метод — то, что вы с записями делаете).
+
+## Когда применять
+
+- Вы не знаете, сколько времени на самом деле уходит на ваши дела.
+- План недели раз за разом не выполняется, и непонятно почему.
+- Вы выделили время на своё дело (учёбу, проект) и хотите видеть, сколько его было на самом деле.
+- Дело долгое, результата пока не видно, и хочется опоры: «за неделю вложено столько-то часов» — тоже движение.
+- Вы готовите стратегирование или план и хотите опереться на прошлые цифры, а не на ощущение.
+
+## Когда не применять
+
+- Нужно прямо сейчас изменить поведение: учёт только показывает, менять будете в планировании.
+- Ещё не ясно, какие у вас дела: сначала составьте список дел (стратегирование), потом учитывайте.
+- Нужен таймер, чтобы сосредоточиться на работе: это соседний метод «вход в роль»; его можно вести вместе с учётом, но это другой способ действия.
+- Нужно разобраться с одной рабочей сессией (оценка до и факт после): для этого есть «Учёт времени сессии» (PD.METHOD.036).
+
+## Человек и ИИ-среда
+
+**Что делает человек.** Выбирает свои дела (категории) и решает, какое время считать вложенным. Записывает отрезки работы — сам или включая трекер. В конце недели смотрит на итог и называет расхождение с намерением.
+
+**Что может ИИ-среда.** Свести записи за неделю в бюджет времени, посчитать суммы по делам, показать расхождение с намерением, спросить о незаписанных днях и отрезках.
+
+**Чего ИИ не делает.** Не восстанавливает отрезки за человека и не переносит их в другое дело без подтверждения. Автоматический трекер — средство записи; относит ли время к вложенному или к трате — человек.
+
+**Не этот метод.** Список отрезков, составленный ИИ или трекером без просмотра и подтверждения человеком, — ещё не учёт времени. Решение «что менять в неделе» — планирование, не учёт.
+
+Метод работает без наставника и без ИИ-среды — на бумаге или в любой таблице.
+
+## Что нужно до начала
+
+| Что | Откуда | Обязательно? |
+|-----|--------|--------------|
+| Список своих дел (3–5, плюс «прочее») | Из стратегирования (PD.METHOD.008) или из защищённых ежедневных слотов (PD.METHOD.073) | Да |
+| Намерение на неделю: сколько часов вложить в каждое дело | Из плана недели (PD.METHOD.009) или своя оценка | Да |
+| Средство записи | Трекер, приложение, таблица, бумага | Да |
+| Прошлый бюджет времени (PD.WP.001) | Из прошлой недели учёта | Нет |
+
+## Шаги
+
+**Шаг 1. Составить список дел.** Перед первым днём учёта выпишите 3–5 своих дел, в которые хотите вкладывать время, плюс «прочее». Руководство советует начинать с двух направлений — «Обучение» и «Работа», а на втором этапе завести три проекта: «Моя работа», «Личные проекты», «Досуг и разное» (последний — по необходимости). Учитывать должно быть легко: если трудно, сократите или перегруппируйте список.
+*Готово, когда:* есть список дел, и у каждого — сколько часов на неделю вы собираетесь вложить.
+
+**Шаг 2. Записывать отрезки работы.** Начали работать над своим делом — отметьте время начала и дело; закончили — время конца. Записывайте сразу, в трекере, приложении или на бумаге. Отрезок, записанный позже по памяти, пометьте «по памяти».
+*Готово, когда:* у каждого отрезка работы над своим делом есть начало, конец и дело.
+
+**Шаг 3. Подвести итог дня.** В конце дня сложите время по делам и отметьте отрезки без записи. Пропуск — тоже сведения, его не надо заполнять выдуманными цифрами.
+*Готово, когда:* за день есть сумма по делам, пропуски помечены.
+
+**Шаг 4. Подвести итог недели.** Сведите дни в бюджет времени (PD.WP.001): сколько часов вложено в каждое дело. Сравните с намерением. Запишите одно главное расхождение и его возможную причину.
+*Готово, когда:* есть итог недели по делам, рядом — намерение, и записано одно расхождение с причиной (или «расхождения нет»).
+
+**Шаг 5. Передать итог в планирование.** Решение «как перераспределить время» принимается в планировании следующей недели (PD.METHOD.009), а не здесь. Итог недели и расхождение — входные данные для этого решения.
+*Готово, когда:* итог недели лежит там, где вы планируете следующую неделю.
+
+### Необязательный режим: сплошная неделя учёта
+
+Если хочется увидеть, куда уходит всё время, а не только вложенное, можно провести одну неделю сплошного учёта: записывать все отрезки дня по категориям (вложение, трата, потеря и др.), как это делал А. А. Любищев. Это отдельное решение на ограниченный срок, а не обязательная часть метода: руководство прямо говорит, что учитывать все 14–16 часов бодрствования на первом этапе не нужно.
+
+## Результат и признак готовности
+
+**Результат:** записи отрезков за дни недели и итог недели по делам в сравнении с намерением — бюджет времени (PD.WP.001).
+
+**Признак первого применения:** за вчерашний день есть запись — отрезки работы над своими делами с указанием дела, пропуски помечены.
+
+**Признак освоения на первом этапе (по руководству):** за неделю учтено не менее 5 часов вложенного времени, пропусков — не более двух дней. В программе «Личное развитие» на первой неделе S1 ставится цель 3–5 часов вложенного времени за неделю. Ориентиры руководства для следующих степеней по учтённому времени в неделю: «Умение» — в среднем от 20 до 30 часов (из них вложенного не менее 10), «Навык» — в среднем от 30 до 40 (вложенного не менее 12), «Мастерство» — от 40 до 50 (вложенного около половины). Автор руководства называет эти ориентиры рекомендательными: они получены из личного опыта разработчика руководства и стажёров, за ними не стоит научных экспериментов.
+
+## Место в программе
+
+Программа «Личное развитие»: S1, первая неделя (задание «учёт времени — цель 3–5 часов»); продолжение — в S2. Метод не входит в ядро программы. Код строки каталога программы: не установлен (новая строка — по решению автора 15.12, присваивается в каталоге).
+
+Три линии в программе:
+- **дело** — видно, сколько времени вложено в своё дело за неделю;
+- **метод** — запись отрезков по делам и итог недели;
+- **ИИ-среда** — сводка записей в бюджет недели и сравнение с намерением.
+
+## Связи с другими методами
+
+| Связь | Метод | Как связаны |
+|-------|-------|-------------|
+| До | Стратегирование (PD.METHOD.008) | Даёт список дел, в которые вкладывать время |
+| До | Защита ежедневных слотов саморазвития (PD.METHOD.073) | Даёт время, которое учёт потом показывает |
+| Рядом | Вход в роль (описание пока не выпущено, кода нет) | Перед отрезком работы: какое дело, в какой роли, каким методом, какой продукт; включение таймера. В руководстве «Методы саморазвития» (в тексте курса — «Практики саморазвития») ведётся вместе с учётом — как ритуал включения трекера; здесь это отдельный метод, их можно вести вместе |
+| Вариант | Учёт времени сессии (PD.METHOD.036) | Оценка до и факт после одной рабочей сессии |
+| Вариант | Установка базового уровня сна (PD.METHOD.046) | Тот же приём записи, но для сна |
+| После | Планирование (PD.METHOD.009), отбор рабочих продуктов в план недели (PD.METHOD.017) | Итог недели — основа бюджета следующей недели |
+| После | Стратегирование (PD.METHOD.008) | Статистика учёта показывает, сколько на деле вложено в приоритетные дела |
+| После | Ежедневный разбор ролей и рабочих продуктов (PD.METHOD.010) | Записи дня помогают вечером вспомнить, что делалось |
+| После | Эшелонирование досуга (PD.METHOD.006) | Видно, есть ли в неделе время на досуг и отдых |
+| Соседний | Творческий конвейер (PD.METHOD.019) | Свой способ работы над продуктами; учёт показывает вложенное в него время, но не выход продуктов |
+
+## Чем отличается от похожего
+
+| Похожее | Отличие |
+|---------|---------|
+| Планирование | Планирование задаёт намерение; учёт записывает, что было |
+| Бронирование времени в календаре | Бронь — на будущее; учёт — о прошлом |
+| Таймер «помидорки» | Таймер помогает сосредоточиться на отрезке; учёт — это записи отрезков и итог недели. Число «помидорок» само по себе учётом не является |
+| Автоматический трекер | Трекер записывает факт; вложено ли время или потрачено — решает человек |
+
+## Ключевые различения
+
+| Различение | Ссылка | Почему важно |
+|------------|--------|--------------|
+| Метод ≠ инструмент | [D.001](../01-domain-contract/01B-distinctions.md#d001-method-vs-tool) | Таблица или трекер — инструмент; учёт — метод |
+| Учёт ≠ планирование | [D.003](../01-domain-contract/01B-distinctions.md#d003-accounting-vs-planning) | Смешивание портит данные: в учёт попадают намерения |
+| Рабочий продукт ≠ описание | [D.005](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description) | Бюджет времени — запись с цифрами, а не рассказ о неделе |
+| Регистрация ≠ вмешательство | [D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention) | Учёт сам по себе поведение не меняет |
+| Учтённое время ≠ вложенное время | [D.184](../01-domain-contract/01B-distinctions.md#d184-accounted-vs-invested-time) | Трекер записывает факт; вложение — оценка человека |
+| Вложенное время ≠ потраченное время | [D.016](../01-domain-contract/01B-distinctions.md#d016-invested-time-vs-spent-time) | Различение руководства: вложенное время идёт на получение нового мастерства, потраченное — на применение имеющегося; «потраченное» не значит «плохое». Опора понятия «вложенное время» в этом описании |
+
+Различение «учтённое / неучтённое время» ([D.034](../01-domain-contract/01B-distinctions.md#d034-accounted-time-vs-unaccounted-time)) определяет учтённое время через ритуал входа в роль; в этом описании ритуал вынесен в соседний приём (вход в роль), а учёт записывает отрезок.
+
+ Запись различения «вложенное / потраченное» в справке пака ([D.016](../01-domain-contract/01B-distinctions.md#d016-invested-time-vs-spent-time)) относит потраченное время к потреблению и развлечениям. В этом описании оно понимается по руководству: потраченное — время на применение уже имеющегося мастерства (обычная работа), и «потраченное» не значит «плохое». Запись в справке ждёт правки по руководству.
+
+## Трудности и куда тянет внимание
+
+| Трудность | Что происходит |
+|-----------|----------------|
+| Мелкость записи против усилия | Чем мельче отрезки, тем точнее картина, но запись мельче примерно 15 минут отнимает внимание у самой работы |
+| Постоянство дел против понимания | Неизменный список дел позволяет сравнивать недели, но дела меняются; частая смена списка ломает сравнение |
+| Полнота против привычки | Сплошная запись даёт полную картину, но привычка к ней разрушается за несколько недель; поэтому основной режим — только вложенное время |
+| Запись принимают за перемену | Записывать — усилие, и кажется, что это уже изменение поведения; внимание уходит от «изменилась ли неделя» к «достаточно ли я записал» |
+| Запись по памяти считают точной | Отрезки, восстановленные вечером, кажутся такими же надёжными, как записанные сразу; поэтому их помечают «по памяти» |
+
+## Типовые ошибки
+
+| Ошибка | Ссылка | Суть |
+|--------|--------|------|
+| Учёт — это «помидорки» | [PD.FAIL.001](../05-failure-modes/PD.FAIL.001-time-accounting-is-pomodoro.md) | Ошибка — считать число «помидорок» или сам таймер учётом времени. То, что включение трекера помогает войти в роль и сосредоточиться, — не ошибка, а соседний приём (вход в роль), который можно вести вместе с учётом |
+| Учёт — это дисциплина | [PD.FAIL.002](../05-failure-modes/PD.FAIL.002-time-accounting-is-discipline.md) | Ждать, что учёт сам заставит работать |
+| Учёт — это контроль | [PD.FAIL.003](../05-failure-modes/PD.FAIL.003-time-accounting-is-control.md) | Использовать записи для надзора и осуждения |
+| Учёт — это приём продуктивности | [PD.FAIL.004](../05-failure-modes/PD.FAIL.004-time-accounting-is-productivity-hack.md) | Ждать немедленного роста эффективности |
+| Инструмент — это метод | [PD.FAIL.005](../05-failure-modes/PD.FAIL.005-tool-is-method.md) | Считать, что поставить трекер — значит вести учёт |
+
+## Чем записывать
+
+Таблица, приложение-трекер (в том числе автоматический), бумажный журнал, календарь с отметками факта. Выбор средства метод не меняет (см. ошибку «Инструмент — это метод», PD.FAIL.005).
+
+## Опора и статус
+
+**Источники.** Руководство «Методы саморазвития» (в тексте курса — «Практики саморазвития»), раздел 2 «Инвестирование и учёт времени» (различение вложенного и потраченного времени, количественные ориентиры, этапы освоения). Идея учёта времени — практика А. А. Любищева (описана в книге Д. Гранина «Эта странная жизнь»).
+
+**Что проверено, а что нет.** Перенос практики Любищева на участника программы с целью 3–5 часов в неделю — гипотеза; проверяется по записям участников. Наблюдение: на четырёх защитах выпускников S1 учёт держался дольше других методов (от 65 до 177 вложенных часов) — это живые случаи, не статистика. Количественные ориентиры руководства автор руководства сам называет рекомендательными.
+
+**Когда пересмотреть.** Если по записям участников окажется, что учёт без последующего планирования не даёт полезных сведений, или если автоматическая запись полностью заменит ручную.
+
+**Автор описания** — автор пака; идея — А. А. Любищев.
+
+## Связанные материалы
+
+- Рабочий продукт: [Бюджет времени (PD.WP.001)](../04-work-products/PD.WP.001-time-budget.md)
+- Разбор толкований учёта времени: [PD.SOTA.001](../06-sota/PD.SOTA.001-time-accounting-interpretations.md)
+- Карта пака: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---
 
-## Definition
+> 2026-07-22 — переведено на расширенный формат описания (трудности и смещения внимания).
+> 2026-12-15 — доработка по критической проработке РП-600 Ф33 и решениям автора 15.12; текст агента ждёт подтверждения автором.
 
-**Time Accounting** is a method of continuous registration and categorization of actual time expenditures across all activities. The method produces empirical data about how time is allocated, enabling evidence-based decisions about time investment.
-
-Time accounting is NOT:
-- A planning method (it registers facts, not intentions)
-- A productivity technique (it does not prescribe what to do)
-- A discipline practice (it does not enforce schedules)
-- A tool (tools enable the method; they are not the method itself)
-
----
-
-## Purpose
-
-| Function | Description |
-|----------|-------------|
-| **Empirical grounding** | Replaces assumptions about time use with observed data |
-| **Feedback generation** | Creates information flow for self-correction |
-| **Pattern visibility** | Reveals recurring allocations invisible to introspection |
-| **Resource awareness** | Makes time investment decisions explicit |
-
----
-
-## Forces
-
-_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
-
-| Force | Tension |
-|-------|---------|
-| Granularity ↔ cognitive overhead | Finer time intervals produce more accurate patterns, but registration below ~15 minutes costs attention that competes with the activity being tracked |
-| Category stability ↔ evolving understanding | Fixed categories keep periods comparable, but real activity structure changes over time — revising categories breaks the very comparability the method exists to provide |
-| Completeness ↔ sustainability of the habit | Full-coverage registration gives reliable patterns, but the discipline required to log every interval erodes over weeks, producing gaps a simpler partial scheme would have avoided |
-
----
-
-## Inputs
-
-| Input | Description | Required? |
-|-------|-------------|-----------|
-| Time interval | Defined period for accounting (day, week) | Yes |
-| Activity categories | Classification scheme for time expenditures | Yes |
-| Recording capability | Ability to register time with sufficient granularity | Yes |
-| Prior time budget (optional) | [PD.WP.001](../04-work-products/PD.WP.001-time-budget.md) for comparison | No |
-
----
-
-## Outputs (Work Products)
-
-| Output | Link | Description |
-|--------|------|-------------|
-| Time budget | [PD.WP.001](../04-work-products/PD.WP.001-time-budget.md) | Structured record of actual time allocation |
-
----
-
-## Roles Involved
-
-| Role | Responsibility in This Method |
-|------|------------------------------|
-| [Agent](../02-domain-entities/02A-roles.md#agent) | Performs registration of own time expenditures |
-| [Analyst](../02-domain-entities/02A-roles.md#analyst) | Reviews patterns, identifies discrepancies |
-
----
-
-## Constraints and Applicability
-
-| Constraint | Description |
-|------------|-------------|
-| **Granularity threshold** | Registration below 15-minute intervals may exceed cognitive overhead cost |
-| **Category stability** | Frequent category changes reduce comparability across periods |
-| **Completeness requirement** | Partial registration produces unreliable patterns |
-| **Latency sensitivity** | Delayed registration degrades accuracy (recall decay) |
-
-### When Applicable
-- When empirical data about time allocation is absent
-- When discrepancy exists between intended and actual allocation
-- When time is treated as investment requiring visibility
-
-### When Not Applicable
-- When the goal is immediate behavior change (this is registration, not intervention)
-- When categories are undefined (categorization precedes accounting)
-
----
-
-## Differences from Adjacent Methods
-
-| Method | Key Difference |
-|--------|----------------|
-| Time planning | Planning sets intentions; accounting registers facts |
-| Time blocking | Blocking allocates future slots; accounting records past actuals |
-| Activity tracking | Tracking may lack categorization; accounting requires structured categories |
-| Self-monitoring | Broader term; time accounting is specific to time as resource |
-
----
-
-## Key Distinctions
-
-Essential distinctions for correct application of this method:
-
-| Distinction | Link | Why It Matters |
-|-------------|------|----------------|
-| Method vs. Tool | [D.001](../01-domain-contract/01B-distinctions.md#d001-method-vs-tool) | Spreadsheet is tool; accounting is method |
-| Accounting vs. Planning | [D.003](../01-domain-contract/01B-distinctions.md#d003-accounting-vs-planning) | Confusing them produces invalid data |
-| Work product vs. Description | [D.005](../01-domain-contract/01B-distinctions.md#d005-work-product-vs-description) | Time budget is artifact, not prose about it |
-| Registration vs. Intervention | [D.009](../01-domain-contract/01B-distinctions.md#d009-registration-vs-intervention) | Accounting does not change behavior directly |
-
----
-
-## Bias-Annotation
-
-_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
-
-| Bias | Direction of distortion |
-|------|--------------------------|
-| Registration read as intervention | Because logging time takes effort, the agent perceives the act of tracking itself as behavior change; attention drifts from "did allocation shift" to "did I log enough today" |
-| Recall decay treated as noise, not signal | Delayed entries are backfilled from memory and treated as equally reliable as real-time entries; the method's own constraint (latency sensitivity) is quietly ignored under time pressure |
-
----
-
-## Failure Modes
-
-| Failure Mode | Link | Description |
-|--------------|------|-------------|
-| Confusing with Pomodoro | [PD.FAIL.001](../05-failure-modes/PD.FAIL.001-time-accounting-is-pomodoro.md) | Treating accounting as work interval technique |
-| Confusing with Discipline | [PD.FAIL.002](../05-failure-modes/PD.FAIL.002-time-accounting-is-discipline.md) | Expecting accounting to enforce behavior |
-| Confusing with Control | [PD.FAIL.003](../05-failure-modes/PD.FAIL.003-time-accounting-is-control.md) | Using accounting for surveillance/judgment |
-| Confusing with Productivity hack | [PD.FAIL.004](../05-failure-modes/PD.FAIL.004-time-accounting-is-productivity-hack.md) | Expecting immediate efficiency gains |
-| Tool is Method | [PD.FAIL.005](../05-failure-modes/PD.FAIL.005-tool-is-method.md) | Equating the tool with the practice |
-
----
-
-## Tools Commonly Used
-
-| Tool | How Used |
-|------|----------|
-| Spreadsheet | Manual entry of time intervals and categories |
-| Time-tracking app | Automated or semi-automated registration |
-| Paper log | Low-tech registration with physical artifact |
-| Calendar with actuals | Retroactive annotation of calendar events |
-
-Note: Tool selection does not change the method. See [PD.FAIL.005](../05-failure-modes/PD.FAIL.005-tool-is-method.md).
-
----
-
-## SoTA Status
-
-**Status**: `current`
-
-**Basis**: Time accounting as empirical registration of time expenditures is established practice in personal knowledge management and self-quantification domains. Origins traceable to Lyubishchev's method (1960s+), contemporary applications in GTD-adjacent systems.
-
-**Revision criterion**: Status would change to `deprecated-interpretation` if evidence shows that registration without intervention has no informational value, or if automated passive tracking eliminates the need for active accounting.
-
-**SoTA annotation**: [PD.SOTA.001](../06-sota/PD.SOTA.001-time-accounting-interpretations.md)
-
----
-
-## References to Related Items
-
-- Work Product: [PD.WP.001 Time Budget](../04-work-products/PD.WP.001-time-budget.md)
-- SoTA: [PD.SOTA.001](../06-sota/PD.SOTA.001-time-accounting-interpretations.md)
-- Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
-
----
-
-> 2026-07-22 — migrated to enriched card format (Forces + Bias-Annotation), WP-448 Ф12. Format reference: `SPF/pack-template/03-methods/_method-card-template.md`.
+> 2026-12-15 — текст подтверждён автором (РП-600 Ф33, пачка П1-1): пометки «текст агента» сняты, status: active.

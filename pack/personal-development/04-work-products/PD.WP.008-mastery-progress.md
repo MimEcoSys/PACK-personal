@@ -6,7 +6,7 @@ summary: "Чек-лист для отслеживания прогресса м�
 created: 2026-02-19
 last_updated: 2026-02-19
 related:
-  produced_by: [PD.METHOD.002]
+  produced_by: [PD.METHOD.074]
 ---
 
 # [PD.WP.008] Self-Development Mastery Progress
@@ -40,7 +40,7 @@ A mastery progress checklist is NOT:
 
 | Method | Notes |
 |--------|-------|
-| [PD.METHOD.002 Learner Method](../03-methods/PD.METHOD.002-learner-method.md) | Primary method — assessment of mastery degrees across practices |
+| [PD.METHOD.074 Самодиагностика по карте](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) | Оценка степеней мастерства по практикам (прежний производитель PD.METHOD.002 снят 15.12.2026) |
 
 ---
 
@@ -131,7 +131,7 @@ A mastery progress checklist is NOT:
 
 ## References
 
-- Produced by: [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md)
+- Produced by: [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md)
 - Mastery degrees: [PD.FORM.006](../02-domain-entities/formalizations/PD.FORM.006-mastery-degrees.md)
 - Learning stages: [PD.FORM.007](../02-domain-entities/formalizations/PD.FORM.007-learning-stages.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)

@@ -6,7 +6,7 @@ summary: "Формализация классификации задач по т
 created: 2026-02-19
 epistemic_stage: formed
 related:
-  uses: [PD.D.042, PD.D.043, PD.D.044]
+  uses: [PD.D.039, PD.D.040, PD.D.041]
   component_of: [PD.METHOD.009]
 ---
 
@@ -26,7 +26,7 @@ related:
 
 ## 3. Описание измерений
 
-### Важное vs Текущее (PD.D.042)
+### Важное vs Текущее (PD.D.039)
 
 | Параметр | Важное | Текущее |
 |----------|--------|---------|
@@ -34,7 +34,7 @@ related:
 | **Время в плане** | Защищённое утреннее время | Вечернее или оставшееся время |
 | **Пример** | Изучение фундаментального знания | Оплата счетов |
 
-### Постоянное vs Временное (PD.D.044)
+### Постоянное vs Временное (PD.D.041)
 
 | Параметр | Постоянное | Временное |
 |----------|------------|-----------|
@@ -42,7 +42,7 @@ related:
 | **Планирование** | Только пересмотр бюджета времени | Полная формулировка работы |
 | **Пример** | Ежедневное чтение | Написание отчёта |
 
-### Плановое vs Срочное (PD.D.043)
+### Плановое vs Срочное (PD.D.040)
 
 | Параметр | Плановое | Срочное |
 |----------|----------|---------|
@@ -66,6 +66,7 @@ related:
 ## 6. Связанные документы
 
 - [PD.METHOD.009 Planning](../../03-methods/PD.METHOD.009-planning.md)
-- [PD.D.042 Important / Current](../../01-domain-contract/01B-distinctions.md)
-- [PD.D.043 Planned / Urgent](../../01-domain-contract/01B-distinctions.md)
-- [PD.D.044 Permanent / Temporary](../../01-domain-contract/01B-distinctions.md)
+- [Важное / текущее (PD.D.039)](../../01-domain-contract/01B-distinctions.md#d039-important-vs-current-routine)
+- [Плановое / срочное (PD.D.040)](../../01-domain-contract/01B-distinctions.md#d040-planned-vs-urgent)
+- [Постоянные / временные задачи (PD.D.041)](../../01-domain-contract/01B-distinctions.md#d041-permanent-vs-temporary-tasks)
+

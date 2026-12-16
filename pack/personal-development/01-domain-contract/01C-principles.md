@@ -496,7 +496,7 @@ The key word in "self-development" is "self" (само). It means independent fo
 
 ### Related Methods
 
-- [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md) — the learner method operationalizes this principle
+- [PD.METHOD.073](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) — the protected daily development slot operationalizes this principle (former learner method PD.METHOD.002 withdrawn 2026-12-15)
 
 ### Source Practice
 
@@ -599,7 +599,7 @@ Just as a physical barbell develops muscles even though the barbell itself is no
 ### Related Methods
 
 - [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md) — reading transdisciplinary material is the exercise
-- [PD.METHOD.002](../03-methods/PD.METHOD.002-learner-method.md) — structured learning maximizes the effect
+- [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md) — retrieval before checking keeps what was read (former learner method PD.METHOD.002 withdrawn 2026-12-15)
 
 ### Source Practice
 
