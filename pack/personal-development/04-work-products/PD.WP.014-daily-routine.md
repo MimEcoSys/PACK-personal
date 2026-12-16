@@ -45,7 +45,7 @@ A daily routine is NOT:
 | [PD.METHOD.006 Leisure Organization](../03-methods/PD.METHOD.006-leisure-organization.md) | Leisure blocks integrated into the daily template |
 | [PD.METHOD.073 Защита ежедневных слотов саморазвития](../03-methods/PD.METHOD.073-daily-development-slot-protection.md) | Защищённый слот саморазвития в распорядке |
 | [PD.METHOD.080 Удержание режима сна](../03-methods/PD.METHOD.080-sleep-regime-keeping.md) | Время отбоя и подъёма и условия сна |
-| [PD.METHOD.081 Соблюдение режима питания](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Время приёмов пищи и способ не забыть воду <!-- доработано Ф33 16.12, текст агента: проверить автору --> |
+| [PD.METHOD.081 Соблюдение режима питания](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Время приёмов пищи и способ не забыть воду |
 
 ---
 
