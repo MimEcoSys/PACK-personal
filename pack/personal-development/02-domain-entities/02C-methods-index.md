@@ -56,7 +56,7 @@ Methods that structure the learning process.
 | [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md) | Building a Concept Network (Построение понятийной сетки) | concept network of a topic kept in a concept table: own explanation, 1–3 related concepts with the link explained, each concept linked to another concept of the table or earlier sections, real-world finding, dated state 1–4 | active | current |
 | [PD.METHOD.015](../03-methods/PD.METHOD.015-first-development-slot.md) | First Development Slot | [WP.010](../04-work-products/PD.WP.010-fleeting-notes.md) + применённый след в рабочем продукте живого проекта | active | hypothesis |
 | [PD.METHOD.063](../03-methods/PD.METHOD.063-density-of-distinctions-with-throughline-example.md) | Сквозной пример для связи различений | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
-| [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check (Формирование своего понимания до проверки с ИИ, каталог LMS.M.044) | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
+| [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | 25 + 25: Own Understanding First, Then AI (25 + 25: сначала своё, потом ИИ, каталог LMS.M.044) | [WP.004](../04-work-products/PD.WP.004-draft.md) | draft | hypothesis |
 | [PD.METHOD.024](../03-methods/PD.METHOD.024-ai-interaction-mastery.md) | Обращение к ИИ (Addressing AI, каталог LMS.M.018) | — | active | current |
 | [PD.METHOD.043](../03-methods/PD.METHOD.043-ai-management-skills.md) | Step-by-Step Delegation of a Task to AI (Поручение задачи ИИ по шагам) | принятый продукт поручённой задачи | draft | hypothesis |
 | [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md) | Role Entry Ritual (Ритуал входа в роль; прежний код PD.M.068) | учтённый отрезок с делом, ролью и продуктом в журнале слотов | draft | hypothesis |
@@ -169,7 +169,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 | [PD.METHOD.075](../03-methods/PD.METHOD.075-public-progress-demonstration.md) | Public Progress Demonstration (снят 16.12.2026) | Reflective | — | deprecated |
 | [PD.METHOD.076](../03-methods/PD.METHOD.076-daily-self-praise.md) | Daily Self-Praise for Work Products (снят 16.12.2026) | Reflective | — | deprecated |
 | [PD.METHOD.077](../03-methods/PD.METHOD.077-project-closing.md) | Project Closing | Strategic | [WP.022](../04-work-products/PD.WP.022-project-closing-document.md) | hypothesis |
-| [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | Own Understanding Before AI Check | Learning | [WP.004](../04-work-products/PD.WP.004-draft.md) | hypothesis |
+| [PD.METHOD.078](../03-methods/PD.METHOD.078-own-understanding-before-ai.md) | 25 + 25: Own Understanding First, Then AI | Learning | [WP.004](../04-work-products/PD.WP.004-draft.md) | hypothesis |
 | [PD.METHOD.079](../03-methods/PD.METHOD.079-digital-exocortex-building.md) | Digital Exocortex Building (снят 16.12.2026) | Infrastructure | — | deprecated |
 | [PD.METHOD.080](../03-methods/PD.METHOD.080-sleep-regime-keeping.md) | Sleep Regime Keeping | Infrastructure | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
 | [PD.METHOD.081](../03-methods/PD.METHOD.081-meal-and-water-regime.md) | Meal Regime Keeping | Infrastructure | [WP.014](../04-work-products/PD.WP.014-daily-routine.md) | hypothesis |
