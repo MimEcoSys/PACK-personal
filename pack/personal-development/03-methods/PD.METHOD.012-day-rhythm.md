@@ -13,7 +13,7 @@ related:
   uses: [D.076, D.077]
   produces: [PD.WP.014]
   prevents: []
-  see_also: [PD.METHOD.008, PD.METHOD.010, PD.METHOD.072, PD.METHOD.073, PD.METHOD.076, PD.METHOD.022, PD.METHOD.048]
+  see_also: [PD.METHOD.008, PD.METHOD.010, PD.METHOD.072, PD.METHOD.073, PD.METHOD.076, PD.METHOD.022, PD.METHOD.088]  # доработано Ф33 16.12, текст агента: проверить автору (048 слит в 088)
 ---
 
 # [PD.METHOD.012] Открытие и закрытие дня и сессии
@@ -111,7 +111,7 @@ related:
 | [PD.METHOD.010](PD.METHOD.010-daily-reflective-review.md) Ежедневный разбор ролей и рабочих продуктов | После: идёт следом за закрытием дня |
 | [PD.METHOD.009](PD.METHOD.009-planning.md) Планирование | Соседний: размещает дела во времени, открытие дня выбирает дела на день |
 | [PD.METHOD.022](PD.METHOD.022-state-management.md) Работа с состоянием | После: после открытия дня идёт утренняя оценка состояния по 022; в само открытие дня она не входит |
-| [PD.METHOD.048](PD.METHOD.048-energy-self-assessment-daily.md) Ежедневная самооценка энергии | Рядом: отметка энергии делается в конце дня рядом с закрытием; в описание закрытия дня она не входит |
+| [PD.METHOD.088](PD.METHOD.088-physical-layer-check.md) Проверка физического слоя | Рядом: отметки движения и энергии делаются в конце дня рядом с закрытием; в описание закрытия дня они не входят <!-- доработано Ф33 16.12, текст агента: проверить автору (048 слит в 088) --> |
 | [PD.METHOD.001](PD.METHOD.001-time-accounting.md) Учёт времени | Дополняющий: учёт записывает длительность, метод задаёт переходы |
 | [PD.METHOD.003](PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](PD.METHOD.004-thinking-in-writing.md) | Используются в сессии саморазвития |
 

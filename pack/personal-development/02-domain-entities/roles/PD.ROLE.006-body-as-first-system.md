@@ -15,7 +15,7 @@ trust:
   R: 0.6
 epistemic_stage: hypothesis
 related:
-  uses: [PD.FORM.138, PD.METHOD.046, PD.METHOD.047, PD.METHOD.048]
+  uses: [PD.FORM.138, PD.METHOD.088]  # доработано Ф33 16.12, текст агента: проверить автору (046–048 слиты в 088)
   precedes: [PD.ROLE.001]
   see_also: [MIM.R.009, MIM.R.007, MIM.SOP.001]
 source: "WP-377 (решение пилота С.3' = A, 2026-05-31): роль для проверки saneness носителя программы ЛР перед входом в ст. 1"
@@ -31,7 +31,7 @@ source: "WP-377 (решение пилота С.3' = A, 2026-05-31): роль д
 
 - **Роль** (этот документ) — кто отвечает за saneness носителя
 - **Формализация** → [PD.FORM.138](../formalizations/PD.FORM.138-physical-layer-stage-zero.md) — что такое физический слой ст. 0
-- **Методы** → [PD.METHOD.046-048](../../03-methods/) — как измеряется saneness
+- **Метод** → [PD.METHOD.088 Проверка физического слоя](../../03-methods/PD.METHOD.088-physical-layer-check.md) — как проверяется saneness (прежние 046–048 слиты в него) <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 
 ---
 
@@ -154,9 +154,7 @@ source: "WP-377 (решение пилота С.3' = A, 2026-05-31): роль д
 ## 10. Связанные документы
 
 - [PD.FORM.138 Физический слой ст. 0 — saneness](../formalizations/PD.FORM.138-physical-layer-stage-zero.md) — формализация, описывающая что измеряется
-- [PD.METHOD.046 Sleep Baseline](../../03-methods/PD.METHOD.046-sleep-baseline.md) — метод установки baseline сна
-- [PD.METHOD.047 Walk Rhythm Evening](../../03-methods/PD.METHOD.047-walk-rhythm-evening.md) — метод вечерних прогулок
-- [PD.METHOD.048 Energy Self-Assessment Daily](../../03-methods/PD.METHOD.048-energy-self-assessment-daily.md) — субъективная оценка энергии
+- [PD.METHOD.088 Проверка физического слоя](../../03-methods/PD.METHOD.088-physical-layer-check.md) — отметки сна, питания, движения и энергии, своя база и реакция на просадку; заменил снятые PD.METHOD.046, 047, 048 <!-- доработано Ф33 16.12, текст агента: проверить автору -->
 - [PD.ROLE.001 Ученик](PD.ROLE.001-learner.md) — следующая роль (после прохождения и открытия gate ст. 0 → ст. 1)
 - [PD.FAIL.021 Ignoring Sleep and Daily Routine](../../05-failure-modes/PD.FAIL.021-ignoring-sleep-and-routine.md) — failure mode без роли
 - [systems-based-fitness](https://github.com/aisystant/docs/tree/main/docs/ru/personal/systems-based-fitness) — operational руководство по физическому слою (implementation guide)
