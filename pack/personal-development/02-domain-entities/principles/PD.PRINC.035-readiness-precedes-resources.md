@@ -30,5 +30,5 @@ related:
 
 ## 4. Связанные документы
 
-- [PD.CHR.007](../characteristics/PD.CHR.007-caliber.md) — Калибр личности
+- [PD.CHR.007](../characteristics/PD.CHR.007-personality-caliber.md) — Калибр личности
 - [PD.FORM.020](../formalizations/PD.FORM.020-worldview.md) — Мировоззрение
