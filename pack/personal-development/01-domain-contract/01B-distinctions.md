@@ -1161,10 +1161,10 @@ Core conceptual distinctions for the Personal Development domain.
 
 **Typical Confusion**: "I need to change my environment" (which one? physical and social require different methods)
 
-**Why It Matters**: Each type requires different applied mastery for improvement (interior design vs. networking). Environment formation (METHOD.007) addresses the social environment and the overall environment map; the workplace as physical environment of work is described in METHOD.085 (split 11.12.2026). <!-- уточнено при проработке Ф33 11.12, текст агента: проверить автору -->
+**Why It Matters**: Each type requires different applied mastery for improvement (interior design vs. networking). Environment formation (METHOD.007) addresses the social environment and the overall environment map; the workplace as physical environment of work is described in METHOD.085 (split 11.12.2026).
 
 **Related Items**:
-- Method: [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) — социальное окружение и общая карта среды; [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) — рабочее место (физическая среда работы). <!-- уточнено при проработке Ф33 11.12 после разделения PD.METHOD.007 (решение пилота № 5, пачка 1); текст агента: проверить автору -->
+- Method: [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md) — социальное окружение и общая карта среды; [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) — рабочее место (физическая среда работы). <!-- уточнено при проработке Ф33 11.12 после разделения PD.METHOD.007 (решение пилота № 5, пачка 1) -->
 
 **SoTA**: `current`
 - Revision criterion: Would change if the physical/social split proves unhelpful for environment improvement
@@ -4629,7 +4629,7 @@ Gate перехода между ступенями программы разв�
 
 ### Модель как зеркало мировоззрения (перенесено из PD.METHOD.024, 11.12)
 
-<!-- перенесено при проработке Ф33 11.12 из PD.METHOD.024 (c98bd22 §3): текст автора без изменений; проверить автору -->
+<!-- перенесено при проработке Ф33 11.12 из PD.METHOD.024 (c98bd22 §3): текст автора без изменений -->
 
 Качество взаимодействия с языковой моделью прямо пропорционально качеству мышления пользователя в данном домене. Это не метафора — это механизм.
 
@@ -5563,7 +5563,7 @@ Gate перехода между ступенями программы разв�
 
 ## [D.207] Что ИИ выравнивает ≠ Что ИИ не выравнивает {#d207-what-ai-equalizes-vs-what-it-does-not}
 
-<!-- добавлено при проработке Ф33 11.12, текст агента: проверить автору. Относится ко ВСЕЙ записи D.207 (определение, тест, путаница, значимость, связи, SoTA); исходный текст автора — в конце записи -->
+<!-- добавлено при проработке Ф33 11.12 Относится ко ВСЕЙ записи D.207 (определение, тест, путаница, значимость, связи, SoTA); исходный текст автора — в конце записи -->
 **Definition**: ИИ **выравнивает** ресурсный доступ: доступ к знанию (объяснение на уровне специалиста без консультантов и лет обучения), скорость производства первых версий (черновик текста, структура данных, типовой код), языковой и коммуникационный барьер. ИИ **не выравнивает** качество мышления, способность поставить задачу (перевести проблему в задачу, D.195), умение оценить результат и накопленный опыт суждений: эти четыре остаются у человека, и ИИ умножает то, что человек принёс (D.168).
 
 **Distinction Test**: «Этот разрыв между людьми исчезает, если дать обоим один и тот же ИИ?» Исчезает → выравниваемое (доступ, скорость, язык). Не исчезает или растёт → невыравниваемое (мышление, постановка задачи, оценка, опыт суждений).
@@ -5623,3 +5623,4 @@ Gate перехода между ступенями программы разв�
 **SoTA**: `hypothesis`
 - Источник: захват `DS-my-strategy/inbox/captures/2026-11.md` — «Два вида мастерства мышления: системное ≠ методологическое»; отчёт `DS-my-strategy/inbox/extraction-reports/2026-11-24-inbox-check-8.md`, кандидат 3.
 
+<!-- История: 2026-12-17 — текст подтверждён автором (РП-600 Ф33, пачки 1, 2 и П1-3б): оставшиеся пометки «текст агента» сняты. -->
