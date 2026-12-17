@@ -16,7 +16,7 @@ related:
   requires_role: [PD.ROLE.001]
   precedes: [PD.METHOD.004, PD.METHOD.005, PD.METHOD.019]
   follows: [PD.METHOD.008]
-  see_also: [DP.METHOD.053]
+  see_also: [DP.METHOD.053, PD.METHOD.103]
 tags: [чтение, заметки, экзокортекс, творческий конвейер]
 ---
 
