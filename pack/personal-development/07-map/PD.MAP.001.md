@@ -4,13 +4,13 @@ name: Pack Navigation Map
 summary: Auto-generated navigation map of all pack entities
 scope: full-pack
 created: 2026-11-04
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 generated: true
 ---
 
 # [PD.MAP.001] Pack Navigation Map
 
-> Auto-generated from frontmatter on 2026-12-16. Do not edit manually.
+> Auto-generated from frontmatter on 2026-12-17. Do not edit manually.
 
 ---
 
@@ -566,105 +566,105 @@ generated: true
 
 | ID | Days Since Update |
 |----|-------------------|
-| PD.WP.001 | 680 |
-| PD.FAIL.002 | 680 |
-| PD.FAIL.003 | 680 |
-| PD.FAIL.004 | 680 |
-| PD.FAIL.005 | 680 |
-| PD.FAIL.006 | 680 |
-| PD.FAIL.007 | 309 |
-| PD.WP.003 | 308 |
-| PD.WP.004 | 308 |
-| PD.WP.007 | 308 |
-| PD.WP.008 | 300 |
-| PD.WP.009 | 300 |
-| PD.WP.011 | 300 |
-| PD.WP.012 | 300 |
-| PD.WP.015 | 300 |
-| PD.WP.016 | 300 |
-| PD.FAIL.008 | 300 |
-| PD.FAIL.009 | 300 |
-| PD.FAIL.010 | 300 |
-| PD.FAIL.011 | 300 |
-| PD.FAIL.012 | 300 |
-| PD.FAIL.013 | 300 |
-| PD.FAIL.014 | 300 |
-| PD.FAIL.015 | 300 |
-| PD.FAIL.016 | 300 |
-| PD.FAIL.019 | 300 |
-| PD.FAIL.020 | 300 |
-| PD.FAIL.021 | 300 |
-| PD.FAIL.022 | 300 |
-| PD.FAIL.023 | 300 |
-| PD.FAIL.024 | 300 |
-| PD.FAIL.025 | 300 |
-| PD.FAIL.026 | 300 |
-| PD.FAIL.027 | 300 |
-| PD.FAIL.028 | 300 |
-| PD.FAIL.029 | 300 |
-| PD.FAIL.030 | 300 |
-| PD.FAIL.031 | 300 |
-| PD.FAIL.032 | 300 |
-| PD.FAIL.033 | 300 |
-| PD.FAIL.034 | 300 |
-| PD.FAIL.035 | 300 |
-| PD.FAIL.036 | 300 |
-| PD.FORM.042 | 299 |
-| PD.FAIL.044 | 299 |
-| PD.FORM.005 | 290 |
-| PD.FAIL.045 | 282 |
-| PD.FAIL.046 | 282 |
-| PD.WP.018 | 280 |
-| PD.FAIL.048 | 280 |
-| PD.FAIL.050 | 280 |
-| PD.FAIL.052 | 280 |
-| PD.FAIL.053 | 280 |
-| PD.FAIL.054 | 280 |
-| PD.FAIL.055 | 280 |
-| PD.FAIL.057 | 280 |
-| PD.FAIL.058 | 280 |
-| PD.FAIL.060 | 280 |
-| PD.FAIL.061 | 280 |
-| PD.FAIL.062 | 280 |
-| PD.FAIL.063 | 280 |
-| PD.FAIL.064 | 280 |
-| PD.FAIL.065 | 270 |
-| PD.FAIL.066 | 270 |
-| PD.WP.006 | 259 |
-| PD.SOTA.002 | 259 |
-| PD.SOTA.007 | 259 |
-| PD.SOTA.004 | 244 |
-| PD.WP.005 | 240 |
-| PD.SOTA.005 | 235 |
-| PD.FAIL.067 | 226 |
-| PD.FAIL.068 | 226 |
-| PD.FAIL.069 | 226 |
-| PD.FAIL.072 | 212 |
-| PD.FAIL.073 | 210 |
-| PD.FAIL.074 | 210 |
-| PD.FAIL.075 | 210 |
-| PD.FAIL.076 | 210 |
-| PD.FAIL.077 | 209 |
-| PD.FAIL.080 | 166 |
-| PD.FAIL.079 | 163 |
-| PD.WP.020 | 158 |
-| PD.SOTA.009 | 157 |
-| PD.SOTA.010 | 157 |
-| PD.WP.010 | 150 |
-| PD.METHOD.033 | 146 |
-| PD.METHOD.045 | 146 |
-| PD.METHOD.049 | 146 |
-| PD.METHOD.050 | 146 |
-| PD.METHOD.051 | 146 |
-| PD.METHOD.052 | 146 |
-| PD.METHOD.056 | 146 |
-| PD.METHOD.057 | 146 |
-| PD.METHOD.058 | 146 |
-| PD.METHOD.059 | 146 |
-| PD.SOTA.003 | 135 |
-| PD.METHOD.031 | 113 |
-| PD.SOTA.006 | 113 |
+| PD.WP.001 | 681 |
+| PD.FAIL.002 | 681 |
+| PD.FAIL.003 | 681 |
+| PD.FAIL.004 | 681 |
+| PD.FAIL.005 | 681 |
+| PD.FAIL.006 | 681 |
+| PD.FAIL.007 | 310 |
+| PD.WP.003 | 309 |
+| PD.WP.004 | 309 |
+| PD.WP.007 | 309 |
+| PD.WP.008 | 301 |
+| PD.WP.009 | 301 |
+| PD.WP.011 | 301 |
+| PD.WP.012 | 301 |
+| PD.WP.015 | 301 |
+| PD.WP.016 | 301 |
+| PD.FAIL.008 | 301 |
+| PD.FAIL.009 | 301 |
+| PD.FAIL.010 | 301 |
+| PD.FAIL.011 | 301 |
+| PD.FAIL.012 | 301 |
+| PD.FAIL.013 | 301 |
+| PD.FAIL.014 | 301 |
+| PD.FAIL.015 | 301 |
+| PD.FAIL.016 | 301 |
+| PD.FAIL.019 | 301 |
+| PD.FAIL.020 | 301 |
+| PD.FAIL.021 | 301 |
+| PD.FAIL.022 | 301 |
+| PD.FAIL.023 | 301 |
+| PD.FAIL.024 | 301 |
+| PD.FAIL.025 | 301 |
+| PD.FAIL.026 | 301 |
+| PD.FAIL.027 | 301 |
+| PD.FAIL.028 | 301 |
+| PD.FAIL.029 | 301 |
+| PD.FAIL.030 | 301 |
+| PD.FAIL.031 | 301 |
+| PD.FAIL.032 | 301 |
+| PD.FAIL.033 | 301 |
+| PD.FAIL.034 | 301 |
+| PD.FAIL.035 | 301 |
+| PD.FAIL.036 | 301 |
+| PD.FORM.042 | 300 |
+| PD.FAIL.044 | 300 |
+| PD.FORM.005 | 291 |
+| PD.FAIL.045 | 283 |
+| PD.FAIL.046 | 283 |
+| PD.WP.018 | 281 |
+| PD.FAIL.048 | 281 |
+| PD.FAIL.050 | 281 |
+| PD.FAIL.052 | 281 |
+| PD.FAIL.053 | 281 |
+| PD.FAIL.054 | 281 |
+| PD.FAIL.055 | 281 |
+| PD.FAIL.057 | 281 |
+| PD.FAIL.058 | 281 |
+| PD.FAIL.060 | 281 |
+| PD.FAIL.061 | 281 |
+| PD.FAIL.062 | 281 |
+| PD.FAIL.063 | 281 |
+| PD.FAIL.064 | 281 |
+| PD.FAIL.065 | 271 |
+| PD.FAIL.066 | 271 |
+| PD.WP.006 | 260 |
+| PD.SOTA.002 | 260 |
+| PD.SOTA.007 | 260 |
+| PD.SOTA.004 | 245 |
+| PD.WP.005 | 241 |
+| PD.SOTA.005 | 236 |
+| PD.FAIL.067 | 227 |
+| PD.FAIL.068 | 227 |
+| PD.FAIL.069 | 227 |
+| PD.FAIL.072 | 213 |
+| PD.FAIL.073 | 211 |
+| PD.FAIL.074 | 211 |
+| PD.FAIL.075 | 211 |
+| PD.FAIL.076 | 211 |
+| PD.FAIL.077 | 210 |
+| PD.FAIL.080 | 167 |
+| PD.FAIL.079 | 164 |
+| PD.WP.020 | 159 |
+| PD.SOTA.009 | 158 |
+| PD.SOTA.010 | 158 |
+| PD.WP.010 | 151 |
+| PD.METHOD.033 | 147 |
+| PD.METHOD.045 | 147 |
+| PD.METHOD.049 | 147 |
+| PD.METHOD.050 | 147 |
+| PD.METHOD.051 | 147 |
+| PD.METHOD.052 | 147 |
+| PD.METHOD.056 | 147 |
+| PD.METHOD.057 | 147 |
+| PD.METHOD.058 | 147 |
+| PD.METHOD.059 | 147 |
+| PD.SOTA.003 | 136 |
+| PD.METHOD.031 | 114 |
+| PD.SOTA.006 | 114 |
 
 ---
 
-*Generated by `scripts/generate-map.py` on 2026-12-16*
+*Generated by `scripts/generate-map.py` on 2026-12-17*
