@@ -4,9 +4,9 @@ name: Priority Projects List
 status: active
 summary: "Отобранный список из 1-7 приоритетных проектов с бюджетом времени на горизонт стратегирования — результат применения критериев выбора"
 created: 2026-02-11
-last_updated: 2026-02-11
+last_updated: 2026-12-18
 related:
-  produced_by: [PD.METHOD.008]
+  produced_by: [PD.METHOD.008, PD.METHOD.105]
 ---
 
 # [PD.WP.007] Priority Projects List
@@ -115,5 +115,7 @@ A priority projects list is NOT:
 
 ## References
 
-- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
+- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md) <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору -->
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+
+> 2026-12-18 — добавлен PD.METHOD.105 «Выбор приоритетов по критериям со шкалой оценок» в produced_by (РП-600 Ф33). Текст агента, ждёт подтверждения автором.

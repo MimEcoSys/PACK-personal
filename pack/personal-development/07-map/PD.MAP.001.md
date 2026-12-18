@@ -589,13 +589,11 @@ generated: true
 | PD.FAIL.007 | 311 |
 | PD.WP.003 | 310 |
 | PD.WP.004 | 310 |
-| PD.WP.007 | 310 |
 | PD.WP.008 | 302 |
 | PD.WP.009 | 302 |
 | PD.WP.011 | 302 |
 | PD.WP.012 | 302 |
 | PD.WP.015 | 302 |
-| PD.WP.016 | 302 |
 | PD.FAIL.008 | 302 |
 | PD.FAIL.009 | 302 |
 | PD.FAIL.010 | 302 |

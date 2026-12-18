@@ -16,7 +16,7 @@ source: "Руководство «Системное саморазвитие»,
 related:
   uses: [DP.METHOD.053]
   precedes: [PD.METHOD.090]
-  see_also: [PD.METHOD.008, PD.METHOD.042, PD.METHOD.022, PD.METHOD.069, PD.METHOD.026, PD.METHOD.073]
+  see_also: [PD.METHOD.008, PD.METHOD.042, PD.METHOD.022, PD.METHOD.069, PD.METHOD.026, PD.METHOD.073, PD.METHOD.106]
 tags: [роль, лидерство, неудовлетворённость, отрицательная полезность труда, собранность]
 ---
 
