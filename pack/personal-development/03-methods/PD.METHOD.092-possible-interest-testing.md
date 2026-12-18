@@ -16,7 +16,7 @@ catalog_code: "нет"
 related:
   uses: [PD.METHOD.007, PD.METHOD.009]
   precedes: [PD.METHOD.094]
-  see_also: [PD.METHOD.094, PD.METHOD.006, PD.METHOD.069, PD.METHOD.019, PD.METHOD.008, PD.METHOD.001]
+  see_also: [PD.METHOD.094, PD.METHOD.006, PD.METHOD.069, PD.METHOD.019, PD.METHOD.008, PD.METHOD.001, PD.METHOD.108]
 tags: [интерес, досуг, кругозор, проба, роли]
 ---
 
