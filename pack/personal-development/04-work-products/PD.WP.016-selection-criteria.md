@@ -59,10 +59,10 @@ Selection criteria are NOT:
 | Criterion | Test |
 |-----------|------|
 | **Written list** | Criteria exist as a document, not "in my head" |
-| **Positive criteria** | To start, 2–3 criteria describing what makes a project worth pursuing; more only when needed (author: «выберите для начала 2-3 и постепенно увеличивайте их при необходимости», «вполне достаточно иметь 2-3 основных рабочих критериев») <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору --> |
+| **Positive criteria** | To start, 2–3 criteria describing what makes a project worth pursuing; more only when needed (author: «выберите для начала 2-3 и постепенно увеличивайте их при необходимости», «вполне достаточно иметь 2-3 основных рабочих критериев»)  |
 | **Negative criteria** | At least 1 anti-criterion describing what the agent refuses |
 | **Qualitative scale** | Uses Excellent/Good/Satisfactory/Unsatisfactory (not numeric) |
-| **Updated at strategizing** | Reread and refined at strategizing sessions; the author's guide sets no fixed frequency <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору --> |
+| **Updated at strategizing** | Reread and refined at strategizing sessions; the author's guide sets no fixed frequency  |
 
 **Existence check**: Can another person read these criteria and evaluate a candidate project against them, arriving at a defensible accept/reject decision?
 
@@ -111,7 +111,7 @@ Selection criteria are NOT:
 |--------------|-----------------|
 | Numeric weights | Creates illusion of precision; "7.3 vs 7.1" is noise, not signal |
 | No anti-criteria | Without refusals, agent takes on catastrophic projects |
-| Too many criteria | Author: «рекомендуем не закапываться сразу в большом числе критериев» — the session turns into bureaucracy; 2–3 working criteria are enough <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору --> |
+| Too many criteria | Author: «рекомендуем не закапываться сразу в большом числе критериев» — the session turns into bureaucracy; 2–3 working criteria are enough  |
 | Criteria never applied | Written once, then projects selected by intuition anyway |
 | Borrowed criteria | Using someone else's criteria without personalization |
 | Only positive | "What I want" without "what I refuse" — missing downside protection |
@@ -139,7 +139,9 @@ Selection criteria are NOT:
 
 ## References
 
-- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md) <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору -->
+- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md) 
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 > 2026-12-18 — по руководству автора «Методы саморазвития», раздел 8 (РП-600 Ф33): число критериев «для начала 2–3» вместо «не меньше 3» и «3–7»; снят пересмотр «раз в квартал» (в руководстве частота не задана); добавлен PD.METHOD.105 в produced_by. Текст агента, ждёт подтверждения автором.
+
+> 2026-12-18 — текст, добавленный 18.12 (РП-600 Ф33), подтверждён автором 18.12.2026; пометки «текст агента» сняты.

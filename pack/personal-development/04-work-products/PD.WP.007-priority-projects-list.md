@@ -115,7 +115,9 @@ A priority projects list is NOT:
 
 ## References
 
-- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md) <!-- изменено РП-600 Ф33 18.12, текст агента: проверить автору -->
+- Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md); [PD.METHOD.105](../03-methods/PD.METHOD.105-priority-selection-by-criteria-scale.md) 
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 > 2026-12-18 — добавлен PD.METHOD.105 «Выбор приоритетов по критериям со шкалой оценок» в produced_by (РП-600 Ф33). Текст агента, ждёт подтверждения автором.
+
+> 2026-12-18 — текст, добавленный 18.12 (РП-600 Ф33), подтверждён автором 18.12.2026; пометки «текст агента» сняты.
