@@ -20,7 +20,7 @@ related:
   uses_distinctions: [D.159, D.158]
   fails_with: [PD.FAIL.070]
   requires_role: [PD.ROLE.001]
-  see_also: [PD.METHOD.034, PD.METHOD.037, PD.METHOD.061, PD.METHOD.003, PD.METHOD.004, PD.FORM.101, PD.FORM.102, PD.FORM.146, PD.FAIL.070]
+  see_also: [PD.METHOD.034, PD.METHOD.037, PD.METHOD.061, PD.METHOD.003, PD.METHOD.004, PD.FORM.101, PD.FORM.102, PD.FORM.146, PD.FAIL.070, PD.METHOD.106]
 tags: [объект и описание, воплощение, описание, документация, носитель, физический мир, вопрос-якорь]
 ---
 

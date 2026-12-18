@@ -17,7 +17,7 @@ source: "Каталог методов стиля жизни и работы э�
 related:
   produces: [PD.WP.021]
   uses: [D.005, D.038, D.074, PD.STATE.003]
-  see_also: [PD.METHOD.009, PD.METHOD.016, PD.METHOD.072, PD.METHOD.077, PD.METHOD.090, PD.FAIL.006, PD.FAIL.019]
+  see_also: [PD.METHOD.009, PD.METHOD.016, PD.METHOD.072, PD.METHOD.077, PD.METHOD.090, PD.FAIL.006, PD.FAIL.019, PD.METHOD.106]
   requires_role: [PD.ROLE.001]
   follows: []
   precedes: [PD.METHOD.071, PD.METHOD.090]
