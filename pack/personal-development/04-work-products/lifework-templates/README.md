@@ -10,7 +10,7 @@ related:
 
 # Шаблоны пакета Lifework
 
-> Шаблоны документов пакета Lifework по шести уровням охвата созидателя и промежуточному уровню 1А (PD.FORM.090). Реализуют метод [PD.METHOD.018 «Составление документа своего уровня охвата»](../../03-methods/PD.METHOD.018-lifework-pack-composition.md).
+> Шаблоны документов пакета Lifework по шести уровням охвата созидателя (PD.FORM.090). При охвате 1 используются отдельные шаблоны для человека и для пары «человек + ИИ-среда». Реализуют метод [PD.METHOD.018 «Составление документа своего уровня охвата»](../../03-methods/PD.METHOD.018-lifework-pack-composition.md).
 
 ## Происхождение шаблонов
 
@@ -31,7 +31,7 @@ related:
 | Уровень | Шаблон | Цикл ревизии |
 |---------|--------|--------------|
 | 1. Я | [lifework-self-charter-template.md](./lifework-self-charter-template.md) | квартал |
-| 1А. Железный человек (я и моя ИИ-среда) | [lifework-ironman-template.md](./lifework-ironman-template.md) — Устав железного человека | квартал |
+| 1. Железный человек (1А) | [lifework-ironman-template.md](./lifework-ironman-template.md) — Устав железного человека | квартал |
 | 2. Ближний круг (1-15) | [lifework-close-circle-covenant-template.md](./lifework-close-circle-covenant-template.md) | год |
 | 3. Дальний круг (15-150) | [lifework-professional-position-template.md](./lifework-professional-position-template.md) | год |
 | 4. Сообщество (150-1500) | [lifework-community-manifesto-template.md](./lifework-community-manifesto-template.md) вопрос автору — публиковать ли | 2-3 года |
