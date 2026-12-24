@@ -5,7 +5,7 @@ name_ru: Список приоритетных проектов
 status: active
 summary: "Отобранный список из 1-7 приоритетных проектов с бюджетом времени на горизонт стратегирования — результат применения критериев выбора"
 created: 2026-02-11
-last_updated: 2026-12-18
+last_updated: 2026-12-24
 related:
   produced_by: [PD.METHOD.008, PD.METHOD.105]
 ---
@@ -64,6 +64,7 @@ A priority projects list is NOT:
 | **Time budgets** | Each project has allocated hours (50-500) |
 | **Selection criteria applied** | Each project was chosen using explicit criteria, not intuition alone |
 | **Dissatisfaction linkage** | Each project traces to at least one dissatisfaction |
+| **Current stage described** | Each project names the work product of its current stage, the due date and the hours (total and per week), see [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) |
 | **Dated** | Has creation/update date |
 
 **Existence check**: Can another person read this list and understand what projects the agent is pursuing, with how much time, and why?
@@ -94,9 +95,9 @@ A priority projects list is NOT:
 ### Minimal Structure
 
 ```
-| # | Project | Method | Hours | Horizon | Status |
-|---|---------|--------|-------|---------|--------|
-| 1 | [name by method + result] | [practice] | [50-500] | [3-6 mo] | [active/paused] |
+| # | Project | Method | Hours | Horizon | Current stage (work product, due, hours) | Status |
+|---|---------|--------|-------|---------|------------------------------------------|--------|
+| 1 | [name by method + result] | [practice] | [50-500] | [3-6 mo] | [work product + readiness sign; date; 25 h, 5 h/week] | [active/paused] |
 ```
 
 ---
