@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.047
 name: Pomodoro Without Conceptual Guidance
+name_ru: Помидорки без понятийного руководства
 category: method-failure
 type: methodological
 severity: major

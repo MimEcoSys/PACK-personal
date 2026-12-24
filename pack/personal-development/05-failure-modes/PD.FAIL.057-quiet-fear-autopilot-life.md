@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.057
 name: Quiet Fear Autopilot Life
+name_ru: Жизнь на автопилоте тихого страха
 category: existential
 type: strategic
 severity: critical

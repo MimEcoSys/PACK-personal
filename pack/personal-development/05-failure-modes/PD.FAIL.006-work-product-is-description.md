@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.006
 name: Work Product Confused with Description
+name_ru: Рабочий продукт путают с описанием
 category: distinction-confusion
 type: ontological
 severity: critical

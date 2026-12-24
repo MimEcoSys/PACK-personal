@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.048
 name: Knowledge Base Without Priorities
+name_ru: База знаний без приоритетов
 category: information-management
 type: strategic
 severity: major

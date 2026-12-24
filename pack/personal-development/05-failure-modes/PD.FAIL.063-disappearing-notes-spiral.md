@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.063
 name: Disappearing Notes Spiral
+name_ru: Спираль исчезающих заметок
 category: information-management
 type: systemic
 severity: major

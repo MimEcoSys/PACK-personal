@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.013
 name: Writing from Blank Page
+name_ru: Письмо с чистого листа
 category: method-failure
 type: methodological
 severity: major

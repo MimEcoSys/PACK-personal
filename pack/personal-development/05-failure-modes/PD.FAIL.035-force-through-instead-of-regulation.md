@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.035
 name: Force-Through Instead of Regulation
+name_ru: Продавливание вместо регуляции
 category: effort-mismanagement
 type: behavioral
 severity: moderate

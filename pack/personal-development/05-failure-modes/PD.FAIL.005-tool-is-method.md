@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.005
 name: Tool Confused with Method
+name_ru: Инструмент путают с методом
 category: distinction-confusion
 type: ontological
 severity: critical

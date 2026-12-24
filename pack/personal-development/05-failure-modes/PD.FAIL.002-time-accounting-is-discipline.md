@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.002
 name: Time Accounting Confused with Discipline
+name_ru: Учёт времени путают с дисциплиной
 category: distinction-confusion
 type: methodological
 severity: major

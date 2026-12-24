@@ -1,6 +1,7 @@
 ---
 id: PD.WP.008
 name: Self-Development Mastery Progress
+name_ru: Прогресс мастерства саморазвития
 status: active
 summary: "Чек-лист для отслеживания прогресса мастерства саморазвития по 8 практикам и 4 степеням"
 created: 2026-02-19

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.010
 name: High Time Accounting Without Echeloned Leisure
+name_ru: Высокий учёт времени без эшелонированного досуга
 category: method-failure
 type: methodological
 severity: critical

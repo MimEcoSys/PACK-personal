@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.008
 name: Learner-Client Role Confusion
+name_ru: Смешение ролей ученика и клиента
 category: role-failure
 type: role-based
 severity: major

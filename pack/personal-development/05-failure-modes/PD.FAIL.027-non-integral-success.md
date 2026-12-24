@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.027
 name: Non-Integral Success / Success in One Sphere at Cost of Others
+name_ru: "Нецельный успех: успех в одной сфере ценой других"
 category: development-failure
 type: structural
 severity: high

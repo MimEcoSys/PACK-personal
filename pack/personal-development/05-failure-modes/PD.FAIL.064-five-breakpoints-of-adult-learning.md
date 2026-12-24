@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.064
 name: Five Breakpoints of Adult Learning
+name_ru: Пять точек срыва во взрослом обучении
 category: learning-failure
 type: cognitive
 severity: critical

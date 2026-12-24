@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.003
 name: Time Accounting Confused with Control
+name_ru: Учёт времени путают с контролем
 category: distinction-confusion
 type: methodological
 severity: major

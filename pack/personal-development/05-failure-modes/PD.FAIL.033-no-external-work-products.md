@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.033
 name: No External Work Products (Productivity Illusion)
+name_ru: Нет внешних рабочих продуктов (иллюзия продуктивности)
 category: productivity-illusion
 type: methodological
 severity: major

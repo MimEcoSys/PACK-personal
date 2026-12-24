@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.050
 name: Self-Criticism as Resource Leak
+name_ru: Самокритика как утечка ресурса
 category: self-regulation
 type: cognitive
 severity: major

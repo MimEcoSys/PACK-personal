@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.031
 name: Uncontrolled Self-Reflection (Rumination)
+name_ru: Неуправляемая саморефлексия (руминация)
 category: method-failure
 type: methodological
 severity: high

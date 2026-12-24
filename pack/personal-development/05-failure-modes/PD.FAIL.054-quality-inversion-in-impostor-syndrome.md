@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.054
 name: Quality Inversion in Impostor Syndrome
+name_ru: Инверсия качества при синдроме самозванца
 category: self-assessment
 type: cognitive
 severity: major

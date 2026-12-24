@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.009
 name: Inability to Sustain Long-Term Learning
+name_ru: Неспособность долго учиться
 category: method-failure
 type: methodological
 severity: major

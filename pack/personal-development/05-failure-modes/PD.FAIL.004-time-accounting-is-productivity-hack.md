@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.004
 name: Time Accounting Confused with Productivity Hack
+name_ru: Учёт времени путают с лайфхаком продуктивности
 category: distinction-confusion
 type: deprecated-interpretation
 severity: major

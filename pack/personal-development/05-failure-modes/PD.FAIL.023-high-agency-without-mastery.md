@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.023
 name: High Agency Without Mastery
+name_ru: Высокая агентность без мастерства
 category: development-failure
 type: structural
 severity: high

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.021
 name: Ignoring Sleep and Daily Routine
+name_ru: Пренебрежение сном и распорядком дня
 category: method-failure
 type: methodological
 severity: critical

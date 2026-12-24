@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.034
 name: Acting Without Role Awareness (Unconscious Method)
+name_ru: Действие без осознания роли (неосознанный метод)
 category: role-confusion
 type: behavioral
 severity: moderate

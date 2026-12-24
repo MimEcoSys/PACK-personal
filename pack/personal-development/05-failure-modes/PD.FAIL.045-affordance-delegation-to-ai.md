@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.045
 name: Affordance Delegation to AI
+name_ru: Передача аффордансов ИИ
 category: tool-use-error
 type: cognitive-atrophy
 severity: major

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.066
 name: Evening Trap
+name_ru: Вечерняя ловушка
 category: method-failure
 severity: major
 status: active

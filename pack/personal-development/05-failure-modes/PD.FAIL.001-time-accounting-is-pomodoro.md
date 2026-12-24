@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.001
 name: Time Accounting Confused with Pomodoro
+name_ru: Учёт времени путают с помидорками
 category: distinction-confusion
 type: methodological
 severity: major

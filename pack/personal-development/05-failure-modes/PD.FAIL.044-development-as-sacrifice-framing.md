@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.044
 name: Development-as-Sacrifice Framing
+name_ru: Развитие как жертва
 category: distinction-confusion
 type: meme-error
 severity: major

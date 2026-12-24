@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.017
 name: Blaming Everything on Planning
+name_ru: Всё валят на планирование
 category: distinction-confusion
 type: methodological
 severity: major

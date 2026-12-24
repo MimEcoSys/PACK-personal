@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.028
 name: Social Environment Dependency Cycle
+name_ru: Цикл зависимости от социального окружения
 category: development-failure
 type: structural
 severity: high
