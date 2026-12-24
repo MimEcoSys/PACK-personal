@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.052
 name: Impostor Syndrome as Transition Block
+name_ru: Синдром самозванца как блок перехода
 category: role-transition
 type: psychological
 severity: major

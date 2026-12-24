@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.026
 name: Role-Person Conflation in Conflict
+name_ru: Смешение роли и человека в конфликте
 category: method-failure
 type: methodological
 severity: medium

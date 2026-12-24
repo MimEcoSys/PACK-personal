@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.019
 name: Procrastination as Refusal of Unclear Task
+name_ru: Прокрастинация как отказ от неясной задачи
 category: method-failure
 type: methodological
 severity: major

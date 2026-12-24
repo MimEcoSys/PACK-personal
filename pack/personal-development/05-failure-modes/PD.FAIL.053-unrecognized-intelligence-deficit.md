@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.053
 name: Unrecognized Intelligence Deficit
+name_ru: Неосознанный дефицит интеллекта
 category: metacognitive
 type: cognitive
 severity: critical

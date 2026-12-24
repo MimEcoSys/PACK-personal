@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.058
 name: No-Time Thinking Bug
+name_ru: Ошибка мышления «нет времени»
 category: cognitive-distortion
 type: cognitive
 severity: major

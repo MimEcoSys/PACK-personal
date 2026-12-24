@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.036
 name: Overtraining Without Recovery
+name_ru: Перетренированность без восстановления
 category: effort-mismanagement
 type: methodological
 severity: major

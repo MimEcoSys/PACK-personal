@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.030
 name: Excessive Composure / Hyper-Focus
+name_ru: Чрезмерная собранность, гиперфокус
 category: method-failure
 type: methodological
 severity: medium

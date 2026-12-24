@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.012
 name: Environment-Driven Reading
+name_ru: Чтение по воле окружения
 category: method-failure
 type: methodological
 severity: major

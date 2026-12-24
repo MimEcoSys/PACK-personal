@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.014
 name: Perfectionism Paralysis
+name_ru: Паралич перфекционизма
 category: method-failure
 type: methodological
 severity: major

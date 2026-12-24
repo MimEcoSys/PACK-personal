@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.015
 name: Unsorted Notes Accumulation
+name_ru: Накопление неразобранных заметок
 category: work-product-failure
 type: instrumental
 severity: major

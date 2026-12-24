@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.046
 name: Role Legitimacy Triad Mismatch
+name_ru: Несовпадение триады легитимности роли
 category: role-confusion
 type: structural-error
 severity: moderate

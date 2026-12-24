@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.007
 name: Description Confused with Knowledge
+name_ru: Описание путают со знанием
 category: distinction-confusion
 type: ontological
 severity: critical

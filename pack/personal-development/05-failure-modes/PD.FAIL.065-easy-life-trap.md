@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.065
 name: Easy Life Trap
+name_ru: Ловушка «жизни полегче»
 category: distinction-confusion
 severity: major
 status: active

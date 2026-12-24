@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.025
 name: Indoctrination Default / Unexamined Beliefs
+name_ru: Непроверенные убеждения по умолчанию
 category: development-failure
 type: worldview
 severity: medium

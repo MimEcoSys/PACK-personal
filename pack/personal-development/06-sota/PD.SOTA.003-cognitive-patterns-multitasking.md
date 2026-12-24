@@ -1,6 +1,7 @@
 ---
 id: PD.SOTA.003
 name: Cognitive Patterns of Multitasking and Parallel Orchestration
+name_ru: Когнитивные паттерны многозадачности и параллельной оркестрации
 status: current
 summary: "Когнитивные паттерны многозадачности, когнитивной разгрузки и параллельной оркестрации ИИ-агентов: различения, ограничения, условия безопасности"
 created: 2026-04-06

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.060
 name: Shame as Development Blocker
+name_ru: Стыд как блокатор развития
 category: emotional-regulation
 type: psychological
 severity: major

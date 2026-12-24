@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.022
 name: Fatal Strategic Error
+name_ru: Роковая стратегическая ошибка
 category: method-failure
 type: methodological
 severity: critical

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.024
 name: Mental Aging / Knowledge Decay Without Learning
+name_ru: "Умственное старение: знания устаревают без учёбы"
 category: development-failure
 type: structural
 severity: critical

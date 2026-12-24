@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.062
 name: Entropy Capitulation
+name_ru: Капитуляция перед энтропией
 category: anti-entropy
 type: strategic
 severity: critical

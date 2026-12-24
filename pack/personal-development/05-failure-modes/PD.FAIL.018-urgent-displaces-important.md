@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.018
 name: Too Much Urgent Displacing Important
+name_ru: Срочное вытесняет важное
 category: method-failure
 type: methodological
 severity: critical

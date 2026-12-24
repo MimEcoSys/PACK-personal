@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.011
 name: Master Stagnation Without Transition to Educator
+name_ru: Застой мастера без перехода в педагоги
 category: role-failure
 type: role-based
 severity: minor

@@ -1,6 +1,7 @@
 ---
 id: PD.SOTA.002
 name: Strategy Tools
+name_ru: Инструменты стратегирования
 status: current
 summary: "Сравнительный анализ методов и инструментов личного стратегирования и планирования: GTD, PARA, Zettelkasten, OKR, Shape Up — что взять в IWE и почему"
 created: 2026-04-01

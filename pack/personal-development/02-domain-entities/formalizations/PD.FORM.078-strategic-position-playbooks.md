@@ -1,6 +1,7 @@
 ---
 id: PD.FORM.078
 name: Strategic Position States & Playbooks
+name_ru: Состояния стратегической позиции и сценарии действий
 status: current
 summary: "Four states of strategic position (Development, Chaos, Ceiling, Pivot) with diagnostic criteria, playbooks (action recipes), transition conditions, and typical traps for each state"
 created: 2026-03-22

@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.016
 name: Pleasant Conversation Mistaken for Practice
+name_ru: Приятный разговор вместо практики
 category: distinction-confusion
 type: methodological
 severity: minor

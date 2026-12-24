@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.020
 name: Passive Leisure Default
+name_ru: Пассивный досуг по умолчанию
 category: method-failure
 type: methodological
 severity: minor

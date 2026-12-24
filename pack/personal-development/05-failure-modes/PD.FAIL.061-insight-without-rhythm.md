@@ -1,6 +1,7 @@
 ---
 id: PD.FAIL.061
 name: Insight Without Rhythm
+name_ru: Озарение без ритма
 category: sustainability
 type: methodological
 severity: major
