@@ -96,6 +96,6 @@ DayPlan §Разбор заметок — таблица с предложени
 
 ## 7. Связанные документы
 
-- [PD.WP.010 Fleeting Notes](../../04-work-products/PD.WP.010-fleeting-notes.md)
+- [PD.WP.010 Vanishing Notes](../../04-work-products/PD.WP.010-fleeting-notes.md)
 - [PD.METHOD.008 Strategizing](../../03-methods/PD.METHOD.008-strategizing.md) — стадия 1 (мониторинг НЭП)
 - [PD.FORM.070 Three Fates of Note](PD.FORM.070-three-fates-of-note.md) — смежная формализация

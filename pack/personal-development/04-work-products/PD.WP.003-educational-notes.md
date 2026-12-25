@@ -1,11 +1,11 @@
 ---
 id: PD.WP.003
 name: Educational Notes
-name_ru: Учебные заметки
+name_ru: Образовательные заметки
 status: active
 summary: "Заметки, созданные при когнитивном резонансе: столкновение новой информации с существующими картинами мира во время чтения или проговаривания"
 created: 2026-02-11
-last_updated: 2026-02-11
+last_updated: 2026-12-25
 related:
   produced_by: [PD.METHOD.003, PD.METHOD.005]
 ---
@@ -16,12 +16,12 @@ related:
 
 ## Definition
 
-**Educational Notes** are notes created during Systematic Slow Reading or Thinking by Speaking when cognitive resonance occurs — the moment when new information collides with existing mental models. Unlike fleeting notes (spontaneous ideas during the day), educational notes emerge specifically from engagement with study materials and capture the agent's thinking at the point of collision.
+**Educational Notes** (образовательные заметки) are one of the two kinds of vanishing notes ([PD.WP.010](./PD.WP.010-fleeting-notes.md)); the other kind is fleeting notes. They are notes created during Systematic Slow Reading or Thinking by Speaking when cognitive resonance occurs — the moment when new information collides with existing mental models. Unlike fleeting notes (spontaneous ideas during the day), educational notes emerge specifically from engagement with study materials and capture the agent's thinking at the point of collision.
 
 Educational notes are NOT:
 - Highlights or bookmarks (those mark text, not thought)
 - Summaries of what was read (those reproduce source, not generate thought)
-- Fleeting notes (those arise spontaneously, not from study)
+- Fleeting notes (the other kind of vanishing notes: they arise spontaneously, not from study)
 - Drafts (educational notes are raw input for the draft creation stage)
 
 ---
@@ -106,5 +106,6 @@ Educational notes are NOT:
 ## References
 
 - Produced by: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md)
+- Kind of: [PD.WP.010 Vanishing Notes](./PD.WP.010-fleeting-notes.md)
 - Consumed by: [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)

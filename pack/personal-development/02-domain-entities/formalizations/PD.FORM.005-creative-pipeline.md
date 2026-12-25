@@ -206,5 +206,5 @@ Note-Review классифицирует каждую заметку → одн�
 - [PD.METHOD.003 Systematic Slow Reading](../../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 - [PD.METHOD.008 Strategizing](../../03-methods/PD.METHOD.008-strategizing.md)
 - [PD.WP.004 Draft (Заготовка)](../../04-work-products/PD.WP.004-draft.md)
-- [PD.WP.010 Fleeting Notes](../../04-work-products/PD.WP.010-fleeting-notes.md)
+- [PD.WP.010 Vanishing Notes](../../04-work-products/PD.WP.010-fleeting-notes.md)
 - [PD.WP.011 Draft List](../../04-work-products/PD.WP.011-draft-list.md)

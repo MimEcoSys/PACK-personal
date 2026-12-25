@@ -194,7 +194,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 | [PD.WP.007 Priority Projects List](../04-work-products/PD.WP.007-priority-projects-list.md) | [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) |
 | [PD.WP.008 Mastery Progress](../04-work-products/PD.WP.008-mastery-progress.md) | [PD.METHOD.074](../03-methods/PD.METHOD.074-self-diagnostics-by-map.md) |
 | [PD.WP.009 Information Resources List](../04-work-products/PD.WP.009-information-resources-list.md) | [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) |
-| [PD.WP.010 Fleeting Notes](../04-work-products/PD.WP.010-fleeting-notes.md) | [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) |
+| [PD.WP.010 Vanishing Notes](../04-work-products/PD.WP.010-fleeting-notes.md) | [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md) |
 | [PD.WP.011 Draft List](../04-work-products/PD.WP.011-draft-list.md) | [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md) |
 | [PD.WP.012 Communication Errors List](../04-work-products/PD.WP.012-communication-errors-list.md) | [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md) |
 | [PD.WP.013 My Leisure Practices](../04-work-products/PD.WP.013-my-leisure-practices.md) | [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md) |
