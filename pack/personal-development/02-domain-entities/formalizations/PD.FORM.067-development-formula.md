@@ -33,6 +33,6 @@ related:
 
 ## 3. Связанные документы
 
-- [PD.FORM.038](./PD.FORM.038-productive-state-model.md) — модель продуктивного состояния
+- [PD.FORM.038](./PD.FORM.038-productive-state-scale.md) — модель продуктивного состояния
 - [PD.PRINC.031](../../01-domain-contract/01B-distinctions.md#princ031) — принцип защищённого слота
 - [PD.PRINC.030](../../01-domain-contract/01B-distinctions.md#princ030) — принцип опоры на состояние
