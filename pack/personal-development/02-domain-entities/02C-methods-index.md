@@ -111,11 +111,11 @@ Methods that check actions and results, revise one's own methods and keep things
 
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
-| [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md) | Mandatory Check before a Risky Action (Обязательная проверка перед рискованным действием, каталог LMS.M.039) | список рискованных действий с проверками и записи проверок | draft | hypothesis |
-| [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md) | Independent Second Check of a Result (Независимая вторая проверка результата, каталог LMS.M.020) | список находок и решение о приёмке | draft | hypothesis |
-| [PD.METHOD.112](../03-methods/PD.METHOD.112-method-set-revision.md) | Revision of One's Set of Methods (Ревизия набора методов, каталог LMS.M.029) | обновлённый список своих методов и правил с датой и причиной правки | draft | hypothesis |
-| [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md) | Keeping Things in Working Order (Поддержание порядка: починить, записать, не допустить повтора, каталог LMS.M.040) | журнал сбоев и постоянная мера против повторов | draft | hypothesis |
-| [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | draft | hypothesis |
+| [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md) | Mandatory Check before a Risky Action (Обязательная проверка перед рискованным действием, каталог LMS.M.039) | список рискованных действий с проверками и записи проверок | active | hypothesis |
+| [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md) | Independent Second Check of a Result (Независимая вторая проверка результата, каталог LMS.M.020) | список находок и решение о приёмке | active | hypothesis |
+| [PD.METHOD.112](../03-methods/PD.METHOD.112-method-set-revision.md) | Revision of One's Set of Methods (Ревизия набора методов, каталог LMS.M.029) | обновлённый список своих методов и правил с датой и причиной правки | active | hypothesis |
+| [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md) | Keeping Things in Working Order (Поддержание порядка: починить, записать, не допустить повтора, каталог LMS.M.040) | журнал сбоев и постоянная мера против повторов | active | hypothesis |
+| [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | active | hypothesis |
 
 ### Thinking Discipline Methods
 
