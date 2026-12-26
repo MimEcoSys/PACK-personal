@@ -3570,7 +3570,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Related Items**:
 - Distinction: [D.087](#d087-resonance-attraction-vs-resonance-repulsion)
-- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `current`
 - Basis: Post "Сигналы развития" (2025-09-15)
@@ -3640,7 +3640,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Related Items**:
 - Distinction: [D.088](#d088-dopamine-novelty-vs-structural-novelty)
-- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-slow-reading.md)
+- Method: [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md)
 
 **SoTA**: `hypothesis`
 - Basis: Post "Схлопывание" (2025-10-27); Shumailov et al. "Model Collapse" (2023)
