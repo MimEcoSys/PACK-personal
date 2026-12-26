@@ -116,7 +116,7 @@ Methods that check actions and results, revise one's own methods and keep things
 | [PD.METHOD.112](../03-methods/PD.METHOD.112-method-set-revision.md) | Revision of One's Set of Methods (Ревизия набора методов, каталог LMS.M.029) | обновлённый список своих методов и правил с датой и причиной правки | active | hypothesis |
 | [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md) | Keeping Things in Working Order (Поддержание порядка: починить, записать, не допустить повтора, каталог LMS.M.040) | журнал сбоев и постоянная мера против повторов | active | hypothesis |
 | [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | active | hypothesis |
-| [PD.METHOD.115](../03-methods/PD.METHOD.115-knowledge-extraction-from-own-notes.md) | Extracting Knowledge from One's Own Notes (Извлечение знаний из своих заметок, каталог LMS.M.015) | записи знаний в одном постоянном месте | draft | hypothesis |
+| [PD.METHOD.115](../03-methods/PD.METHOD.115-knowledge-extraction-from-own-notes.md) | Extracting Knowledge from One's Own Notes (Извлечение знаний из своих заметок, каталог LMS.M.015) | записи знаний в одном постоянном месте | active | hypothesis |
 
 ### Thinking Discipline Methods
 
