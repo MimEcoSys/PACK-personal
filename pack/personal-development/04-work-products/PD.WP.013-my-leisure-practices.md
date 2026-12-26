@@ -66,7 +66,7 @@ A leisure practices table is NOT:
 | **At least 3 horizons** | Practices listed for at least 3 different time horizons |
 | **Multiple classes** | At least 2 different practice classes represented |
 | **Updated quarterly** | Last update within the past quarter |
-| **Weekly state mark** | Each practice has its current state marked once a week, with a date (по PD.METHOD.006; текст агента) |
+| **Weekly state mark** | Each practice has its current state marked once a week, with a date (по PD.METHOD.006) |
 | **Personal** | Contains the agent's actual practices, not generic recommendations |
 
 **Existence check**: Can another person read this table and understand what specific leisure practices the agent engages in across different time horizons?
@@ -168,3 +168,5 @@ A leisure practices table is NOT:
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 > 2026-12-17 — текст подтверждён автором (РП-600 Ф33, пачки 1, 2 и П1-3б): оставшиеся пометки «текст агента» сняты.
+
+> 2026-12-26 — текст, добавленный 26.12 (РП-600 Ф32), подтверждён автором 26.12.2026 после независимой проверки; пометки «текст агента» сняты.
