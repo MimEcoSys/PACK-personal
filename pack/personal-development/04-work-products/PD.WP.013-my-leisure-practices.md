@@ -6,7 +6,7 @@ name_en: My Leisure Practices
 status: active
 summary: "Таблица личных практик досуга, организованных по временным горизонтам: от минут до лет"
 created: 2026-02-19
-last_updated: 2026-12-11
+last_updated: 2026-12-26
 related:
   produced_by: [PD.METHOD.006]
   consumed_by: [PD.METHOD.069]
@@ -66,6 +66,7 @@ A leisure practices table is NOT:
 | **At least 3 horizons** | Practices listed for at least 3 different time horizons |
 | **Multiple classes** | At least 2 different practice classes represented |
 | **Updated quarterly** | Last update within the past quarter |
+| **Weekly state mark** | Each practice has its current state marked once a week, with a date (по PD.METHOD.006; текст агента) |
 | **Personal** | Contains the agent's actual practices, not generic recommendations |
 
 **Existence check**: Can another person read this table and understand what specific leisure practices the agent engages in across different time horizons?
