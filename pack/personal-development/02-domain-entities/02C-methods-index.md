@@ -96,11 +96,6 @@ Methods that build conditions and environment for productive activity.
 | [PD.METHOD.083](../03-methods/PD.METHOD.083-easy-to-hard-pleasure-replacement.md) | Replacing Easy Pleasures with Hard Ones (Замена «лёгких» удовольствий «сложными», каталог LMS.M.006) — снят 11.12.2026: содержание — в PD.WP.013 и примером в PD.METHOD.069 <!-- РП-600 Ф33, пачка 2, решение пилота № 2 --> | — | deprecated | hypothesis |
 | [PD.METHOD.084](../03-methods/PD.METHOD.084-digital-environment-cleanup.md) | Digital Environment Cleanup (Очистка цифровой среды, каталог LMS.M.041) | [WP.023](../04-work-products/PD.WP.023-attention-leaks-list.md) (вход) | draft | hypothesis |
 | [PD.METHOD.085](../03-methods/PD.METHOD.085-minimal-workplace-setup.md) | Настройка минималистичного рабочего места (Minimal Workplace Setup, каталог LMS.M.007) | [WP.025](../04-work-products/PD.WP.025-workplace-checklist.md) | draft | hypothesis |
-| [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md) | Mandatory Check before a Risky Action (Обязательная проверка перед рискованным действием, каталог LMS.M.039) | список рискованных действий с проверками и записи проверок | draft | hypothesis |
-| [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md) | Independent Second Check of a Result (Независимая вторая проверка результата, каталог LMS.M.020) | список находок и решение о приёмке | draft | hypothesis |
-| [PD.METHOD.112](../03-methods/PD.METHOD.112-retrospective-rule-revision.md) | Retrospective with Revision of One's Own Rules (Ретроспектива с пересмотром своих правил, каталог LMS.M.029) | обновлённый список своих правил с датой и причиной правки | draft | hypothesis |
-| [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md) | Keeping Things in Working Order (Поддержание порядка: починить, записать, не допустить повтора, каталог LMS.M.040) | журнал сбоев и постоянная мера против повторов | draft | hypothesis |
-| [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | draft | hypothesis |
 
 ### Mentor Methods (временно в этом паке)
 
@@ -109,6 +104,18 @@ Methods that build conditions and environment for productive activity.
 | ID | Method Name | Produces | Status | SoTA |
 |----|-------------|----------|--------|------|
 | [PD.METHOD.089](../03-methods/PD.METHOD.089-growth-case-card.md) | Оценка роста ученика по карточке кейса (Growth Case Assessment by Case Card; метод наставника, выделен из 060) — перенесён в пак МИМ (MIM.M.039) 16.12.2026 <!-- перенос в пак МИМ 16.12 (РП-600 Ф33) --> | — | deprecated | hypothesis |
+
+### Checking and Upkeep Methods
+
+Methods that check actions and results, revise one's own methods and keep things in working order.
+
+| ID | Method Name | Produces | Status | SoTA |
+|----|-------------|----------|--------|------|
+| [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md) | Mandatory Check before a Risky Action (Обязательная проверка перед рискованным действием, каталог LMS.M.039) | список рискованных действий с проверками и записи проверок | draft | hypothesis |
+| [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md) | Independent Second Check of a Result (Независимая вторая проверка результата, каталог LMS.M.020) | список находок и решение о приёмке | draft | hypothesis |
+| [PD.METHOD.112](../03-methods/PD.METHOD.112-method-set-revision.md) | Revision of One's Set of Methods (Ревизия набора методов, каталог LMS.M.029) | обновлённый список своих методов и правил с датой и причиной правки | draft | hypothesis |
+| [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md) | Keeping Things in Working Order (Поддержание порядка: починить, записать, не допустить повтора, каталог LMS.M.040) | журнал сбоев и постоянная мера против повторов | draft | hypothesis |
+| [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | draft | hypothesis |
 
 ### Thinking Discipline Methods
 
@@ -219,7 +226,7 @@ Methods of thinking mastery for the Intellectual role. Applied in the Worker Dev
 
 | Role | Methods Performed |
 |------|-------------------|
-| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md), [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md), [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md), [PD.METHOD.091](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md), [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md), [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md), [PD.METHOD.112](../03-methods/PD.METHOD.112-retrospective-rule-revision.md), [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md), [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) |
+| [Learner](02A-roles.md#learner) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md), [PD.METHOD.087](../03-methods/PD.METHOD.087-retrieval-practice.md), [PD.METHOD.003](../03-methods/PD.METHOD.003-systematic-slow-reading.md), [PD.METHOD.004](../03-methods/PD.METHOD.004-thinking-in-writing.md), [PD.METHOD.005](../03-methods/PD.METHOD.005-thinking-by-speaking.md), [PD.METHOD.006](../03-methods/PD.METHOD.006-leisure-organization.md), [PD.METHOD.007](../03-methods/PD.METHOD.007-environment-formation.md), [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md), [PD.METHOD.061](../03-methods/PD.METHOD.061-session-three-results-test.md), [PD.METHOD.037](../03-methods/PD.METHOD.037-conceptual-work.md), [PD.METHOD.090](../03-methods/PD.METHOD.090-role-entry-ritual.md), [PD.METHOD.091](../03-methods/PD.METHOD.091-ai-as-exoskeleton.md), [PD.METHOD.110](../03-methods/PD.METHOD.110-check-before-risky-action.md), [PD.METHOD.111](../03-methods/PD.METHOD.111-independent-second-check.md), [PD.METHOD.112](../03-methods/PD.METHOD.112-method-set-revision.md), [PD.METHOD.113](../03-methods/PD.METHOD.113-keeping-system-working.md), [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) |
 | [Analyst](02A-roles.md#analyst) | [PD.METHOD.001](../03-methods/PD.METHOD.001-time-accounting.md) |
 
 ---
