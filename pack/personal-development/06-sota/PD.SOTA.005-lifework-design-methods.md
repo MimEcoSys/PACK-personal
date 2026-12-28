@@ -63,7 +63,7 @@ tags: [lifework, life-design, scope-levels, dunbar, expanding-circle, ecological
 | Уровень охвата | Размер (Dunbar) | Инвариантный документ | Обосновывающие методы | Сила доказательности |
 |----------------|-----------------|------------------------|------------------------|----------------------|
 | **1. Я** | 1 | Личный устав | GTD Horizons (10000-30000ft), Annual Review, Resonance Theory (горизонтальная ось — отношение с собой) | Сильная (productivity практика), средняя (резонанс) |
-| **2. Ближний круг** | 1-15 | Договор с близкими | Dunbar layer 5/15, Resonance (горизонтальная ось — близкие), Bronfenbrenner microsystem | Сильная (Dunbar, Bronfenbrenner) |
+| **2. Ближний круг** | 1-15 | Уклад семьи | Dunbar layer 5/15, Resonance (горизонтальная ось — близкие), Bronfenbrenner microsystem | Сильная (Dunbar, Bronfenbrenner) |
 | **3. Дальний круг** | 15-150 | Профпозиция + Личная стратегия | Dunbar layer 50/150, GTD 30000ft, Designing Your Life (Odyssey Plans), Hedgehog (3 круга), Annual Review | Средняя (DYL без RCT, Hedgehog с критикой), сильная (Dunbar) |
 | **4. Сообщество** | 150-1500 | Манифест + Устав | Dunbar layer 500/1500, Constitutional Design (Holacracy, org constitutions), Theory of Change, EA cause prioritization | Средняя (constitutional практика растёт, EA debated) |
 | **5. Общество** (страна, культура) | млн – десятки млн | Миссия + позиция | Personal Mission Statement (Covey), Theory of Change (long-term outcome), GTD 50000ft | Средняя (Covey массовый, но RCT ограничены) |
