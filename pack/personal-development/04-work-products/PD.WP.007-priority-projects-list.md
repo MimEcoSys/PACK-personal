@@ -5,7 +5,7 @@ name_ru: Список приоритетных проектов
 status: active
 summary: "Отобранный список из 1-7 приоритетных проектов с бюджетом времени на горизонт стратегирования — результат применения критериев выбора"
 created: 2026-02-11
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.008, PD.METHOD.105]
 ---
@@ -16,7 +16,7 @@ related:
 
 ## Definition
 
-**Priority Projects List** is a curated selection of 1-7 projects chosen for execution within the strategizing horizon (typically 3-6 months). Each project has an allocated time budget (50-500 hours), is linked to specific dissatisfactions, and was selected using explicit criteria. The list is the primary actionable output of strategizing — it determines what the agent actually works on.
+**Priority Projects List** is the selected subset of the [Projects List (PD.WP.042)](PD.WP.042-projects-list.md), not a second document: 1-7 projects chosen for execution within the strategizing horizon (typically 3-6 months). Each project has an allocated time budget (50-500 hours), is linked to specific dissatisfactions, and was selected using explicit criteria. The list is the primary actionable output of strategizing — it determines what the agent actually works on.
 
 A priority projects list is NOT:
 - A complete list of all possible projects (that is a broader inventory)
@@ -65,6 +65,7 @@ A priority projects list is NOT:
 | **Selection criteria applied** | Each project was chosen using explicit criteria, not intuition alone |
 | **Dissatisfaction linkage** | Each project traces to at least one dissatisfaction |
 | **Current stage described** | Each project names the work product of its current stage, the due date and the hours (total and per week), see [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) |
+| **Coherence checked** | The selected projects have been checked against each other and against the roles list for conflicts over time, money or energy at different scope levels ([PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), parts 3б and 3в); scope level and links are kept in the row of PD.WP.042 |
 | **Dated** | Has creation/update date |
 
 **Existence check**: Can another person read this list and understand what projects the agent is pursuing, with how much time, and why?
@@ -123,3 +124,5 @@ A priority projects list is NOT:
 > 2026-12-18 — добавлен PD.METHOD.105 «Выбор приоритетов по критериям со шкалой оценок» в produced_by (РП-600 Ф33). Текст агента, ждёт подтверждения автором.
 
 > 2026-12-18 — текст, добавленный 18.12 (РП-600 Ф33), подтверждён автором 18.12.2026; пометки «текст агента» сняты.
+
+> 2026-12-28 — список назван отобранной частью PD.WP.042, добавлена проверка согласованности проектов (РП-600 И-55). Текст агента, ждёт подтверждения автором.

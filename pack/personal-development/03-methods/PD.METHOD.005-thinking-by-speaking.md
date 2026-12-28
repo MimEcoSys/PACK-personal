@@ -206,7 +206,7 @@ tags: [проговаривание, мышление, понимание, ко�
 
 ## Ссылки
 
-- Рабочий продукт: [PD.WP.003 Образовательные заметки](../04-work-products/PD.WP.003-educational-notes.md)
+- Рабочий продукт: [PD.WP.003 Заметки по учёбе](../04-work-products/PD.WP.003-educational-notes.md)
 - Карта: [PD.MAP.001](../07-map/PD.MAP.001.md)
 
 ---

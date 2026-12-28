@@ -1,11 +1,12 @@
 ---
 id: PD.WP.018
 name: Meaning Canvas
-name_ru: Канва смыслов
+name_ru: Холст смысла
+aliases: ["Канва смыслов"]
 status: active
-summary: "Канва смысла: одностраничный структурированный документ, фиксирующий текущее понимание агентом смысла жизни по матрице 'Я-Мы-Мир x Понимание-Цель-Значимость'"
+summary: "Холст смысла: одностраничный структурированный документ, фиксирующий текущее понимание агентом смысла жизни по матрице 'Я-Мы-Мир x Понимание-Цель-Значимость'"
 created: 2026-03-11
-last_updated: 2026-03-11
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.008]
 ---
@@ -148,7 +149,7 @@ The Meaning Canvas is NOT:
 | Failure Mode | Link |
 |--------------|------|
 | Confusing artifact with description | [PD.FAIL.006](../05-failure-modes/PD.FAIL.006-work-product-is-description.md) |
-| Perfectionism -- waiting for "the answer" before writing | [PD.FAIL.014](../05-failure-modes/PD.FAIL.014-perfectionism.md) |
+| Perfectionism -- waiting for "the answer" before writing | [PD.FAIL.014](../05-failure-modes/PD.FAIL.014-perfectionism-paralysis.md) |
 
 ---
 

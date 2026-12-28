@@ -5,7 +5,7 @@ name_ru: Список неудовлетворённостей
 status: active
 summary: "Структурированный перечень неудовлетворённостей: триада «проблема (в мире) + неудовлетворённость (во мне) + эмоция (сигнал)» — вход для стратегирования"
 created: 2026-02-11
-last_updated: 2026-04-20
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.008]
 ---
@@ -87,16 +87,16 @@ A dissatisfaction list is NOT:
 
 | Form | Description |
 |------|-------------|
-| **Table** | Columns: problem (in the world), dissatisfaction (in the agent), emotion (signal), system level, priority |
+| **Table** | Columns: problem (in the world), dissatisfaction (in the agent), emotion (signal), system and scope level ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)), whose interests are affected, priority |
 | **Spreadsheet** | Structured data with sortable/filterable columns |
 | **Exocortex entry** | Note in personal knowledge base with tags and links |
 
 ### Minimal Structure
 
 ```
-| # | Problem (in the world) | Dissatisfaction (in the agent) | Emotion | System Level | Priority |
-|---|------------------------|-------------------------------|---------|--------------|----------|
-| 1 | [objective gap/situation] | [psychic state it produces] | [specific emotion] | [agent/family/community/etc.] | [P0..P3 / корень] |
+| # | Problem (in the world) | Dissatisfaction (in the agent) | Emotion | System, Scope Level | Whose Interests | Priority |
+|---|------------------------|-------------------------------|---------|---------------------|-----------------|----------|
+| 1 | [objective gap/situation] | [psychic state it produces] | [specific emotion] | [agent/family/community/etc., level 1-6] | [people affected] | [P0..P3 / корень] |
 ```
 
 ---
@@ -117,3 +117,5 @@ A dissatisfaction list is NOT:
 
 - Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+
+> 2026-12-28 — добавлены уровень охвата и чьи интересы затронуты (РП-600 И-53). Текст агента, ждёт подтверждения автором.

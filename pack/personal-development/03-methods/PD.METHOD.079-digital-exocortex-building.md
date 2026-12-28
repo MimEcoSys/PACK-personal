@@ -7,7 +7,7 @@ trust: provisional
 epistemic_stage: hypothesis
 created: 2026-11-27
 valid_from: 2026-10-13
-last_updated: 2026-12-16
+last_updated: 2026-12-28
 name: Построение цифрового экзокортекса
 name_ru: Построение цифрового экзокортекса
 name_en: Digital Exocortex Building
@@ -15,6 +15,7 @@ summary: "Разовая настройка цифрового хранилищ�
 catalog_code: LMS.M.017
 source: "Каталог методов стиля жизни и работы эпохи ИИ (DS-my-strategy, docs/catalog-methods-style-ai-era.md, строка LMS.M.017, источник «Лестница методов»: пост 2025-07, по PD.FORM.082 §8; переименование Ф28 16.11.2026); оформлено карточкой в РП-600 Ф25, пир-сессия 2026-11-27-15-wp600-f25-cards-m036-m037-m010 (раунд 9)"
 related:
+  produces: [PD.WP.054]
   uses: [D.149, PD.WP.002, PD.WP.004, PD.WP.010]
   see_also: [PD.METHOD.020, PD.METHOD.087, PD.METHOD.019]
   follows: []
