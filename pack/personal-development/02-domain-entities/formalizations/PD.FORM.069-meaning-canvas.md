@@ -47,4 +47,4 @@ related:
 
 - [PD.D.132](../../01-domain-contract/01B-distinctions.md#d132) — смысл vs удовольствие
 - [PD.D.115](../../01-domain-contract/01B-distinctions.md#d115) — цель vs направление
-- [PD.WP.018](../../04-work-products/PD.WP.018-meaning-canvas.md) — рабочий продукт «Канва смысла»
+- [PD.WP.018](../../04-work-products/PD.WP.018-meaning-canvas.md) — рабочий продукт «Холст смысла»

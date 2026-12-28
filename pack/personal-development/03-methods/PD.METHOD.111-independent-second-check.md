@@ -6,7 +6,7 @@ status: active
 epistemic_stage: hypothesis
 created: 2026-12-26
 valid_from: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 name: "Независимая вторая проверка результата"
 name_ru: "Независимая вторая проверка результата"
 name_en: "Independent Second Check of a Result"
@@ -15,6 +15,7 @@ catalog_code: LMS.M.020
 summary: "Готовый результат проверяет второй проверяющий, который видит только результат и признаки приёмки, а не историю работы; решение принимается по признакам, а не по тому, кто автор"
 source: "Описание метода EM.METHOD.008 в паке инженерного менеджмента (закрытый пак): суть и шаги пересказаны для участника программы; примеры написал агент"
 related:
+  produces: [PD.WP.052]
   requires_role: [PD.ROLE.001]
   uses: [PD.METHOD.072]
   see_also: [PD.METHOD.113, PD.METHOD.043, PD.METHOD.091, PD.METHOD.110, PD.METHOD.024]

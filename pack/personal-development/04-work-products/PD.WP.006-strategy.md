@@ -5,7 +5,7 @@ name_ru: Стратегия (документ)
 status: active
 summary: "Документ-гипотеза о методах достижения целей и устранения неудовлетворённостей — быстро устаревает и требует еженедельного пересмотра. Структура: год → месяц-фокус → месяц-черновик"
 created: 2026-02-11
-last_updated: 2026-04-01
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.008]
 ---
@@ -77,6 +77,7 @@ A strategy document is NOT:
 | **Hypothesis framing** | Choices treated as testable hypotheses, not commitments | Language includes "if...then", "testing" |
 | **Selection criteria explicit** | Criteria for choosing projects are documented | Criteria section present |
 | **Pivot readiness** | Contains conditions under which strategy would change | "Would change if..." present |
+| **Scope levels coherent** | States at which scope levels ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)) the agent intends to act now and later, and how they fit together | Levels named; a named conflict has a decision |
 | **Linked to dissatisfactions** | Every strategic choice traces back to a dissatisfaction | Traceability visible |
 
 ---
@@ -103,6 +104,7 @@ Three active horizons — no quarterly level:
 ## Фокус: [месяц] [год]
 ### ТОС (что блокирует всё остальное)
 ### Состояние (Development / Chaos / Ceiling / Pivot)
+### Уровни охвата (на каких действую сейчас, на каких собираюсь, как они согласованы)
 ### Результаты месяца (R1–RN)
 | R | Описание | Критерий done | Бюджет h | НЭП | РП |
 
@@ -132,3 +134,5 @@ Three active horizons — no quarterly level:
 
 - Produced by: [PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+
+> 2026-12-28 — добавлены уровни охвата и их согласованность (РП-600 И-53). Текст агента, ждёт подтверждения автором.

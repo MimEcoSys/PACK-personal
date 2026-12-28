@@ -7,7 +7,7 @@ trust: pilot-validated
 epistemic_stage: hypothesis
 created: 2026-11-27
 valid_from: 2026-10-15
-last_updated: 2026-12-15
+last_updated: 2026-12-28
 name: Формирование и учёт рабочего продукта на каждую задачу
 name_ru: Формирование и учёт рабочего продукта на каждую задачу
 name_en: Work Product per Task (forming and listing the intended result of every task)

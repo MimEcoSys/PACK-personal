@@ -1,12 +1,13 @@
 ---
 id: PD.WP.010
 name: Vanishing Notes
-name_ru: Исчезающие заметки
+name_ru: Список исчезающих заметок
+aliases: ["Исчезающие заметки"]
 name_en: Vanishing Notes
 status: active
 summary: "Исчезающие заметки — сырой захват мыслей и резонансов в двух видах (мимолётные и образовательные), подлежащий обязательному разбору и удалению"
 created: 2026-02-19
-last_updated: 2026-12-25
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.003, PD.METHOD.004]
 ---

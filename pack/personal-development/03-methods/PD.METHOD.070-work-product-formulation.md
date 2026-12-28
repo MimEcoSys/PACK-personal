@@ -7,7 +7,7 @@ trust: pilot-validated
 epistemic_stage: hypothesis
 created: 2026-11-27
 valid_from: 2026-10-15
-last_updated: 2026-12-16
+last_updated: 2026-12-28
 name: Формирование рабочего продукта
 name_ru: Формирование рабочего продукта
 name_en: Work Product Formulation (naming the intended result of a task with a completion criterion)
@@ -15,7 +15,7 @@ summary: "Называние ожидаемого результата зада�
 catalog_code: LMS.M.036
 source: "Каталог методов стиля жизни и работы эпохи ИИ (DS-my-strategy, docs/catalog-methods-style-ai-era.md, строка LMS.M.036 и раздел «M.010 — утреннее действие»); руководство «Методы саморазвития» (версия LMS): раздел 2 «Инвестирование и учёт времени», подраздел «Как освоить практику инвестирования и учета времени. Первый этап – „Объяснение“», и раздел 9 «Основы планирования и организации», подразделы «Почему возникают проблемы с планированием?» и «Что делает человек, занимающийся личным планированием?»; практика пилота; код восстановлен пир-сессией Claude+Kimi+Codex 15.10.2026 (раунд 22); оформлено карточкой в РП-600 Ф25, пир-сессия 2026-11-27-15-wp600-f25-cards-m036-m037-m010; три вида результата — решение пилота 27.11.2026 по итогам сверки со сводом FPF"
 related:
-  produces: [PD.WP.021]
+  produces: [PD.WP.021, PD.WP.044]
   uses: [D.005, D.038, D.074, PD.STATE.003]
   see_also: [PD.METHOD.009, PD.METHOD.016, PD.METHOD.072, PD.METHOD.077, PD.METHOD.090, PD.FAIL.006, PD.FAIL.019, PD.METHOD.106]
   requires_role: [PD.ROLE.001]

@@ -1,12 +1,13 @@
 ---
 id: PD.WP.003
 name: Educational Notes
-name_ru: Образовательные заметки
+name_ru: Заметки по учёбе
+aliases: ["Образовательные заметки"]
 name_en: Educational Notes
 status: active
 summary: "Заметки, созданные при когнитивном резонансе: столкновение новой информации с существующими картинами мира во время чтения или проговаривания"
 created: 2026-02-11
-last_updated: 2026-12-25
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.003, PD.METHOD.005]
 ---

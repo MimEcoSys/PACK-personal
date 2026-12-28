@@ -1,12 +1,13 @@
 ---
 id: PD.WP.013
 name: My Leisure Practices
-name_ru: Мои практики досуга
+name_ru: Список практик досуга
+aliases: ["Мои практики досуга"]
 name_en: My Leisure Practices
 status: active
 summary: "Таблица личных практик досуга, организованных по временным горизонтам: от минут до лет"
 created: 2026-02-19
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.006]
   consumed_by: [PD.METHOD.069]

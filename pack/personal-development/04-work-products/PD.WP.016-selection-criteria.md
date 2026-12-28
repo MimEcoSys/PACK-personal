@@ -1,11 +1,12 @@
 ---
 id: PD.WP.016
 name: Selection Criteria
-name_ru: Критерии отбора
+name_ru: Критерии выбора
+aliases: ["Критерии отбора"]
 status: active
 summary: "Персональные критерии для стратегического выбора приоритетных проектов, отражающие ценности и ресурсы"
 created: 2026-02-19
-last_updated: 2026-12-18
+last_updated: 2026-12-28
 related:
   produced_by: [PD.METHOD.008, PD.METHOD.105]
 ---
@@ -77,6 +78,7 @@ Selection criteria are NOT:
 | **Values-rooted** | Each criterion traces to a personal value or resource constraint | Value linkage explicit |
 | **Anti-criteria present** | Refusal criteria limit maximum downside | At least 1 anti-criterion |
 | **Qualitative scale** | No numeric weights or formulas | Scale is Excellent/Good/Satisfactory/Unsatisfactory |
+| **Effect on other systems** | When relevant, a criterion covers how a project affects the agent's other roles and systems and whether it lets the agent act at a wider scope | Such a criterion is present or deliberately omitted |
 | **Stable but evolving** | Core criteria persist; details refined at strategizing | Compare across sessions |
 | **Actually used** | Priority projects were selected using these criteria | Selection rationale references criteria |
 
@@ -146,3 +148,5 @@ Selection criteria are NOT:
 > 2026-12-18 — по руководству автора «Методы саморазвития», раздел 8 (РП-600 Ф33): число критериев «для начала 2–3» вместо «не меньше 3» и «3–7»; снят пересмотр «раз в квартал» (в руководстве частота не задана); добавлен PD.METHOD.105 в produced_by. Текст агента, ждёт подтверждения автором.
 
 > 2026-12-18 — текст, добавленный 18.12 (РП-600 Ф33), подтверждён автором 18.12.2026; пометки «текст агента» сняты.
+
+> 2026-12-28 — добавлено влияние проекта на другие системы и рост охвата (РП-600 И-53). Текст агента, ждёт подтверждения автором.
