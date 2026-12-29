@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - README.md rewritten in Russian with full repository structure description
 - Fixed ID naming convention in CLAUDE.md to match actual file naming
 
+### Removed
+- Pull request template with the lint checklist: the short organization template applies instead. The full checklist stays in `/process/process-lint.md`
+
 ---
 
 ## [0.2.0] — 2025-02-04

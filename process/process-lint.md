@@ -271,7 +271,7 @@ These conditions BLOCK commit/merge. No exceptions.
 
 ### For Humans
 - Run lint checks mentally or with checklist before committing
-- Include lint report in PR description
+- Say in the PR description which checks were run and which failed
 - Reviewer verifies lint during review
 
 ### For AI Agents
