@@ -128,7 +128,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.157](#d157-systemic-self-development-project-vs-course) | Systemic Self-Development Project ≠ Course with Deadline (Бесконечный цикл vs разовая задача) | current | METHOD.008, MIM.R.007 |
 | [D.158](#d158-thinking-as-modeling) | Thinking as Modeling ≠ Memorization (Мышление как моделирование ≠ запоминание определений) | current | FORM.102, FAIL.070, METHOD.035 |
 | [D.159](#d159-material-object-vs-description) | Material Object ≠ Description (4D-ontology) (Материальный объект ≠ Описание — фундамент 4D-онтологии) | current | D.005, D.160, METHOD.035 |
-| [D.160](#d160-product-vs-work-product) | Product ≠ Work Product (Продукт ≠ Рабочий продукт — что поставляется надсистеме vs артефакт работы) | current | D.005, D.159 |
+| [D.160](#d160-product-vs-work-product) | Product ≠ Work Product (Продукт ≠ Рабочий продукт — что поставляется надсистеме vs проверяемый результат работы) | current | D.005, D.159 |
 | [D.161](#d161-pack-personal-vs-pack-digital-platform) | Pack-personal (человек) ≠ PACK-digital-platform (IWE) — два компонента созидателя | current | FORM.088, FORM.091 |
 | [D.162](#d162-qualification-vs-role) | Квалификация ≠ Роль созидателя (Порядковая ступень мастерства ≠ функциональная позиция) | current | FORM.087, FORM.105 (new) |
 | [D.163](#d163-culture-as-access-vs-mastery-as-result) | Культура (допуск) ≠ Мастерство (результат) — базовые практики vs владение методами | current | FORM.001 §3, FAIL.071 (new) |
@@ -279,15 +279,16 @@ Core conceptual distinctions for the Personal Development domain.
 
 ## [D.005] Work Product vs. Description
 
-**Definition**: A **work product** is an observable artifact that exists independently. A **description** is a linguistic representation of a (potential or actual) work product.
+**Definition**: A **work product** is an observable result of work that exists independently: an artifact or a person in a new state. A **description** is a linguistic representation of a (potential or actual) work product.
 
 **Distinction Test**:
 - Can you hand it to someone without speaking? (Yes → work product; No → description)
 - Does it persist after the conversation? (Yes → work product; No → description)
+- Exception: a person in a new state is also a work product (pilot decision, 2026-12-30; see [D.160](#d160-product-vs-work-product)). It cannot be handed over; the test is whether the named state shows in an observable sign (agent's refinement).
 
 | Work Product | vs. | Description |
 |--------------|-----|-------------|
-| Artifact | | Representation |
+| Artifact or a person in a new state | | Representation |
 | Inspectable | | Narrative |
 | Persists | | Ephemeral (unless recorded) |
 | Has format | | Has words |
@@ -4352,16 +4353,18 @@ Self-report допустим как один из явно маркирован�
 
 ## [D.160] Продукт ≠ Рабочий продукт {#d160-product-vs-work-product}
 
-**Definition**: Продукт — всегда система (материальный объект или его поведение), которая поставляется надсистеме и удовлетворяет её потребность. Рабочий продукт — артефакт работы: документ, модель, отчёт, схема, прототип. Рабочий продукт может быть как системой, так и описанием; продукт — всегда система.
+**Definition**: Продукт — всегда система (материальный объект или его поведение), которая поставляется надсистеме и удовлетворяет её потребность. Рабочий продукт — проверяемый результат работы: документ, модель, отчёт, схема, прототип, а также человек в новом состоянии (решение пилота 30.12.2026, РП-608). Рабочий продукт может быть как системой, так и описанием; продукт — всегда система.
 
 | Продукт | | Рабочий продукт |
 |---|---|---|
-| Всегда система (4D-объект или его сервис) | ≠ | Может быть документом/моделью (описание) или прототипом/инструментом (объект) |
+| Всегда система (4D-объект или его сервис) | ≠ | Может быть документом/моделью (описание), прототипом/инструментом (объект) или человеком в новом состоянии |
 | Поставляется в надсистему | | Создаётся в процессе работы |
 | Удовлетворяет потребность надсистемы | | Фиксирует промежуточный результат |
-| «Автомобиль для покупателя», «здание для жильца», «образовательный сервис для ученика» | | «Чертёж автомобиля», «техзадание на здание», «программа курса» |
+| «Автомобиль для покупателя», «здание для жильца», «образовательный сервис для ученика» | | «Чертёж автомобиля», «техзадание на здание», «программа курса», «участник, который прошёл метод с поддержкой на своей ситуации и назвал первое действие» |
 
 **Distinction Test**: «Кому это передаётся за пределы команды разработки?» Передаётся в надсистему как ценность → продукт. Циркулирует внутри команды как материал работы → рабочий продукт.
+
+**Человек как рабочий продукт**: речь о человеке в новом состоянии, а не о самом состоянии и не о мастерстве: мастерство — характеристика человека. Состояние называют вместе с признаком, по которому его видно; без признака это намерение (уточнение агента). Из одной работы может выйти несколько рабочих продуктов: из разбора — человек и его план первого действия, из концерта — запись и впечатлённый зритель (решение пилота 30.12.2026). Уточнения агента. Тест про команду к человеку не применяют: он результат работы, а не материал, который циркулирует внутри команды; продукт ли он для надсистемы, решают отдельно. Строка таблицы «Фиксирует промежуточный результат» относится к документам и вещам. Человек меняется сам, работа ему в этом помогает.
 
 **Граница**: один и тот же артефакт может быть продуктом или рабочим продуктом в зависимости от того, для кого он создан. Спецификация — рабочий продукт для разработчиков, но продукт для заказчика консалтинга, если он купил именно её.
 
