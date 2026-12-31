@@ -3,7 +3,7 @@ id: PD.WP.039
 name: "Устав железного человека и манифест сообщества"
 aliases: ["Lifework — устав железного человека и манифест сообщества"]
 name_ru: "Устав железного человека и манифест сообщества"
-name_en: "Lifework Iron Man Charter and Community Manifesto"
+name_en: Iron Human Charter and Community Manifesto
 type: work-product
 status: draft
 summary: "Два документа Lifework с разными адресатами. Устав задаёт договорённости человека о работе со своей ИИ-средой. Манифест описывает направление совместной деятельности сообщества."

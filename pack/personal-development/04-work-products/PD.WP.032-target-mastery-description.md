@@ -3,7 +3,7 @@ id: PD.WP.032
 name: "Карточка целевого мастерства для обучения других"
 aliases: ["Описание целевого мастерства для обучения других"]
 name_ru: "Карточка целевого мастерства для обучения других"
-name_en: "Target Mastery Description for Teaching Others"
+name_en: Target Mastery Card for Teaching Others
 type: work-product
 status: draft
 summary: "Описание того, какой способ работы сможет применять другой человек, в каких условиях и по каким результатам можно распознать освоение."

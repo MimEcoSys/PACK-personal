@@ -1,6 +1,6 @@
 ---
 id: PD.METHOD.061
-name_en: Session Three-Results Test (Project / Person / Environment)
+name_en: Session Three-Results Test
 name: Проверка сессии по трём результатам
 name_ru: Проверка сессии по трём результатам
 title: "Проверка сессии по трём результатам"
