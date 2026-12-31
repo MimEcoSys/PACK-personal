@@ -9,6 +9,8 @@ last_updated: 2026-12-16
 epistemic_stage: formed
 related:
   uses: [PD.FORM.020, PD.FORM.029]
+name_ru: "Системные масштабы"
+name_en: System Scales
 ---
 
 # Формализация: Системные масштабы (System Scales)
