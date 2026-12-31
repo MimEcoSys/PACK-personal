@@ -176,7 +176,7 @@ name_ru: "Масштабы деятельности созидателя"
 | **Urie Bronfenbrenner — bioecological systems theory** (1979) | Системная вложенность масштабов | Сильная (developmental psychology) |
 | **Robert Kegan — orders of mind** (1982) | Механика подъёма как сдвиг сознания | Средняя (constructive-developmental psychology) |
 
-Полный обзор обосновывающих методов — [PD.SOTA.005 Lifework Design Methods Across Scope Levels](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
+Полный обзор обосновывающих методов — [PD.SOTA.005 Lifework Design Methods Across Activity Scales](../../06-sota/PD.SOTA.005-lifework-design-methods.md).
 
 ---
 

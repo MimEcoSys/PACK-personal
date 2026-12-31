@@ -65,7 +65,7 @@ A priority projects list is NOT:
 | **Selection criteria applied** | Each project was chosen using explicit criteria, not intuition alone |
 | **Dissatisfaction linkage** | Each project traces to at least one dissatisfaction |
 | **Current stage described** | Each project names the work product of its current stage, the due date and the hours (total and per week), see [PD.METHOD.009](../03-methods/PD.METHOD.009-planning.md) |
-| **Coherence checked** | The selected projects have been checked against each other and against the roles list for conflicts over time, money or energy at different scope levels ([PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), parts 3б and 3в); scope level and links are kept in the row of PD.WP.042 |
+| **Coherence checked** | The selected projects have been checked against each other and against the roles list for conflicts over time, money or energy at different activity scales ([PD.METHOD.008](../03-methods/PD.METHOD.008-strategizing.md), parts 3б and 3в); activity scale and links are kept in the row of PD.WP.042 |
 | **Dated** | Has creation/update date |
 
 **Existence check**: Can another person read this list and understand what projects the agent is pursuing, with how much time, and why?

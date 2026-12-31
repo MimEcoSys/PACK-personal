@@ -77,7 +77,7 @@ A strategy document is NOT:
 | **Hypothesis framing** | Choices treated as testable hypotheses, not commitments | Language includes "if...then", "testing" |
 | **Selection criteria explicit** | Criteria for choosing projects are documented | Criteria section present |
 | **Pivot readiness** | Contains conditions under which strategy would change | "Would change if..." present |
-| **Scope levels coherent** | States at which scope levels ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)) the agent intends to act now and later, and how they fit together | Levels named; a named conflict has a decision |
+| **Activity scales coherent** | States at which activity scales ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)) the agent intends to act now and later, and how they fit together | Levels named; a named conflict has a decision |
 | **Linked to dissatisfactions** | Every strategic choice traces back to a dissatisfaction | Traceability visible |
 
 ---
