@@ -1009,7 +1009,7 @@ Core conceptual distinctions for the Personal Development domain.
 
 ## [D.031] Master vs. Doer (Деятель)
 
-**Definition**: A **master** has excellent command of a practice and has resolved their own problems. A **doer** (деятель) is a master with public recognition, contribution to popularizing the practice, and willingness to work at higher system levels (teaching hundreds/thousands).
+**Definition**: A **master** has excellent command of a practice and has resolved their own problems. A **doer** (деятель) is a master with public recognition, contribution to popularizing the practice, and willingness to work at higher system scales (teaching hundreds/thousands).
 
 **Distinction Test**:
 - Does the agent teach others and seek public recognition? (Yes → doer; No → master)
@@ -1020,7 +1020,7 @@ Core conceptual distinctions for the Personal Development domain.
 | Solved own problems | | Helps others solve theirs |
 | Personal mastery | | Public recognition |
 | Comfort zone reached | | "Cannot not do" teaching |
-| Works on own level | | Works at higher system levels |
+| Works on own level | | Works at higher system scales |
 
 **Typical Confusion**: "I'm good at this, so I'm done" (mastery without transition to doer is stagnation — FAIL.011)
 
@@ -3449,7 +3449,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 |---|---|---|
 | Context-independent | ≠ | Domain-bound |
 | "Learner", "Creator" | | "DevOps Engineer", "Product Manager" |
-| Applicable at any system level | | Applicable within specific domain |
+| Applicable at any system scale | | Applicable within specific domain |
 | Develops transdisciplinary skills | | Develops domain-specific skills |
 
 **Typical Confusion**: Developing only applied roles and ignoring fundamental ones. "I need to be a better engineer" without investing in the fundamental role of "Learner" that enables all applied mastery.

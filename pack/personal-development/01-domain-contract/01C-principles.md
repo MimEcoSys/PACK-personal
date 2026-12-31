@@ -570,7 +570,7 @@ Guide 1-1, Chapter 2.6 (Профориентация); Practicum «Систем�
 
 ### Statement
 
-Each transition to a higher system level brings new, more complex challenges — the illusion that success equals comfort leads to burnout and stagnation.
+Each transition to a higher system scale brings new, more complex challenges — the illusion that success equals comfort leads to burnout and stagnation.
 
 ### Explanation
 

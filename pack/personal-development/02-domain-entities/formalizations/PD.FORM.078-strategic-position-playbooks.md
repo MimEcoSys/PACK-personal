@@ -118,7 +118,7 @@ Transitions are not linear. Any state can follow any other. The state is declare
 
 1. **Change the method, not the effort** — more hours won't break the ceiling. You need a different approach: new tool, new practice, new perspective
 2. **Seek new leverage** — mentor, partner, technology, delegation. What multiplier is available?
-3. **Raise the caliber lens** — revisit PD.CHR.007. The ceiling often means you've outgrown the current level. Look at the next system level (PD.FORM.027)
+3. **Raise the caliber lens** — revisit PD.CHR.007. The ceiling often means you've outgrown the current level. Look at the next system scale (PD.FORM.027)
 4. **Take on ONE stretch project** — a project that requires the next caliber level. Not reckless, but deliberately uncomfortable
 5. **Learn from someone ahead** — find practitioners operating at the next level. Study their methods, not their results
 6. **Revisit dissatisfactions** — Ceiling often suppresses strategic НЭП (high-level needs masked by operational comfort)

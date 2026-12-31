@@ -4,7 +4,7 @@ type: method
 domain: personal-development
 name: Составление документа своего масштаба деятельности
 name_ru: Составление документа своего масштаба деятельности
-name_en: Composing a Scope-Level Document
+name_en: Composing an Activity-Scale Document
 aliases: ["Сборка пакета Lifework по уровням охвата", "Сборка пакета документов дела жизни"]
 status: active
 title: "Составление документа своего масштаба деятельности"

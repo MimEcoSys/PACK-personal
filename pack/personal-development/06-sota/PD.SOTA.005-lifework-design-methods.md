@@ -1,6 +1,6 @@
 ---
 id: PD.SOTA.005
-name: Lifework Design Methods Across Scope Levels
+name: Lifework Design Methods Across Activity Scales
 status: current
 evidence_base: single-author-experience
 summary: "Карта решений для метода сборки пакета Lifework: 4 фундаментальных якоря (Dunbar, Singer, Bronfenbrenner, Kegan) + 10 методов дизайна жизни и стратегии, распределённых по 6 масштабам деятельности (Я → ближний круг → дальний круг → сообщество → общество → человечество). ВАЖНО: метод выведен из пакета автора (single-author basis); SOTA-обзор обосновывает структурный каркас, но универсальность шаблонов по доменам — открытая гипотеза"
@@ -10,7 +10,7 @@ revision_criterion: "Появление мета-анализа поэтапно
 related:
   supports: [PD.METHOD.018]
   see_also: [PD.SOTA.001, PD.SOTA.002, PD.SOTA.004]
-tags: [lifework, life-design, scope-levels, dunbar, expanding-circle, ecological-systems, kegan, mission, constitution, succession]
+tags: [lifework, life-design, activity-scales, dunbar, expanding-circle, ecological-systems, kegan, mission, constitution, succession]
 ---
 
 # [PD.SOTA.005] Методы дизайна Lifework по масштабам деятельности

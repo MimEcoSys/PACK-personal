@@ -87,14 +87,14 @@ A dissatisfaction list is NOT:
 
 | Form | Description |
 |------|-------------|
-| **Table** | Columns: problem (in the world), dissatisfaction (in the agent), emotion (signal), system and scope level ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)), whose interests are affected, priority |
+| **Table** | Columns: problem (in the world), dissatisfaction (in the agent), emotion (signal), system and activity scale ([PD.FORM.090](../02-domain-entities/formalizations/PD.FORM.090-creator-scope-levels.md)), whose interests are affected, priority |
 | **Spreadsheet** | Structured data with sortable/filterable columns |
 | **Exocortex entry** | Note in personal knowledge base with tags and links |
 
 ### Minimal Structure
 
 ```
-| # | Problem (in the world) | Dissatisfaction (in the agent) | Emotion | System, Scope Level | Whose Interests | Priority |
+| # | Problem (in the world) | Dissatisfaction (in the agent) | Emotion | System, Activity Scale | Whose Interests | Priority |
 |---|------------------------|-------------------------------|---------|---------------------|-----------------|----------|
 | 1 | [objective gap/situation] | [psychic state it produces] | [specific emotion] | [agent/family/community/etc., level 1-6] | [people affected] | [P0..P3 / корень] |
 ```
