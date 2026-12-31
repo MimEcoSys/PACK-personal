@@ -3,7 +3,7 @@ id: PD.WP.040
 name: "Схема архитектуры своих систем"
 aliases: ["Архитектурное описание своих систем"]
 name_ru: "Схема архитектуры своих систем"
-name_en: "Architecture Description of Personal Systems"
+name_en: Architecture Diagram of Personal Systems
 type: work-product
 status: draft
 summary: "Сводное описание связей между собственной ИИ-средой, рабочими системами проектов и системами совместной деятельности, с которыми человек работает. Оно показывает, какую работу и результаты эти связи обеспечивают."

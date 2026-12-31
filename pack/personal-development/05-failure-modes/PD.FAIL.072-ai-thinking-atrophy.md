@@ -2,6 +2,7 @@
 id: PD.FAIL.072
 name: AI Thinking Atrophy
 name_ru: Атрофия мышления при ежедневной работе с ИИ
+name_en: Cognitive Atrophy With Daily AI Use
 category: cognitive-atrophy
 type: cognitive-atrophy
 severity: critical

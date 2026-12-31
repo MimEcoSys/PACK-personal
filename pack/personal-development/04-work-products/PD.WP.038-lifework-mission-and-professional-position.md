@@ -3,7 +3,7 @@ id: PD.WP.038
 name: "Документы миссии и профессиональной позиции"
 aliases: ["Lifework — миссия и профессиональная позиция"]
 name_ru: "Документы миссии и профессиональной позиции"
-name_en: "Lifework Mission and Professional Position"
+name_en: Mission and Professional Position Documents
 type: work-product
 status: draft
 summary: "Два связанных документа Lifework. Миссия описывает пользу, которую человек намерен приносить. Профессиональная позиция фиксирует область его ответственности, способы работы и основания выбора профессиональных дел."

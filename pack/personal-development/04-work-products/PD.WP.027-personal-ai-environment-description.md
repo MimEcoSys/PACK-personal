@@ -3,7 +3,7 @@ id: PD.WP.027
 name: "Паспорт своей ИИ-среды"
 aliases: ["Описание своей ИИ-среды"]
 name_ru: "Паспорт своей ИИ-среды"
-name_en: "Personal AI Environment Description"
+name_en: Personal AI Environment Passport
 type: work-product
 status: draft
 summary: "Описание действующей персональной ИИ-среды по типовым работам человека. Оно показывает помощников, хранилища знаний и памяти, инструменты и правила взаимодействия."

@@ -3,7 +3,7 @@ id: PD.WP.028
 name: "Схема архитектуры своей ИИ-среды"
 aliases: ["Архитектура своей ИИ-среды"]
 name_ru: "Схема архитектуры своей ИИ-среды"
-name_en: "Personal AI Environment Architecture"
+name_en: Personal AI Environment Architecture Diagram
 type: work-product
 status: draft
 summary: "Описание устройства и границ собственной ИИ-среды. Оно показывает, как связаны помощники, знания, память и инструменты, за какие функции они отвечают и как среда меняется."

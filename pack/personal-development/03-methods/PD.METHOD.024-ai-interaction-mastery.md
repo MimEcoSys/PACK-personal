@@ -2,7 +2,7 @@
 id: PD.METHOD.024
 name: Обращение к ИИ
 name_ru: Обращение к ИИ
-name_en: Addressing AI (context, prompt, request, own evaluation)
+name_en: Addressing AI
 type: domain-entity
 subtype: method
 status: active
