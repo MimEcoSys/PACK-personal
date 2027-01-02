@@ -118,7 +118,7 @@ Methods that check actions and results, revise one's own methods and keep things
 | [PD.METHOD.114](../03-methods/PD.METHOD.114-input-action-output-description.md) | Describing a Process through Input, Action and Output (Описание процесса через вход, действие и выход, каталог LMS.M.022) | описание процесса с тремя аспектами и списком пробелов | active | hypothesis |
 | [PD.METHOD.115](../03-methods/PD.METHOD.115-knowledge-extraction-from-own-notes.md) | Extracting Knowledge from One's Own Notes (Извлечение знаний из своих заметок, каталог LMS.M.015) | записи знаний в одном постоянном месте | active | hypothesis |
 | [PD.METHOD.116](../03-methods/PD.METHOD.116-expense-tracking.md) | Expense Tracking (Учёт трат) | бюджет денег за месяц с одним решением и датой проверки | active | hypothesis |
-| [PD.METHOD.117](../03-methods/PD.METHOD.117-system-description.md) | System Description (Системное описание) | описание одной системы: зачем, что предлагаем, как осуществить | draft | hypothesis |
+| [PD.METHOD.117](../03-methods/PD.METHOD.117-system-description.md) | System Description (Системное описание) | описание одной системы: зачем, что предлагаем, как осуществить | active | hypothesis |
 
 ### Thinking Discipline Methods
 
