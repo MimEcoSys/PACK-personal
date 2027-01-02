@@ -4,7 +4,7 @@ type: spec
 name: "Контракт состава и порогов расчёта ступени (Stage Composition Contract)"
 status: draft
 created: 2026-10-31
-updated: 2026-12-08
+updated: 2027-01-02
 wp: WP-576 (спецификация), WP-602 (код)
 related:
   consumed_by: []
@@ -72,7 +72,7 @@ battle_calculation:
     activity_path_set: [собранность, агентность]
     activity_path_optional: [ясность]
     diagnostics_path_slices: [cp.rhy, cp.wld, cp.skl, cp.int, cp.agt]
-    stage_5_assigned_by: diagnostics_only              # ещё и составной gate PD.FORM.089 §5.2
+    stage_5_assigned_by: mentor_only                   # расчёт даёт не выше 4; PD.FORM.089 §5.1, решение пилота 23.12.2026
   first_qualification_without_stage: 5                 # порядковый номер степени «Работник» (PD.FORM.105)
   default_stage: 1                                     # посчитать нечем
 ```
